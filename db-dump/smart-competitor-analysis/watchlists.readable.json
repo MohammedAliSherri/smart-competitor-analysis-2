@@ -1,0 +1,1243 @@
+[{
+	"_id": {
+		"$oid": "6a3d3339fe2580f7a842b225"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-06-02T07:24:03.048Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d3339d26ff4b593c1e2fe"
+	},
+	"createdAt": {
+		"$date": "2026-02-19T06:50:59.613Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-19T00:07:31.882Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333997a5f2bc69bebe07"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-02-15T13:32:30.902Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d3339f7328076cafa2d89"
+	},
+	"createdAt": {
+		"$date": "2026-06-18T01:34:23.021Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-05-30T15:13:01.576Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339aca5dd39a831503d"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-01-24T05:39:50.238Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d3339085c3c0a29f2afd3"
+	},
+	"createdAt": {
+		"$date": "2026-02-11T02:57:19.61Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-09T17:24:06.192Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33398a4ed04c6bbaf6e1"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-04-30T05:57:26.457Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d333963a4217f35835ef3"
+	},
+	"createdAt": {
+		"$date": "2026-03-25T04:30:44.572Z"
+	},
+	"notes": "Strong inbound brand — study their content.",
+	"updatedAt": {
+		"$date": "2026-06-17T20:21:35.972Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339bf60a5e259b41a11"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-01-28T14:12:38.98Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d33394e3a97dac785a2dd"
+	},
+	"createdAt": {
+		"$date": "2026-01-04T05:40:04.754Z"
+	},
+	"notes": "Track product cadence; aggressive on launches.",
+	"updatedAt": {
+		"$date": "2026-06-20T10:20:15.655Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33391d54417a843fae35"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-02-21T22:20:10.911Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d333914b2cebd2b4042ce"
+	},
+	"createdAt": {
+		"$date": "2026-01-26T13:02:48.366Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-13T16:43:48.742Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33393d046fef6d1066d7"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-06-05T10:36:35.356Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d333914b2b77ef7bb2828"
+	},
+	"createdAt": {
+		"$date": "2026-02-13T08:34:07.397Z"
+	},
+	"notes": "Overlap on enterprise accounts.",
+	"updatedAt": {
+		"$date": "2026-06-07T08:40:40.277Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33395fc3084ccc334e13"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-05-26T08:31:04.088Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d33395cdfd606cf4bcd3a"
+	},
+	"createdAt": {
+		"$date": "2026-05-15T14:08:04.402Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-02T00:02:25.168Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339702b228ded279167"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-04-15T14:30:28.397Z"
+	},
+	"alertsEnabled": false,
+	"competitorId": {
+		"$oid": "6a3d33395a3276b3def28685"
+	},
+	"createdAt": {
+		"$date": "2026-06-16T03:26:54.312Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-07T15:23:52.841Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33394ef8431b6bb1613a"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-03-22T22:02:14.759Z"
+	},
+	"alertsEnabled": false,
+	"competitorId": {
+		"$oid": "6a3d333984f75c43c41906be"
+	},
+	"createdAt": {
+		"$date": "2026-06-02T20:06:48.315Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-02T02:56:19.553Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339562e672b4d07bb52"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-04-16T15:18:40.304Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d3339da71d8cb5d661093"
+	},
+	"createdAt": {
+		"$date": "2026-02-24T02:04:21.695Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-10T08:17:57.027Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339fab2a39cdd6e7750"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-06-15T10:43:14.368Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d3339610d95f59e76a9e8"
+	},
+	"createdAt": {
+		"$date": "2026-02-22T13:42:57.137Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-24T00:57:17.575Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333934f8d30a5fcb8449"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-03-28T06:00:22.223Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d33393ec5e187ea007900"
+	},
+	"createdAt": {
+		"$date": "2026-06-15T12:22:29.184Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-11T17:50:05.569Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33398cd3cb441f26a3e2"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-03-03T09:52:58.766Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d3339ff129fa783fd6d85"
+	},
+	"createdAt": {
+		"$date": "2026-01-11T16:36:23.028Z"
+	},
+	"notes": "Strong inbound brand — study their content.",
+	"updatedAt": {
+		"$date": "2026-06-07T04:33:25.632Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333990bd63dd29a111a9"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-05-19T00:19:40.629Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d33390b1bc76f76635d33"
+	},
+	"createdAt": {
+		"$date": "2026-04-24T03:13:19.721Z"
+	},
+	"notes": "Strong inbound brand — study their content.",
+	"updatedAt": {
+		"$date": "2026-06-17T00:39:22.227Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339a24ea4b1f9ef4f09"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-04-02T01:38:03.475Z"
+	},
+	"alertsEnabled": false,
+	"competitorId": {
+		"$oid": "6a3d33391229ec15f2038620"
+	},
+	"createdAt": {
+		"$date": "2026-03-23T10:05:14.902Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-05-30T16:47:16.756Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33396d565ddc0ed27e5a"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-01-13T23:56:46.722Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d33394024397cd3baab3e"
+	},
+	"createdAt": {
+		"$date": "2026-05-14T03:38:11.704Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-02T17:14:36.748Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339eb2719b01e838fae"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-05-18T06:43:53.859Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d333944447a4a8f4b4922"
+	},
+	"createdAt": {
+		"$date": "2026-06-16T19:34:35.781Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-01T11:42:21.533Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333978cf33ebcdaf516e"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-03-29T13:03:31.247Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d3339d8c7133e33778ba3"
+	},
+	"createdAt": {
+		"$date": "2026-06-15T00:32:26.45Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-05-26T18:31:40.262Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33399c419d9be2b37fc1"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-02-09T06:12:36.328Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d3339f69ec34319e12a54"
+	},
+	"createdAt": {
+		"$date": "2026-02-07T00:02:38.833Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-05T08:31:08.487Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333903c0ce965da4609c"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-01-30T02:27:28.093Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d33394e3a97dac785a2dd"
+	},
+	"createdAt": {
+		"$date": "2026-06-01T09:24:31.351Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-05-30T08:10:48.829Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333961cb4adfb0a341af"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-04-03T00:07:28.759Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d33397bb195ef91272c28"
+	},
+	"createdAt": {
+		"$date": "2026-05-27T08:00:41.185Z"
+	},
+	"notes": "Strong inbound brand — study their content.",
+	"updatedAt": {
+		"$date": "2026-06-08T21:13:32.112Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33396702e4c0720c1bea"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-02-13T01:44:38.548Z"
+	},
+	"alertsEnabled": false,
+	"competitorId": {
+		"$oid": "6a3d3339ff129fa783fd6d85"
+	},
+	"createdAt": {
+		"$date": "2026-01-14T09:38:51.018Z"
+	},
+	"notes": "Strong inbound brand — study their content.",
+	"updatedAt": {
+		"$date": "2026-06-08T00:23:07.532Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33398d25b94ee013e8bf"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-01-13T12:56:26.244Z"
+	},
+	"alertsEnabled": false,
+	"competitorId": {
+		"$oid": "6a3d33398498132cd775ccc6"
+	},
+	"createdAt": {
+		"$date": "2026-05-02T19:30:59.83Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-14T03:23:23.852Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33391962913cc0394c4f"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-06-17T06:46:35.157Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d33393ec5e187ea007900"
+	},
+	"createdAt": {
+		"$date": "2026-06-19T00:34:05.523Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-05-31T16:33:04.012Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33398c885607a780bce2"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-06-16T09:18:02.344Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d33398f7deaaf1dc0bc47"
+	},
+	"createdAt": {
+		"$date": "2026-03-02T21:17:25.591Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-18T18:33:35.728Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33390d0183bcca238156"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-03-10T11:33:33.584Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d333992ab3e109f4e1584"
+	},
+	"createdAt": {
+		"$date": "2026-02-15T16:28:30.806Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-05-31T22:18:21.851Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339f4e9918ee7251838"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-03-05T03:20:54.84Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d33395cdfd606cf4bcd3a"
+	},
+	"createdAt": {
+		"$date": "2026-05-11T17:17:32.141Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-13T19:39:40.068Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333978919b024a7d8435"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-01-29T04:06:46.736Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d3339dede2e41cd29c78a"
+	},
+	"createdAt": {
+		"$date": "2026-06-18T12:14:16.198Z"
+	},
+	"notes": "Monitor for hiring / expansion signals.",
+	"updatedAt": {
+		"$date": "2026-05-27T21:02:10.856Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333908583f2a8262196a"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-02-07T08:10:50.339Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d333906bcee6c9fccfc89"
+	},
+	"createdAt": {
+		"$date": "2026-02-26T23:28:12.362Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-05T02:48:54.517Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339b4a18f8958e2a3a5"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-02-20T09:13:10.204Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d33398498132cd775ccc6"
+	},
+	"createdAt": {
+		"$date": "2026-04-04T03:50:46.677Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-18T02:01:08.263Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339eb691c110b40be0d"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-05-05T06:20:01.718Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d33391229ec15f2038620"
+	},
+	"createdAt": {
+		"$date": "2026-01-24T21:04:50.731Z"
+	},
+	"notes": "Track product cadence; aggressive on launches.",
+	"updatedAt": {
+		"$date": "2026-06-18T03:12:01.934Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33399769670bd1bcb38c"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-06-20T20:45:19.493Z"
+	},
+	"alertsEnabled": false,
+	"competitorId": {
+		"$oid": "6a3d333919f17e065aa4aff1"
+	},
+	"createdAt": {
+		"$date": "2026-05-05T09:06:13.843Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-22T07:37:35.845Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33398811735d24e0e61b"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-05-14T12:08:40.239Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d3339e1fb0386adabedb4"
+	},
+	"createdAt": {
+		"$date": "2026-04-10T09:48:42.941Z"
+	},
+	"notes": "Monitor for hiring / expansion signals.",
+	"updatedAt": {
+		"$date": "2026-05-28T12:54:52.348Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33392011ff54334472e3"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-05-27T09:51:34.627Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d33395a3276b3def28685"
+	},
+	"createdAt": {
+		"$date": "2026-01-20T05:22:15.834Z"
+	},
+	"notes": "Monitor for hiring / expansion signals.",
+	"updatedAt": {
+		"$date": "2026-05-30T17:05:30.022Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339ac284238837053fa"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-03-04T08:23:10.786Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d333914b2cebd2b4042ce"
+	},
+	"createdAt": {
+		"$date": "2026-05-11T21:39:06.824Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-14T07:35:08.887Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339ac9df2102542bb85"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-05-14T21:51:05.466Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d3339e78c3bcf9f9916c9"
+	},
+	"createdAt": {
+		"$date": "2026-01-11T17:08:53.283Z"
+	},
+	"notes": "Overlap on enterprise accounts.",
+	"updatedAt": {
+		"$date": "2026-06-04T23:56:23.632Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339957532cf5271396f"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-03-19T02:36:11.796Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d3339e503e63a73cf9343"
+	},
+	"createdAt": {
+		"$date": "2026-06-15T15:21:28.99Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-05-29T12:04:05.43Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339e8358f1e1d7a50b7"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-04-21T04:13:14.42Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d333999134b98128315a6"
+	},
+	"createdAt": {
+		"$date": "2026-05-03T06:24:08.288Z"
+	},
+	"notes": "Monitor for hiring / expansion signals.",
+	"updatedAt": {
+		"$date": "2026-06-24T03:06:15.768Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333915cedf468fbdedf1"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-06-13T04:48:25.744Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d3339da71d8cb5d661093"
+	},
+	"createdAt": {
+		"$date": "2026-06-05T00:58:28.147Z"
+	},
+	"notes": "Overlap on enterprise accounts.",
+	"updatedAt": {
+		"$date": "2026-06-06T05:57:10.959Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333977b3b1813dcbc341"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-05-05T22:10:07.568Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d33390b1bc76f76635d33"
+	},
+	"createdAt": {
+		"$date": "2026-04-25T08:59:24.346Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-05-30T12:14:09.319Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339dc26f2785ee30e01"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-01-18T18:10:08.09Z"
+	},
+	"alertsEnabled": false,
+	"competitorId": {
+		"$oid": "6a3d3339f498175293d29263"
+	},
+	"createdAt": {
+		"$date": "2026-01-17T18:45:21.645Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-17T17:27:59.085Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33399786b6ceb182aa1a"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-03-29T01:50:45.469Z"
+	},
+	"alertsEnabled": false,
+	"competitorId": {
+		"$oid": "6a3d333914b2cebd2b4042ce"
+	},
+	"createdAt": {
+		"$date": "2026-05-20T10:44:02.067Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-16T11:47:57.896Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339894197052b762c6d"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-04-22T01:19:03.626Z"
+	},
+	"alertsEnabled": false,
+	"competitorId": {
+		"$oid": "6a3d333992ab3e109f4e1584"
+	},
+	"createdAt": {
+		"$date": "2026-04-05T08:45:57.269Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-25T01:46:39.623Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33392b693f8727e4fa8d"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-01-29T12:25:06.584Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d333999134b98128315a6"
+	},
+	"createdAt": {
+		"$date": "2026-02-24T06:33:26.303Z"
+	},
+	"notes": "Overlap on enterprise accounts.",
+	"updatedAt": {
+		"$date": "2026-06-21T06:55:05.924Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339b5a6fa55895870f3"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-06-07T03:19:28.502Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d3339e24b3209cc6549f2"
+	},
+	"createdAt": {
+		"$date": "2026-06-12T23:19:27.383Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-05-27T00:03:10.216Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339dc285d181a953201"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-05-14T12:48:59.794Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d33393ec5e187ea007900"
+	},
+	"createdAt": {
+		"$date": "2026-03-10T21:18:15.324Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-20T00:15:48.488Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33392a370ecebff32b2f"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-04-25T17:19:20.359Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d333914b2b77ef7bb2828"
+	},
+	"createdAt": {
+		"$date": "2026-04-25T00:21:42.627Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-14T11:53:16.975Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333939526e23d6d9405a"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-05-31T12:26:00.113Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d3339ea43f27abc4fca30"
+	},
+	"createdAt": {
+		"$date": "2026-03-29T09:17:05.857Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-04T18:58:21.679Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339ec55c98bdd30d589"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33398415bfc17d013b16"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-03-03T22:26:39.958Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d3339f69ec34319e12a54"
+	},
+	"createdAt": {
+		"$date": "2026-02-04T04:46:43.368Z"
+	},
+	"notes": "Strong inbound brand — study their content.",
+	"updatedAt": {
+		"$date": "2026-06-13T14:19:27.024Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339ec55c98bdd30d589"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339eb2a62a166b3f45e"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-03-13T09:54:22.762Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d3339ff129fa783fd6d85"
+	},
+	"createdAt": {
+		"$date": "2025-12-28T11:09:08.734Z"
+	},
+	"notes": "Track product cadence; aggressive on launches.",
+	"updatedAt": {
+		"$date": "2026-06-09T19:35:17.44Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339ec55c98bdd30d589"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333977173914a7b68da3"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-02-18T23:37:00.501Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d333904983e2fc427e1a7"
+	},
+	"createdAt": {
+		"$date": "2026-01-04T06:39:12.469Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-14T06:49:17.27Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339ec55c98bdd30d589"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339c60b9ed5e5d31232"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-01-20T19:26:56.686Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d33394e066513cf47971e"
+	},
+	"createdAt": {
+		"$date": "2026-06-10T09:05:24.925Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-05-29T11:29:32.275Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339ec55c98bdd30d589"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33398ebeabbb2f117da9"
+	},
+	"__v": 0,
+	"addedAt": {
+		"$date": "2026-06-01T22:06:14.485Z"
+	},
+	"alertsEnabled": true,
+	"competitorId": {
+		"$oid": "6a3d333999134b98128315a6"
+	},
+	"createdAt": {
+		"$date": "2026-03-02T10:33:09.187Z"
+	},
+	"notes": "",
+	"updatedAt": {
+		"$date": "2026-06-10T19:53:22.572Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339ec55c98bdd30d589"
+	}
+}]
+

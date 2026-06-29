@@ -1,0 +1,2521 @@
+[{
+	"_id": {
+		"$oid": "6a3d3339c2697c7ac8d94182"
+	},
+	"__v": 0,
+	"competitor": "Cloudflare",
+	"competitorId": {
+		"$oid": "6a3d3339f7328076cafa2d89"
+	},
+	"competitorName": "Cloudflare",
+	"createdAt": {
+		"$date": "2026-06-25T13:47:33.637Z"
+	},
+	"id": 5010,
+	"isRead": false,
+	"message": "Estimated market share for Cloudflare moved up 1.6 pts.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-06-25T13:47:33.637Z"
+	},
+	"type": "market_shift",
+	"updatedAt": {
+		"$date": "2026-06-25T13:55:05.353Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339bbde18c1871d49ca"
+	},
+	"__v": 0,
+	"competitor": "Flexport",
+	"competitorId": {
+		"$oid": "6a3d33398498132cd775ccc6"
+	},
+	"competitorName": "Flexport",
+	"createdAt": {
+		"$date": "2026-06-25T13:43:35.448Z"
+	},
+	"id": 5048,
+	"isRead": true,
+	"message": "Flexport was featured in a Logistics Tech industry report.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-06-25T13:43:35.448Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-06-25T13:55:05.362Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333961da166c32c572f3"
+	},
+	"__v": 0,
+	"competitor": "Udemy",
+	"competitorId": {
+		"$oid": "6a3d333919f17e065aa4aff1"
+	},
+	"competitorName": "Udemy",
+	"createdAt": {
+		"$date": "2026-06-25T13:41:48.233Z"
+	},
+	"id": 5051,
+	"isRead": true,
+	"message": "Udemy adjusted pro plan pricing by 10%.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-06-25T13:41:48.233Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-06-25T13:55:05.362Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33390dcbaf00cc32bed1"
+	},
+	"__v": 0,
+	"competitor": "CrowdStrike",
+	"competitorId": {
+		"$oid": "6a3d33395a3276b3def28685"
+	},
+	"competitorName": "CrowdStrike",
+	"createdAt": {
+		"$date": "2026-06-25T13:15:04.343Z"
+	},
+	"id": 5083,
+	"isRead": false,
+	"message": "CrowdStrike was featured in a Cybersecurity industry report.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-06-25T13:15:04.343Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-06-25T13:55:05.37Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339ee602b16bee7ca4c"
+	},
+	"__v": 0,
+	"competitor": "CoStar Group",
+	"competitorId": {
+		"$oid": "6a3d33394e066513cf47971e"
+	},
+	"competitorName": "CoStar Group",
+	"createdAt": {
+		"$date": "2026-06-25T13:07:18.51Z"
+	},
+	"id": 5006,
+	"isRead": false,
+	"message": "CoStar Group was featured in a Real Estate Tech industry report.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-06-25T13:07:18.51Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-06-25T13:55:05.352Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333918e3205107248f83"
+	},
+	"__v": 0,
+	"competitor": "Deel",
+	"competitorId": {
+		"$oid": "6a3d3339b0fde56b7f6485e4"
+	},
+	"competitorName": "Deel",
+	"createdAt": {
+		"$date": "2026-06-25T12:30:08.976Z"
+	},
+	"id": 5078,
+	"isRead": false,
+	"message": "Deel saw a 119% spike in social engagement this week.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-06-25T12:30:08.976Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-06-25T13:55:05.369Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339aed3ba7c34b0e518"
+	},
+	"__v": 0,
+	"competitor": "Brex",
+	"competitorId": {
+		"$oid": "6a3d33393b0545c1d8778c58"
+	},
+	"competitorName": "Brex",
+	"createdAt": {
+		"$date": "2026-06-25T11:36:50.078Z"
+	},
+	"id": 5038,
+	"isRead": false,
+	"message": "Brex announced a new product in Fintech.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-06-25T11:36:50.078Z"
+	},
+	"type": "product_launch",
+	"updatedAt": {
+		"$date": "2026-06-25T13:55:05.354Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333968a245d1b10e1a8e"
+	},
+	"__v": 0,
+	"competitor": "CrowdStrike",
+	"competitorId": {
+		"$oid": "6a3d33395a3276b3def28685"
+	},
+	"competitorName": "CrowdStrike",
+	"createdAt": {
+		"$date": "2026-06-25T09:49:31.998Z"
+	},
+	"id": 5035,
+	"isRead": false,
+	"message": "CrowdStrike adjusted basic plan pricing by 13%.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-06-25T09:49:31.998Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-06-25T10:39:20.131Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33394c2d4245839adb38"
+	},
+	"__v": 0,
+	"competitor": "CrowdStrike",
+	"competitorId": {
+		"$oid": "6a3d33395a3276b3def28685"
+	},
+	"competitorName": "CrowdStrike",
+	"createdAt": {
+		"$date": "2026-06-25T08:37:14.842Z"
+	},
+	"id": 5013,
+	"isRead": false,
+	"message": "CrowdStrike saw a 211% spike in social engagement this week.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-06-25T08:37:14.842Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-06-25T13:55:05.353Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339aca084cf8113da33"
+	},
+	"__v": 0,
+	"competitor": "Instructure",
+	"competitorId": {
+		"$oid": "6a3d3339ff129fa783fd6d85"
+	},
+	"competitorName": "Instructure",
+	"createdAt": {
+		"$date": "2026-06-25T06:00:59.392Z"
+	},
+	"id": 5059,
+	"isRead": true,
+	"message": "Instructure was featured in a EdTech industry report.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-06-25T06:00:59.392Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-06-25T13:55:05.362Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339dedca2009110c3c9"
+	},
+	"__v": 0,
+	"competitor": "Shopify",
+	"competitorId": {
+		"$oid": "6a3d333963a4217f35835ef3"
+	},
+	"competitorName": "Shopify",
+	"createdAt": {
+		"$date": "2026-06-24T22:51:00.467Z"
+	},
+	"id": 5028,
+	"isRead": true,
+	"message": "Shopify saw a 115% spike in social engagement this week.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-06-24T22:51:00.467Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-06-25T13:55:05.354Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33393e8c693f6bc6d980"
+	},
+	"__v": 0,
+	"competitor": "Stripe",
+	"competitorId": {
+		"$oid": "6a3d333904983e2fc427e1a7"
+	},
+	"competitorName": "Stripe",
+	"createdAt": {
+		"$date": "2026-06-24T21:01:33.075Z"
+	},
+	"id": 5075,
+	"isRead": true,
+	"message": "Stripe announced a new product in Fintech.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-06-24T21:01:33.075Z"
+	},
+	"type": "product_launch",
+	"updatedAt": {
+		"$date": "2026-06-25T13:55:05.369Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333936f357d3a5dca935"
+	},
+	"__v": 0,
+	"competitor": "HubSpot",
+	"competitorId": {
+		"$oid": "6a3d33397bb195ef91272c28"
+	},
+	"competitorName": "HubSpot",
+	"createdAt": {
+		"$date": "2026-06-24T13:32:02.602Z"
+	},
+	"id": 5014,
+	"isRead": false,
+	"message": "HubSpot saw a 148% spike in social engagement this week.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-06-24T13:32:02.602Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-06-25T06:48:49.68Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333920b3b093342a56a2"
+	},
+	"__v": 0,
+	"competitor": "Plaid",
+	"competitorId": {
+		"$oid": "6a3d33390c3410ae13d2e380"
+	},
+	"competitorName": "Plaid",
+	"createdAt": {
+		"$date": "2026-06-24T13:12:32.451Z"
+	},
+	"id": 5060,
+	"isRead": false,
+	"message": "Plaid was featured in a Fintech industry report.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-06-24T13:12:32.451Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-06-25T13:55:05.362Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339d8b84c630c14a101"
+	},
+	"__v": 0,
+	"competitor": "Duolingo",
+	"competitorId": {
+		"$oid": "6a3d333914b2b77ef7bb2828"
+	},
+	"competitorName": "Duolingo",
+	"createdAt": {
+		"$date": "2026-06-24T13:04:46.722Z"
+	},
+	"id": 5019,
+	"isRead": false,
+	"message": "Duolingo announced a new product in EdTech.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-06-24T13:04:46.722Z"
+	},
+	"type": "product_launch",
+	"updatedAt": {
+		"$date": "2026-06-25T13:55:05.353Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333961d1f001f4e099cb"
+	},
+	"__v": 0,
+	"competitor": "Compass",
+	"competitorId": {
+		"$oid": "6a3d3339e503e63a73cf9343"
+	},
+	"competitorName": "Compass",
+	"createdAt": {
+		"$date": "2026-06-24T07:04:50.194Z"
+	},
+	"id": 5077,
+	"isRead": true,
+	"message": "Compass saw a 45% spike in social engagement this week.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-06-24T07:04:50.194Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-06-24T12:08:53.171Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33398c4e5527b8cdbf61"
+	},
+	"__v": 0,
+	"competitor": "Coursera",
+	"competitorId": {
+		"$oid": "6a3d333906bcee6c9fccfc89"
+	},
+	"competitorName": "Coursera",
+	"createdAt": {
+		"$date": "2026-06-23T10:02:51.155Z"
+	},
+	"id": 5088,
+	"isRead": false,
+	"message": "Coursera saw a 91% spike in social engagement this week.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-06-23T10:02:51.155Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-06-24T14:47:04.282Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33395d5813547f3917db"
+	},
+	"__v": 0,
+	"competitor": "GoodRx",
+	"competitorId": {
+		"$oid": "6a3d3339085c3c0a29f2afd3"
+	},
+	"competitorName": "GoodRx",
+	"createdAt": {
+		"$date": "2026-06-23T08:56:58.926Z"
+	},
+	"id": 5045,
+	"isRead": true,
+	"message": "GoodRx adjusted free plan pricing by 32%.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-06-23T08:56:58.926Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-06-23T12:46:48.701Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333913b8a4377bc61ecc"
+	},
+	"__v": 0,
+	"competitor": "Duolingo",
+	"competitorId": {
+		"$oid": "6a3d333914b2b77ef7bb2828"
+	},
+	"competitorName": "Duolingo",
+	"createdAt": {
+		"$date": "2026-06-23T00:21:19.656Z"
+	},
+	"id": 5025,
+	"isRead": false,
+	"message": "Duolingo adjusted free plan pricing by 28%.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-06-23T00:21:19.656Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-06-24T18:24:31.72Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33399b2104399e556e98"
+	},
+	"__v": 0,
+	"competitor": "HubSpot",
+	"competitorId": {
+		"$oid": "6a3d33397bb195ef91272c28"
+	},
+	"competitorName": "HubSpot",
+	"createdAt": {
+		"$date": "2026-06-22T21:15:41.092Z"
+	},
+	"id": 5081,
+	"isRead": false,
+	"message": "Estimated market share for HubSpot moved down 1.1 pts.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-06-22T21:15:41.092Z"
+	},
+	"type": "market_shift",
+	"updatedAt": {
+		"$date": "2026-06-24T16:05:21.303Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339a5ac07c4cf04c174"
+	},
+	"__v": 0,
+	"competitor": "project44",
+	"competitorId": {
+		"$oid": "6a3d333999134b98128315a6"
+	},
+	"competitorName": "project44",
+	"createdAt": {
+		"$date": "2026-06-22T18:51:56.136Z"
+	},
+	"id": 5072,
+	"isRead": false,
+	"message": "Estimated market share for project44 moved down 0.8 pts.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-06-22T18:51:56.136Z"
+	},
+	"type": "market_shift",
+	"updatedAt": {
+		"$date": "2026-06-23T07:17:48.588Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339395c04a7f7e75fa2"
+	},
+	"__v": 0,
+	"competitor": "Brex",
+	"competitorId": {
+		"$oid": "6a3d33393b0545c1d8778c58"
+	},
+	"competitorName": "Brex",
+	"createdAt": {
+		"$date": "2026-06-22T11:23:19.962Z"
+	},
+	"id": 5003,
+	"isRead": false,
+	"message": "Brex was featured in a Fintech industry report.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-06-22T11:23:19.962Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-06-23T02:37:34.28Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33398b32d32199cb9e4a"
+	},
+	"__v": 0,
+	"competitor": "Khan Academy",
+	"competitorId": {
+		"$oid": "6a3d33394024397cd3baab3e"
+	},
+	"competitorName": "Khan Academy",
+	"createdAt": {
+		"$date": "2026-06-22T01:53:54.235Z"
+	},
+	"id": 5079,
+	"isRead": true,
+	"message": "Khan Academy saw a 201% spike in social engagement this week.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-06-22T01:53:54.235Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-06-22T05:32:31.88Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339c45575c56cfacd8f"
+	},
+	"__v": 0,
+	"competitor": "Doximity",
+	"competitorId": {
+		"$oid": "6a3d3339b8ce3cf154ef5725"
+	},
+	"competitorName": "Doximity",
+	"createdAt": {
+		"$date": "2026-06-21T21:56:23.206Z"
+	},
+	"id": 5046,
+	"isRead": false,
+	"message": "Doximity announced a new product in Healthtech.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-06-21T21:56:23.206Z"
+	},
+	"type": "product_launch",
+	"updatedAt": {
+		"$date": "2026-06-22T12:23:58.961Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339b654351a2648039b"
+	},
+	"__v": 0,
+	"competitor": "Teladoc Health",
+	"competitorId": {
+		"$oid": "6a3d333914b2cebd2b4042ce"
+	},
+	"competitorName": "Teladoc Health",
+	"createdAt": {
+		"$date": "2026-06-17T13:43:56.736Z"
+	},
+	"id": 5004,
+	"isRead": true,
+	"message": "Activity detected for Teladoc Health.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-06-17T13:43:56.736Z"
+	},
+	"type": "other",
+	"updatedAt": {
+		"$date": "2026-06-18T00:39:18.645Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339d40f703192f442e6"
+	},
+	"__v": 0,
+	"competitor": "Workday",
+	"competitorId": {
+		"$oid": "6a3d3339f0541f304dc1f2f3"
+	},
+	"competitorName": "Workday",
+	"createdAt": {
+		"$date": "2026-06-17T12:49:38.791Z"
+	},
+	"id": 5039,
+	"isRead": true,
+	"message": "Workday saw a 184% spike in social engagement this week.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-06-17T12:49:38.791Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-06-18T17:06:37.278Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333922360d667beae7a2"
+	},
+	"__v": 0,
+	"competitor": "Compass",
+	"competitorId": {
+		"$oid": "6a3d3339e503e63a73cf9343"
+	},
+	"competitorName": "Compass",
+	"createdAt": {
+		"$date": "2026-06-17T04:15:12.173Z"
+	},
+	"id": 5052,
+	"isRead": true,
+	"message": "Compass was featured in a Real Estate Tech industry report.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-06-17T04:15:12.173Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-06-18T11:26:17.2Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33391593630a5a4ce73e"
+	},
+	"__v": 0,
+	"competitor": "Rippling",
+	"competitorId": {
+		"$oid": "6a3d33390dc016a3661a5203"
+	},
+	"competitorName": "Rippling",
+	"createdAt": {
+		"$date": "2026-06-16T19:37:32.736Z"
+	},
+	"id": 5082,
+	"isRead": true,
+	"message": "Activity detected for Rippling.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-06-16T19:37:32.736Z"
+	},
+	"type": "other",
+	"updatedAt": {
+		"$date": "2026-06-18T04:55:29.56Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339a80d78c033db08a2"
+	},
+	"__v": 0,
+	"competitor": "Anthropic",
+	"competitorId": {
+		"$oid": "6a3d33394e3a97dac785a2dd"
+	},
+	"competitorName": "Anthropic",
+	"createdAt": {
+		"$date": "2026-06-16T02:50:03.163Z"
+	},
+	"id": 5024,
+	"isRead": false,
+	"message": "Anthropic adjusted pro plan pricing by 25%.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-06-16T02:50:03.163Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-06-16T18:37:03.507Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339979980260a430122"
+	},
+	"__v": 0,
+	"competitor": "Chegg",
+	"competitorId": {
+		"$oid": "6a3d3339f69ec34319e12a54"
+	},
+	"competitorName": "Chegg",
+	"createdAt": {
+		"$date": "2026-06-15T15:42:54.452Z"
+	},
+	"id": 5011,
+	"isRead": true,
+	"message": "Chegg saw a 90% spike in social engagement this week.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-06-15T15:42:54.452Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-06-16T17:29:02.421Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339258606f11a920a14"
+	},
+	"__v": 0,
+	"competitor": "Brex",
+	"competitorId": {
+		"$oid": "6a3d33393b0545c1d8778c58"
+	},
+	"competitorName": "Brex",
+	"createdAt": {
+		"$date": "2026-06-11T11:42:58.005Z"
+	},
+	"id": 5063,
+	"isRead": true,
+	"message": "Brex saw a 155% spike in social engagement this week.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-06-11T11:42:58.005Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-06-11T18:09:51.732Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339daa2450bc0ba6cd6"
+	},
+	"__v": 0,
+	"competitor": "CrowdStrike",
+	"competitorId": {
+		"$oid": "6a3d33395a3276b3def28685"
+	},
+	"competitorName": "CrowdStrike",
+	"createdAt": {
+		"$date": "2026-06-11T03:57:23.343Z"
+	},
+	"id": 5036,
+	"isRead": true,
+	"message": "CrowdStrike was featured in a Cybersecurity industry report.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-06-11T03:57:23.343Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-06-12T03:40:14.976Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339c6ec9d8c3814ea68"
+	},
+	"__v": 0,
+	"competitor": "Khan Academy",
+	"competitorId": {
+		"$oid": "6a3d33394024397cd3baab3e"
+	},
+	"competitorName": "Khan Academy",
+	"createdAt": {
+		"$date": "2026-06-10T15:56:06.894Z"
+	},
+	"id": 5022,
+	"isRead": true,
+	"message": "Khan Academy adjusted basic plan pricing by 29%.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-06-10T15:56:06.894Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-06-12T06:16:36.72Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339d77ccf1cd5d97bd3"
+	},
+	"__v": 0,
+	"competitor": "Rippling",
+	"competitorId": {
+		"$oid": "6a3d33390dc016a3661a5203"
+	},
+	"competitorName": "Rippling",
+	"createdAt": {
+		"$date": "2026-06-09T18:50:27.165Z"
+	},
+	"id": 5058,
+	"isRead": true,
+	"message": "Rippling adjusted enterprise plan pricing by 25%.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-06-09T18:50:27.165Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-06-10T07:34:50.225Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339fc675c5c8ab0235b"
+	},
+	"__v": 0,
+	"competitor": "OpenAI",
+	"competitorId": {
+		"$oid": "6a3d333944447a4a8f4b4922"
+	},
+	"competitorName": "OpenAI",
+	"createdAt": {
+		"$date": "2026-06-09T09:23:59.878Z"
+	},
+	"id": 5002,
+	"isRead": true,
+	"message": "OpenAI saw a 58% spike in social engagement this week.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-06-09T09:23:59.878Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-06-11T00:11:35.671Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339665ce3649d90c4bf"
+	},
+	"__v": 0,
+	"competitor": "GoodRx",
+	"competitorId": {
+		"$oid": "6a3d3339085c3c0a29f2afd3"
+	},
+	"competitorName": "GoodRx",
+	"createdAt": {
+		"$date": "2026-06-08T15:03:42.373Z"
+	},
+	"id": 5090,
+	"isRead": true,
+	"message": "GoodRx saw a 192% spike in social engagement this week.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-06-08T15:03:42.373Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-06-09T01:05:18.571Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33393979293333c364f5"
+	},
+	"__v": 0,
+	"competitor": "Redfin",
+	"competitorId": {
+		"$oid": "6a3d3339e24b3209cc6549f2"
+	},
+	"competitorName": "Redfin",
+	"createdAt": {
+		"$date": "2026-06-06T04:32:14.242Z"
+	},
+	"id": 5015,
+	"isRead": true,
+	"message": "Redfin adjusted enterprise plan pricing by 17%.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-06-06T04:32:14.242Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-06-06T04:43:29.503Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339ed7a5823fbc4fb04"
+	},
+	"__v": 0,
+	"competitor": "Hugging Face",
+	"competitorId": {
+		"$oid": "6a3d3339e1fb0386adabedb4"
+	},
+	"competitorName": "Hugging Face",
+	"createdAt": {
+		"$date": "2026-06-05T15:05:41.986Z"
+	},
+	"id": 5074,
+	"isRead": true,
+	"message": "Hugging Face adjusted pro plan pricing by 29%.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-06-05T15:05:41.986Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-06-05T21:52:07.198Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339c3728ba8f7a56dad"
+	},
+	"__v": 0,
+	"competitor": "HubSpot",
+	"competitorId": {
+		"$oid": "6a3d33397bb195ef91272c28"
+	},
+	"competitorName": "HubSpot",
+	"createdAt": {
+		"$date": "2026-06-05T04:29:25.271Z"
+	},
+	"id": 5018,
+	"isRead": true,
+	"message": "HubSpot was featured in a SaaS industry report.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-06-05T04:29:25.271Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-06-05T11:32:04.301Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339c051bf402b027f6e"
+	},
+	"__v": 0,
+	"competitor": "Salesforce",
+	"competitorId": {
+		"$oid": "6a3d33390b1bc76f76635d33"
+	},
+	"competitorName": "Salesforce",
+	"createdAt": {
+		"$date": "2026-06-05T01:27:44.578Z"
+	},
+	"id": 5041,
+	"isRead": false,
+	"message": "Salesforce adjusted basic plan pricing by 28%.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-06-05T01:27:44.577Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-06-06T07:52:17.41Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33393cd3d3d26512b3a2"
+	},
+	"__v": 0,
+	"competitor": "Hugging Face",
+	"competitorId": {
+		"$oid": "6a3d3339e1fb0386adabedb4"
+	},
+	"competitorName": "Hugging Face",
+	"createdAt": {
+		"$date": "2026-06-04T03:06:09.49Z"
+	},
+	"id": 5029,
+	"isRead": true,
+	"message": "Hugging Face was featured in a AI / ML industry report.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-06-04T03:06:09.49Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-06-05T23:58:53.235Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33397ecb8f4e20e77555"
+	},
+	"__v": 0,
+	"competitor": "Shopify",
+	"competitorId": {
+		"$oid": "6a3d333963a4217f35835ef3"
+	},
+	"competitorName": "Shopify",
+	"createdAt": {
+		"$date": "2026-05-31T19:07:43.302Z"
+	},
+	"id": 5020,
+	"isRead": true,
+	"message": "Estimated market share for Shopify moved up 1.9 pts.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-05-31T19:07:43.302Z"
+	},
+	"type": "market_shift",
+	"updatedAt": {
+		"$date": "2026-06-01T05:16:16.513Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33394d6c3cc53ca807d2"
+	},
+	"__v": 0,
+	"competitor": "Duolingo",
+	"competitorId": {
+		"$oid": "6a3d333914b2b77ef7bb2828"
+	},
+	"competitorName": "Duolingo",
+	"createdAt": {
+		"$date": "2026-05-29T18:28:05.897Z"
+	},
+	"id": 5050,
+	"isRead": true,
+	"message": "Duolingo adjusted free plan pricing by 20%.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-05-29T18:28:05.897Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-05-31T07:51:43.59Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333907f9191afe568391"
+	},
+	"__v": 0,
+	"competitor": "Deel",
+	"competitorId": {
+		"$oid": "6a3d3339b0fde56b7f6485e4"
+	},
+	"competitorName": "Deel",
+	"createdAt": {
+		"$date": "2026-05-29T13:18:57.069Z"
+	},
+	"id": 5071,
+	"isRead": true,
+	"message": "Estimated market share for Deel moved up 1.3 pts.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-05-29T13:18:57.069Z"
+	},
+	"type": "market_shift",
+	"updatedAt": {
+		"$date": "2026-05-30T22:54:37.513Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339db2d360361fc673c"
+	},
+	"__v": 0,
+	"competitor": "Redfin",
+	"competitorId": {
+		"$oid": "6a3d3339e24b3209cc6549f2"
+	},
+	"competitorName": "Redfin",
+	"createdAt": {
+		"$date": "2026-05-29T05:16:17.646Z"
+	},
+	"id": 5073,
+	"isRead": true,
+	"message": "Redfin announced a new product in Real Estate Tech.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-05-29T05:16:17.646Z"
+	},
+	"type": "product_launch",
+	"updatedAt": {
+		"$date": "2026-05-30T02:29:03.791Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339e5d2fb2c482efbba"
+	},
+	"__v": 0,
+	"competitor": "Chime",
+	"competitorId": {
+		"$oid": "6a3d3339ea43f27abc4fca30"
+	},
+	"competitorName": "Chime",
+	"createdAt": {
+		"$date": "2026-05-28T22:19:58.592Z"
+	},
+	"id": 5009,
+	"isRead": false,
+	"message": "Chime was featured in a Fintech industry report.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-05-28T22:19:58.592Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-05-30T10:08:41.702Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333997d79899cef358a7"
+	},
+	"__v": 0,
+	"competitor": "GoodRx",
+	"competitorId": {
+		"$oid": "6a3d3339085c3c0a29f2afd3"
+	},
+	"competitorName": "GoodRx",
+	"createdAt": {
+		"$date": "2026-05-28T19:12:00.943Z"
+	},
+	"id": 5069,
+	"isRead": false,
+	"message": "GoodRx saw a 118% spike in social engagement this week.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-05-28T19:12:00.943Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-05-29T21:55:51.5Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339909bcf1e2f82e9d0"
+	},
+	"__v": 0,
+	"competitor": "Wayfair",
+	"competitorId": {
+		"$oid": "6a3d3339dede2e41cd29c78a"
+	},
+	"competitorName": "Wayfair",
+	"createdAt": {
+		"$date": "2026-05-28T17:28:26.055Z"
+	},
+	"id": 5008,
+	"isRead": true,
+	"message": "Wayfair adjusted unknown plan pricing by 21%.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-05-28T17:28:26.055Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-05-30T03:51:19.301Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33391861810e55031605"
+	},
+	"__v": 0,
+	"competitor": "Plaid",
+	"competitorId": {
+		"$oid": "6a3d33390c3410ae13d2e380"
+	},
+	"competitorName": "Plaid",
+	"createdAt": {
+		"$date": "2026-05-28T01:47:17.806Z"
+	},
+	"id": 5089,
+	"isRead": true,
+	"message": "Plaid was featured in a Fintech industry report.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-05-28T01:47:17.806Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-05-29T12:04:03.959Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333986a7b62fafe51625"
+	},
+	"__v": 0,
+	"competitor": "Etsy",
+	"competitorId": {
+		"$oid": "6a3d3339d8c7133e33778ba3"
+	},
+	"competitorName": "Etsy",
+	"createdAt": {
+		"$date": "2026-05-27T10:35:58.806Z"
+	},
+	"id": 5007,
+	"isRead": true,
+	"message": "Etsy adjusted basic plan pricing by 27%.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-05-27T10:35:58.806Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-05-27T17:08:02.277Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339ec55c98bdd30d589"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339eadef05846619966"
+	},
+	"__v": 0,
+	"competitor": "Cloudflare",
+	"competitorId": {
+		"$oid": "6a3d3339f7328076cafa2d89"
+	},
+	"competitorName": "Cloudflare",
+	"createdAt": {
+		"$date": "2026-05-26T12:39:32.924Z"
+	},
+	"id": 5080,
+	"isRead": true,
+	"message": "Activity detected for Cloudflare.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-05-26T12:39:32.924Z"
+	},
+	"type": "other",
+	"updatedAt": {
+		"$date": "2026-05-26T19:04:59.548Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33398fa01b787ba3a5d8"
+	},
+	"__v": 0,
+	"competitor": "Rippling",
+	"competitorId": {
+		"$oid": "6a3d33390dc016a3661a5203"
+	},
+	"competitorName": "Rippling",
+	"createdAt": {
+		"$date": "2026-05-26T07:20:24.929Z"
+	},
+	"id": 5037,
+	"isRead": true,
+	"message": "Activity detected for Rippling.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-05-26T07:20:24.929Z"
+	},
+	"type": "other",
+	"updatedAt": {
+		"$date": "2026-05-26T22:55:52.728Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339c4185cc986f62ce6"
+	},
+	"__v": 0,
+	"competitor": "Chegg",
+	"competitorId": {
+		"$oid": "6a3d3339f69ec34319e12a54"
+	},
+	"competitorName": "Chegg",
+	"createdAt": {
+		"$date": "2026-05-26T01:35:39.778Z"
+	},
+	"id": 5026,
+	"isRead": true,
+	"message": "Chegg was featured in a EdTech industry report.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-05-26T01:35:39.778Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-05-27T23:17:06.238Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339a9609e3da326f0ef"
+	},
+	"__v": 0,
+	"competitor": "Workday",
+	"competitorId": {
+		"$oid": "6a3d3339f0541f304dc1f2f3"
+	},
+	"competitorName": "Workday",
+	"createdAt": {
+		"$date": "2026-05-25T05:35:42.774Z"
+	},
+	"id": 5021,
+	"isRead": true,
+	"message": "Workday announced a new product in HR Tech.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-05-25T05:35:42.774Z"
+	},
+	"type": "product_launch",
+	"updatedAt": {
+		"$date": "2026-05-26T19:44:29.402Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339b74c1a4c69e8f30b"
+	},
+	"__v": 0,
+	"competitor": "Flexport",
+	"competitorId": {
+		"$oid": "6a3d33398498132cd775ccc6"
+	},
+	"competitorName": "Flexport",
+	"createdAt": {
+		"$date": "2026-05-24T23:20:28.756Z"
+	},
+	"id": 5031,
+	"isRead": true,
+	"message": "Flexport adjusted pro plan pricing by 20%.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-05-24T23:20:28.756Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-05-25T04:48:04.265Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33392a14e99d899e55fc"
+	},
+	"__v": 0,
+	"competitor": "Chime",
+	"competitorId": {
+		"$oid": "6a3d3339ea43f27abc4fca30"
+	},
+	"competitorName": "Chime",
+	"createdAt": {
+		"$date": "2026-05-24T21:37:37.019Z"
+	},
+	"id": 5034,
+	"isRead": true,
+	"message": "Chime was featured in a Fintech industry report.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-05-24T21:37:37.019Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-05-25T23:43:48.467Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339ad04ff2dafb35f34"
+	},
+	"__v": 0,
+	"competitor": "Brex",
+	"competitorId": {
+		"$oid": "6a3d33393b0545c1d8778c58"
+	},
+	"competitorName": "Brex",
+	"createdAt": {
+		"$date": "2026-05-24T20:15:06.737Z"
+	},
+	"id": 5040,
+	"isRead": true,
+	"message": "Brex was featured in a Fintech industry report.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-05-24T20:15:06.737Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-05-26T11:24:33.603Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339b17bf8816202aac4"
+	},
+	"__v": 0,
+	"competitor": "Anthropic",
+	"competitorId": {
+		"$oid": "6a3d33394e3a97dac785a2dd"
+	},
+	"competitorName": "Anthropic",
+	"createdAt": {
+		"$date": "2026-05-24T09:30:28.743Z"
+	},
+	"id": 5044,
+	"isRead": true,
+	"message": "Anthropic announced a new product in AI / ML.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-05-24T09:30:28.742Z"
+	},
+	"type": "product_launch",
+	"updatedAt": {
+		"$date": "2026-05-25T14:08:16.405Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333940e2cf23adbf44a6"
+	},
+	"__v": 0,
+	"competitor": "Duolingo",
+	"competitorId": {
+		"$oid": "6a3d333914b2b77ef7bb2828"
+	},
+	"competitorName": "Duolingo",
+	"createdAt": {
+		"$date": "2026-05-20T21:47:01.537Z"
+	},
+	"id": 5068,
+	"isRead": false,
+	"message": "Duolingo was featured in a EdTech industry report.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-05-20T21:47:01.537Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-05-22T19:08:27.954Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33396b80f925ef3442a9"
+	},
+	"__v": 0,
+	"competitor": "Teladoc Health",
+	"competitorId": {
+		"$oid": "6a3d333914b2cebd2b4042ce"
+	},
+	"competitorName": "Teladoc Health",
+	"createdAt": {
+		"$date": "2026-05-20T15:00:08.241Z"
+	},
+	"id": 5062,
+	"isRead": true,
+	"message": "Teladoc Health adjusted basic plan pricing by 18%.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-05-20T15:00:08.241Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-05-21T14:21:46.945Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339abdac835f382774d"
+	},
+	"__v": 0,
+	"competitor": "Cloudflare",
+	"competitorId": {
+		"$oid": "6a3d3339f7328076cafa2d89"
+	},
+	"competitorName": "Cloudflare",
+	"createdAt": {
+		"$date": "2026-05-19T18:32:03.287Z"
+	},
+	"id": 5042,
+	"isRead": false,
+	"message": "Cloudflare saw a 162% spike in social engagement this week.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-05-19T18:32:03.287Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-05-21T03:33:38.859Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33391081fecc171b5db4"
+	},
+	"__v": 0,
+	"competitor": "DataRobot",
+	"competitorId": {
+		"$oid": "6a3d3339e78c3bcf9f9916c9"
+	},
+	"competitorName": "DataRobot",
+	"createdAt": {
+		"$date": "2026-05-17T17:46:06.219Z"
+	},
+	"id": 5017,
+	"isRead": false,
+	"message": "Estimated market share for DataRobot moved up 0.3 pts.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-05-17T17:46:06.219Z"
+	},
+	"type": "market_shift",
+	"updatedAt": {
+		"$date": "2026-05-18T14:20:01.022Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333968f2c2bd18845b5f"
+	},
+	"__v": 0,
+	"competitor": "DataRobot",
+	"competitorId": {
+		"$oid": "6a3d3339e78c3bcf9f9916c9"
+	},
+	"competitorName": "DataRobot",
+	"createdAt": {
+		"$date": "2026-05-16T22:28:24.736Z"
+	},
+	"id": 5027,
+	"isRead": true,
+	"message": "DataRobot adjusted enterprise plan pricing by 17%.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-05-16T22:28:24.736Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-05-17T20:01:50.779Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33392a48e8e5d0aefbd6"
+	},
+	"__v": 0,
+	"competitor": "Zillow",
+	"competitorId": {
+		"$oid": "6a3d3339f498175293d29263"
+	},
+	"competitorName": "Zillow",
+	"createdAt": {
+		"$date": "2026-05-16T15:24:39.835Z"
+	},
+	"id": 5070,
+	"isRead": true,
+	"message": "Zillow was featured in a Real Estate Tech industry report.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-05-16T15:24:39.835Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-05-17T08:12:54.205Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339b516da5c4f12106f"
+	},
+	"__v": 0,
+	"competitor": "Udemy",
+	"competitorId": {
+		"$oid": "6a3d333919f17e065aa4aff1"
+	},
+	"competitorName": "Udemy",
+	"createdAt": {
+		"$date": "2026-05-16T11:48:03.928Z"
+	},
+	"id": 5012,
+	"isRead": true,
+	"message": "Udemy saw a 177% spike in social engagement this week.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-05-16T11:48:03.928Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-05-18T11:02:15.379Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339bbc8336b673edc3d"
+	},
+	"__v": 0,
+	"competitor": "Oscar Health",
+	"competitorId": {
+		"$oid": "6a3d333992ab3e109f4e1584"
+	},
+	"competitorName": "Oscar Health",
+	"createdAt": {
+		"$date": "2026-05-13T11:46:19.234Z"
+	},
+	"id": 5061,
+	"isRead": true,
+	"message": "Oscar Health announced a new product in Healthtech.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-05-13T11:46:19.234Z"
+	},
+	"type": "product_launch",
+	"updatedAt": {
+		"$date": "2026-05-15T07:19:08.232Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339ab748c81ac27d31f"
+	},
+	"__v": 0,
+	"competitor": "DigitalOcean",
+	"competitorId": {
+		"$oid": "6a3d33398f7deaaf1dc0bc47"
+	},
+	"competitorName": "DigitalOcean",
+	"createdAt": {
+		"$date": "2026-05-12T02:05:46.484Z"
+	},
+	"id": 5001,
+	"isRead": true,
+	"message": "DigitalOcean announced a new product in Cloud Infrastructure.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-05-12T02:05:46.484Z"
+	},
+	"type": "product_launch",
+	"updatedAt": {
+		"$date": "2026-05-13T06:01:50.72Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333919218bc95286a1c5"
+	},
+	"__v": 0,
+	"competitor": "GoodRx",
+	"competitorId": {
+		"$oid": "6a3d3339085c3c0a29f2afd3"
+	},
+	"competitorName": "GoodRx",
+	"createdAt": {
+		"$date": "2026-05-11T09:42:59.766Z"
+	},
+	"id": 5084,
+	"isRead": true,
+	"message": "Activity detected for GoodRx.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-05-11T09:42:59.766Z"
+	},
+	"type": "other",
+	"updatedAt": {
+		"$date": "2026-05-11T15:07:56.168Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33395125d2adce0af338"
+	},
+	"__v": 0,
+	"competitor": "Compass",
+	"competitorId": {
+		"$oid": "6a3d3339e503e63a73cf9343"
+	},
+	"competitorName": "Compass",
+	"createdAt": {
+		"$date": "2026-05-06T15:19:54.203Z"
+	},
+	"id": 5016,
+	"isRead": true,
+	"message": "Compass was featured in a Real Estate Tech industry report.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-05-06T15:19:54.203Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-05-06T23:30:29.574Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339ca4cc0660dbfd19a"
+	},
+	"__v": 0,
+	"competitor": "Chime",
+	"competitorId": {
+		"$oid": "6a3d3339ea43f27abc4fca30"
+	},
+	"competitorName": "Chime",
+	"createdAt": {
+		"$date": "2026-05-03T14:50:59.743Z"
+	},
+	"id": 5086,
+	"isRead": true,
+	"message": "Chime announced a new product in Fintech.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-05-03T14:50:59.743Z"
+	},
+	"type": "product_launch",
+	"updatedAt": {
+		"$date": "2026-05-04T17:45:22.739Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33398fa2fcd6e541b73a"
+	},
+	"__v": 0,
+	"competitor": "Khan Academy",
+	"competitorId": {
+		"$oid": "6a3d33394024397cd3baab3e"
+	},
+	"competitorName": "Khan Academy",
+	"createdAt": {
+		"$date": "2026-05-02T00:58:58.624Z"
+	},
+	"id": 5066,
+	"isRead": false,
+	"message": "Estimated market share for Khan Academy moved up 2.4 pts.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-05-02T00:58:58.624Z"
+	},
+	"type": "market_shift",
+	"updatedAt": {
+		"$date": "2026-05-02T23:10:06.971Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339e785dfbb0a4f466b"
+	},
+	"__v": 0,
+	"competitor": "Coursera",
+	"competitorId": {
+		"$oid": "6a3d333906bcee6c9fccfc89"
+	},
+	"competitorName": "Coursera",
+	"createdAt": {
+		"$date": "2026-05-01T03:05:26.788Z"
+	},
+	"id": 5057,
+	"isRead": true,
+	"message": "Coursera saw a 115% spike in social engagement this week.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-05-01T03:05:26.788Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-05-01T15:05:18.756Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33395ecd69c496600f76"
+	},
+	"__v": 0,
+	"competitor": "Zillow",
+	"competitorId": {
+		"$oid": "6a3d3339f498175293d29263"
+	},
+	"competitorName": "Zillow",
+	"createdAt": {
+		"$date": "2026-04-30T06:44:13.193Z"
+	},
+	"id": 5043,
+	"isRead": true,
+	"message": "Zillow saw a 110% spike in social engagement this week.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-04-30T06:44:13.193Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-05-01T03:54:10.199Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333913bf99f52a74bea2"
+	},
+	"__v": 0,
+	"competitor": "project44",
+	"competitorId": {
+		"$oid": "6a3d333999134b98128315a6"
+	},
+	"competitorName": "project44",
+	"createdAt": {
+		"$date": "2026-04-30T06:41:31.143Z"
+	},
+	"id": 5076,
+	"isRead": true,
+	"message": "project44 saw a 133% spike in social engagement this week.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-04-30T06:41:31.143Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-05-01T23:36:56.819Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33396b02df7d9a16721c"
+	},
+	"__v": 0,
+	"competitor": "Workday",
+	"competitorId": {
+		"$oid": "6a3d3339f0541f304dc1f2f3"
+	},
+	"competitorName": "Workday",
+	"createdAt": {
+		"$date": "2026-04-26T14:37:28.216Z"
+	},
+	"id": 5049,
+	"isRead": false,
+	"message": "Workday announced a new product in HR Tech.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-04-26T14:37:28.216Z"
+	},
+	"type": "product_launch",
+	"updatedAt": {
+		"$date": "2026-04-26T16:50:54.02Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d333964d6578b325b4389"
+	},
+	"__v": 0,
+	"competitor": "Deel",
+	"competitorId": {
+		"$oid": "6a3d3339b0fde56b7f6485e4"
+	},
+	"competitorName": "Deel",
+	"createdAt": {
+		"$date": "2026-04-25T16:15:27.226Z"
+	},
+	"id": 5067,
+	"isRead": true,
+	"message": "Deel adjusted pro plan pricing by 6%.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-04-25T16:15:27.226Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-04-27T11:05:33.705Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33397953bec85ee98360"
+	},
+	"__v": 0,
+	"competitor": "Shopify",
+	"competitorId": {
+		"$oid": "6a3d333963a4217f35835ef3"
+	},
+	"competitorName": "Shopify",
+	"createdAt": {
+		"$date": "2026-04-23T11:28:34.685Z"
+	},
+	"id": 5064,
+	"isRead": true,
+	"message": "Shopify adjusted pro plan pricing by 10%.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-04-23T11:28:34.685Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-04-24T18:48:33.108Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339cf393bea160a91c8"
+	},
+	"__v": 0,
+	"competitor": "Plaid",
+	"competitorId": {
+		"$oid": "6a3d33390c3410ae13d2e380"
+	},
+	"competitorName": "Plaid",
+	"createdAt": {
+		"$date": "2026-04-20T12:36:35.032Z"
+	},
+	"id": 5023,
+	"isRead": true,
+	"message": "Estimated market share for Plaid moved up 2.2 pts.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-04-20T12:36:35.032Z"
+	},
+	"type": "market_shift",
+	"updatedAt": {
+		"$date": "2026-04-21T05:54:42.43Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33395e8ba899b6a1fd11"
+	},
+	"__v": 0,
+	"competitor": "HubSpot",
+	"competitorId": {
+		"$oid": "6a3d33397bb195ef91272c28"
+	},
+	"competitorName": "HubSpot",
+	"createdAt": {
+		"$date": "2026-04-19T16:48:05.154Z"
+	},
+	"id": 5005,
+	"isRead": false,
+	"message": "Estimated market share for HubSpot moved up 0.6 pts.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-04-19T16:48:05.154Z"
+	},
+	"type": "market_shift",
+	"updatedAt": {
+		"$date": "2026-04-21T04:20:03.196Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339cbdc3e5afcdc03f3"
+	},
+	"__v": 0,
+	"competitor": "Shopify",
+	"competitorId": {
+		"$oid": "6a3d333963a4217f35835ef3"
+	},
+	"competitorName": "Shopify",
+	"createdAt": {
+		"$date": "2026-04-18T03:08:38.759Z"
+	},
+	"id": 5087,
+	"isRead": true,
+	"message": "Shopify saw a 103% spike in social engagement this week.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-04-18T03:08:38.759Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-04-19T12:28:13.445Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339bb9e6a81ef1d3ffd"
+	},
+	"__v": 0,
+	"competitor": "CrowdStrike",
+	"competitorId": {
+		"$oid": "6a3d33395a3276b3def28685"
+	},
+	"competitorName": "CrowdStrike",
+	"createdAt": {
+		"$date": "2026-04-16T23:04:22.249Z"
+	},
+	"id": 5056,
+	"isRead": true,
+	"message": "Activity detected for CrowdStrike.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-04-16T23:04:22.249Z"
+	},
+	"type": "other",
+	"updatedAt": {
+		"$date": "2026-04-17T02:50:04.214Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339d2f57741eec69f95"
+	},
+	"__v": 0,
+	"competitor": "Redfin",
+	"competitorId": {
+		"$oid": "6a3d3339e24b3209cc6549f2"
+	},
+	"competitorName": "Redfin",
+	"createdAt": {
+		"$date": "2026-04-14T18:59:59.738Z"
+	},
+	"id": 5085,
+	"isRead": true,
+	"message": "Redfin announced a new product in Real Estate Tech.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-04-14T18:59:59.738Z"
+	},
+	"type": "product_launch",
+	"updatedAt": {
+		"$date": "2026-04-16T04:31:47.587Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339f912707d03f19b4e"
+	},
+	"__v": 0,
+	"competitor": "project44",
+	"competitorId": {
+		"$oid": "6a3d333999134b98128315a6"
+	},
+	"competitorName": "project44",
+	"createdAt": {
+		"$date": "2026-04-11T16:44:29.421Z"
+	},
+	"id": 5033,
+	"isRead": true,
+	"message": "project44 announced a new product in Logistics Tech.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-04-11T16:44:29.421Z"
+	},
+	"type": "product_launch",
+	"updatedAt": {
+		"$date": "2026-04-12T14:12:47.717Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339faa37b02b7893dd2"
+	},
+	"__v": 0,
+	"competitor": "Shopify",
+	"competitorId": {
+		"$oid": "6a3d333963a4217f35835ef3"
+	},
+	"competitorName": "Shopify",
+	"createdAt": {
+		"$date": "2026-04-10T11:11:28.837Z"
+	},
+	"id": 5055,
+	"isRead": true,
+	"message": "Shopify saw a 133% spike in social engagement this week.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-04-10T11:11:28.837Z"
+	},
+	"type": "social_spike",
+	"updatedAt": {
+		"$date": "2026-04-11T19:07:46.609Z"
+	},
+	"userId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33394650a9cfa327793f"
+	},
+	"__v": 0,
+	"competitor": "Cloudflare",
+	"competitorId": {
+		"$oid": "6a3d3339f7328076cafa2d89"
+	},
+	"competitorName": "Cloudflare",
+	"createdAt": {
+		"$date": "2026-04-06T10:13:03.978Z"
+	},
+	"id": 5054,
+	"isRead": false,
+	"message": "Cloudflare announced a new product in Cloud Infrastructure.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-04-06T10:13:03.978Z"
+	},
+	"type": "product_launch",
+	"updatedAt": {
+		"$date": "2026-04-08T07:14:20.484Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33392da642a22dbf86ab"
+	},
+	"__v": 0,
+	"competitor": "Udemy",
+	"competitorId": {
+		"$oid": "6a3d333919f17e065aa4aff1"
+	},
+	"competitorName": "Udemy",
+	"createdAt": {
+		"$date": "2026-04-04T17:20:41.027Z"
+	},
+	"id": 5065,
+	"isRead": true,
+	"message": "Udemy was featured in a EdTech industry report.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-04-04T17:20:41.027Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-04-06T01:41:58.356Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33396726850a1795ca6b"
+	},
+	"__v": 0,
+	"competitor": "Notion",
+	"competitorId": {
+		"$oid": "6a3d3339f1520359db3541a1"
+	},
+	"competitorName": "Notion",
+	"createdAt": {
+		"$date": "2026-04-04T16:40:23.686Z"
+	},
+	"id": 5047,
+	"isRead": true,
+	"message": "Notion was featured in a SaaS industry report.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-04-04T16:40:23.686Z"
+	},
+	"type": "news_mention",
+	"updatedAt": {
+		"$date": "2026-04-05T22:10:22.846Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339ab2a737c7c4a8c51"
+	},
+	"__v": 0,
+	"competitor": "DigitalOcean",
+	"competitorId": {
+		"$oid": "6a3d33398f7deaaf1dc0bc47"
+	},
+	"competitorName": "DigitalOcean",
+	"createdAt": {
+		"$date": "2026-04-01T14:31:39.466Z"
+	},
+	"id": 5032,
+	"isRead": true,
+	"message": "DigitalOcean announced a new product in Cloud Infrastructure.",
+	"severity": "high",
+	"timestamp": {
+		"$date": "2026-04-01T14:31:39.466Z"
+	},
+	"type": "product_launch",
+	"updatedAt": {
+		"$date": "2026-04-01T21:35:03.843Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339eb6521297921c791"
+	},
+	"__v": 0,
+	"competitor": "Hugging Face",
+	"competitorId": {
+		"$oid": "6a3d3339e1fb0386adabedb4"
+	},
+	"competitorName": "Hugging Face",
+	"createdAt": {
+		"$date": "2026-03-30T05:00:06.974Z"
+	},
+	"id": 5030,
+	"isRead": true,
+	"message": "Hugging Face adjusted pro plan pricing by 14%.",
+	"severity": "medium",
+	"timestamp": {
+		"$date": "2026-03-30T05:00:06.974Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-03-30T10:51:05.726Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33398e88d7912a119c0c"
+	},
+	"__v": 0,
+	"competitor": "Workday",
+	"competitorId": {
+		"$oid": "6a3d3339f0541f304dc1f2f3"
+	},
+	"competitorName": "Workday",
+	"createdAt": {
+		"$date": "2026-03-28T11:27:52.188Z"
+	},
+	"id": 5053,
+	"isRead": true,
+	"message": "Workday adjusted pro plan pricing by 12%.",
+	"severity": "low",
+	"timestamp": {
+		"$date": "2026-03-28T11:27:52.188Z"
+	},
+	"type": "price_change",
+	"updatedAt": {
+		"$date": "2026-03-30T06:22:46.94Z"
+	},
+	"userId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	}
+}]
+

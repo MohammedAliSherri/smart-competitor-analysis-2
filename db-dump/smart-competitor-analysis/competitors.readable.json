@@ -1,0 +1,1846 @@
+[{
+	"_id": {
+		"$oid": "6a3d3339f498175293d29263"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-02-24T05:45:58.425Z"
+	},
+	"description": "Online real estate marketplace for buying, selling, and renting homes.",
+	"employees": 8000,
+	"founded": {
+		"$date": "2006-01-01T00:00:00Z"
+	},
+	"id": 1001,
+	"industry": "Real Estate Tech",
+	"lastScraped": {
+		"$date": "2026-06-25T03:39:53.566Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/zillow.com",
+	"marketShare": 47.21,
+	"metrics": {
+		"webTraffic": 282972,
+		"growthRate": 10.9,
+		"customerSatisfaction": 88.9
+	},
+	"name": "Zillow",
+	"ownerUserId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	},
+	"pricingTier": "pro",
+	"socialMedia": {
+		"twitter": 442326,
+		"linkedin": 442908,
+		"facebook": 290379
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-13T09:56:43.407Z"
+	},
+	"website": "https://zillow.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d33398f7deaaf1dc0bc47"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-11-19T20:35:31.673Z"
+	},
+	"description": "Cloud infrastructure provider for developers and startups.",
+	"employees": 1200,
+	"founded": {
+		"$date": "2011-01-01T00:00:00Z"
+	},
+	"id": 1002,
+	"industry": "Cloud Infrastructure",
+	"lastScraped": {
+		"$date": "2026-06-21T05:22:58.939Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/digitalocean.com",
+	"marketShare": 58.38,
+	"metrics": {
+		"webTraffic": 25910,
+		"growthRate": 6.9,
+		"customerSatisfaction": 84.4
+	},
+	"name": "DigitalOcean",
+	"ownerUserId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	},
+	"pricingTier": "pro",
+	"socialMedia": {
+		"twitter": 15848,
+		"linkedin": 42304,
+		"facebook": 21537
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-21T09:55:08.65Z"
+	},
+	"website": "https://digitalocean.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d333914b2cebd2b4042ce"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-03-22T01:17:33.807Z"
+	},
+	"description": "Virtual healthcare and telemedicine services.",
+	"employees": 5000,
+	"founded": {
+		"$date": "2002-01-01T00:00:00Z"
+	},
+	"id": 1003,
+	"industry": "Healthtech",
+	"lastScraped": {
+		"$date": "2026-06-13T14:40:51.316Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/teladoc.com",
+	"marketShare": 5.83,
+	"metrics": {
+		"webTraffic": 42790,
+		"growthRate": 23.1,
+		"customerSatisfaction": 75
+	},
+	"name": "Teladoc Health",
+	"ownerUserId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	},
+	"pricingTier": "basic",
+	"socialMedia": {
+		"twitter": 29361,
+		"linkedin": 41262,
+		"facebook": 66869
+	},
+	"status": "inactive",
+	"updatedAt": {
+		"$date": "2026-06-05T14:58:10.285Z"
+	},
+	"website": "https://teladoc.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d333963a4217f35835ef3"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-10-16T02:38:16.478Z"
+	},
+	"description": "Commerce platform for online stores and retail point-of-sale.",
+	"employees": 8300,
+	"founded": {
+		"$date": "2006-01-01T00:00:00Z"
+	},
+	"id": 1004,
+	"industry": "E-commerce",
+	"lastScraped": {
+		"$date": "2026-06-16T22:26:51.271Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/shopify.com",
+	"marketShare": 54.01,
+	"metrics": {
+		"webTraffic": 202535,
+		"growthRate": 9.7,
+		"customerSatisfaction": 89.2
+	},
+	"name": "Shopify",
+	"ownerUserId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	},
+	"pricingTier": "pro",
+	"socialMedia": {
+		"twitter": 237239,
+		"linkedin": 74978,
+		"facebook": 286593
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-12T05:25:35.64Z"
+	},
+	"website": "https://shopify.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d33395a3276b3def28685"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-10-17T14:42:30.467Z"
+	},
+	"description": "Cloud-native endpoint protection and threat intelligence.",
+	"employees": 8000,
+	"founded": {
+		"$date": "2011-01-01T00:00:00Z"
+	},
+	"id": 1005,
+	"industry": "Cybersecurity",
+	"lastScraped": {
+		"$date": "2026-06-17T05:51:48.242Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/crowdstrike.com",
+	"marketShare": 63.89,
+	"metrics": {
+		"webTraffic": 2095,
+		"growthRate": 66.2,
+		"customerSatisfaction": 75.7
+	},
+	"name": "CrowdStrike",
+	"ownerUserId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	},
+	"pricingTier": "basic",
+	"socialMedia": {
+		"twitter": 2133,
+		"linkedin": 3068,
+		"facebook": 1002
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-25T07:38:42.484Z"
+	},
+	"website": "https://crowdstrike.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d3339f0541f304dc1f2f3"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-03-08T16:45:35.739Z"
+	},
+	"description": "Enterprise cloud applications for finance and HR.",
+	"employees": 19000,
+	"founded": {
+		"$date": "2005-01-01T00:00:00Z"
+	},
+	"id": 1006,
+	"industry": "HR Tech",
+	"lastScraped": {
+		"$date": "2026-06-17T00:49:59.778Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/workday.com",
+	"marketShare": 6.79,
+	"metrics": {
+		"webTraffic": 37432,
+		"growthRate": 40.2,
+		"customerSatisfaction": 87.6
+	},
+	"name": "Workday",
+	"ownerUserId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	},
+	"pricingTier": "pro",
+	"socialMedia": {
+		"twitter": 15899,
+		"linkedin": 32420,
+		"facebook": 14279
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-23T20:38:04.414Z"
+	},
+	"website": "https://workday.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d33390b1bc76f76635d33"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-13T14:38:09.77Z"
+	},
+	"description": "Cloud-based customer relationship management (CRM) platform.",
+	"employees": 72000,
+	"founded": {
+		"$date": "1999-01-01T00:00:00Z"
+	},
+	"id": 1007,
+	"industry": "SaaS",
+	"lastScraped": {
+		"$date": "2026-06-24T17:24:58.018Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/salesforce.com",
+	"marketShare": 0.15,
+	"metrics": {
+		"webTraffic": 3383,
+		"growthRate": 77.6,
+		"customerSatisfaction": 75.2
+	},
+	"name": "Salesforce",
+	"ownerUserId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	},
+	"pricingTier": "basic",
+	"socialMedia": {
+		"twitter": 4445,
+		"linkedin": 6619,
+		"facebook": 4855
+	},
+	"status": "inactive",
+	"updatedAt": {
+		"$date": "2026-06-07T21:14:28.018Z"
+	},
+	"website": "https://salesforce.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d3339e24b3209cc6549f2"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-11-07T01:12:57.808Z"
+	},
+	"description": "Technology-powered residential real estate brokerage.",
+	"employees": 4000,
+	"founded": {
+		"$date": "2004-01-01T00:00:00Z"
+	},
+	"id": 1008,
+	"industry": "Real Estate Tech",
+	"lastScraped": {
+		"$date": "2026-06-14T08:27:34.563Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/redfin.com",
+	"marketShare": 10.01,
+	"metrics": {
+		"webTraffic": 59973,
+		"growthRate": 42.7,
+		"customerSatisfaction": 74.2
+	},
+	"name": "Redfin",
+	"ownerUserId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	},
+	"pricingTier": "enterprise",
+	"socialMedia": {
+		"twitter": 58017,
+		"linkedin": 70944,
+		"facebook": 81184
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-10T16:28:09.213Z"
+	},
+	"website": "https://redfin.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d333906bcee6c9fccfc89"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-01-31T22:43:51.101Z"
+	},
+	"description": "Online learning platform with university and industry courses.",
+	"employees": 1200,
+	"founded": {
+		"$date": "2012-01-01T00:00:00Z"
+	},
+	"id": 1009,
+	"industry": "EdTech",
+	"lastScraped": {
+		"$date": "2026-06-15T13:36:14.228Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/coursera.org",
+	"marketShare": 1.97,
+	"metrics": {
+		"webTraffic": 6432,
+		"growthRate": 69.2,
+		"customerSatisfaction": 77.4
+	},
+	"name": "Coursera",
+	"ownerUserId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	},
+	"pricingTier": "basic",
+	"socialMedia": {
+		"twitter": 10516,
+		"linkedin": 11115,
+		"facebook": 21726
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-25T05:37:11.961Z"
+	},
+	"website": "https://coursera.org"
+},
+{
+	"_id": {
+		"$oid": "6a3d333944447a4a8f4b4922"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-01-13T07:51:48.978Z"
+	},
+	"description": "AI research and products including ChatGPT and GPT models.",
+	"employees": 2000,
+	"founded": {
+		"$date": "2015-01-01T00:00:00Z"
+	},
+	"id": 1010,
+	"industry": "AI / ML",
+	"lastScraped": {
+		"$date": "2026-06-21T19:04:38.313Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/openai.com",
+	"marketShare": 2.93,
+	"metrics": {
+		"webTraffic": 28152,
+		"growthRate": 20.4,
+		"customerSatisfaction": 81.3
+	},
+	"name": "OpenAI",
+	"ownerUserId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	},
+	"pricingTier": "pro",
+	"socialMedia": {
+		"twitter": 37555,
+		"linkedin": 44894,
+		"facebook": 39084
+	},
+	"status": "inactive",
+	"updatedAt": {
+		"$date": "2026-06-07T09:47:54.732Z"
+	},
+	"website": "https://openai.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d333914b2b77ef7bb2828"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-12-30T05:19:11.693Z"
+	},
+	"description": "Gamified language-learning app.",
+	"employees": 800,
+	"founded": {
+		"$date": "2011-01-01T00:00:00Z"
+	},
+	"id": 1011,
+	"industry": "EdTech",
+	"lastScraped": {
+		"$date": "2026-06-14T00:35:39.424Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/duolingo.com",
+	"marketShare": 0.41,
+	"metrics": {
+		"webTraffic": 1348,
+		"growthRate": 24.3,
+		"customerSatisfaction": 84.9
+	},
+	"name": "Duolingo",
+	"ownerUserId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	},
+	"pricingTier": "free",
+	"socialMedia": {
+		"twitter": 3256,
+		"linkedin": 2891,
+		"facebook": 5950
+	},
+	"status": "inactive",
+	"updatedAt": {
+		"$date": "2026-06-25T07:42:15.334Z"
+	},
+	"website": "https://duolingo.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d333984f75c43c41906be"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-11-25T15:32:28.099Z"
+	},
+	"description": "SaaS e-commerce platform for growing businesses.",
+	"employees": 1100,
+	"founded": {
+		"$date": "2009-01-01T00:00:00Z"
+	},
+	"id": 1012,
+	"industry": "E-commerce",
+	"lastScraped": {
+		"$date": "2026-06-20T08:52:12.221Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/bigcommerce.com",
+	"marketShare": 0.55,
+	"metrics": {
+		"webTraffic": 2056,
+		"growthRate": 13.6,
+		"customerSatisfaction": 73.1
+	},
+	"name": "BigCommerce",
+	"ownerUserId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	},
+	"pricingTier": "basic",
+	"socialMedia": {
+		"twitter": 2716,
+		"linkedin": 1848,
+		"facebook": 2180
+	},
+	"status": "archived",
+	"updatedAt": {
+		"$date": "2026-06-20T12:32:41.704Z"
+	},
+	"website": "https://bigcommerce.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d3339d8c7133e33778ba3"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-09-14T18:13:05.261Z"
+	},
+	"description": "Global marketplace for handmade and vintage goods.",
+	"employees": 2400,
+	"founded": {
+		"$date": "2005-01-01T00:00:00Z"
+	},
+	"id": 1013,
+	"industry": "E-commerce",
+	"lastScraped": {
+		"$date": "2026-06-24T12:17:59.698Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/etsy.com",
+	"marketShare": 4.32,
+	"metrics": {
+		"webTraffic": 16214,
+		"growthRate": 16.6,
+		"customerSatisfaction": 88.1
+	},
+	"name": "Etsy",
+	"ownerUserId": {
+		"$oid": "6a3d3339ec55c98bdd30d589"
+	},
+	"pricingTier": "basic",
+	"socialMedia": {
+		"twitter": 21064,
+		"linkedin": 9364,
+		"facebook": 28850
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-07T11:58:27.779Z"
+	},
+	"website": "https://etsy.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d33397bb195ef91272c28"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-04-25T11:39:12.205Z"
+	},
+	"description": "Inbound marketing, sales, and CRM software.",
+	"employees": 8000,
+	"founded": {
+		"$date": "2006-01-01T00:00:00Z"
+	},
+	"id": 1014,
+	"industry": "SaaS",
+	"lastScraped": {
+		"$date": "2026-06-18T10:22:28.262Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/hubspot.com",
+	"marketShare": 0.09,
+	"metrics": {
+		"webTraffic": 2023,
+		"growthRate": 74.6,
+		"customerSatisfaction": 78.1
+	},
+	"name": "HubSpot",
+	"ownerUserId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	},
+	"pricingTier": "free",
+	"socialMedia": {
+		"twitter": 1289,
+		"linkedin": 1618,
+		"facebook": 835
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-22T11:04:55.228Z"
+	},
+	"website": "https://hubspot.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d33391229ec15f2038620"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-01-16T17:13:21.141Z"
+	},
+	"description": "Team collaboration and developer tools (Jira, Confluence).",
+	"employees": 12000,
+	"founded": {
+		"$date": "2002-01-01T00:00:00Z"
+	},
+	"id": 1015,
+	"industry": "SaaS",
+	"lastScraped": {
+		"$date": "2026-06-22T00:31:03.292Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/atlassian.com",
+	"marketShare": 24.3,
+	"metrics": {
+		"webTraffic": 550187,
+		"growthRate": 17.7,
+		"customerSatisfaction": 75.5
+	},
+	"name": "Atlassian",
+	"ownerUserId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	},
+	"pricingTier": "enterprise",
+	"socialMedia": {
+		"twitter": 149396,
+		"linkedin": 384940,
+		"facebook": 249717
+	},
+	"status": "archived",
+	"updatedAt": {
+		"$date": "2026-06-18T14:59:23.168Z"
+	},
+	"website": "https://atlassian.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d33394e3a97dac785a2dd"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-02-18T15:02:18.289Z"
+	},
+	"description": "AI safety company and maker of the Claude models.",
+	"employees": 1000,
+	"founded": {
+		"$date": "2021-01-01T00:00:00Z"
+	},
+	"id": 1016,
+	"industry": "AI / ML",
+	"lastScraped": {
+		"$date": "2026-06-22T11:48:51.457Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/anthropic.com",
+	"marketShare": 8.56,
+	"metrics": {
+		"webTraffic": 82087,
+		"growthRate": 7.4,
+		"customerSatisfaction": 75.2
+	},
+	"name": "Anthropic",
+	"ownerUserId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	},
+	"pricingTier": "pro",
+	"socialMedia": {
+		"twitter": 57243,
+		"linkedin": 84999,
+		"facebook": 105071
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-12T16:49:05.852Z"
+	},
+	"website": "https://anthropic.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d33398498132cd775ccc6"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-04-21T22:18:42.365Z"
+	},
+	"description": "Technology-driven freight forwarding and supply chain platform.",
+	"employees": 2500,
+	"founded": {
+		"$date": "2013-01-01T00:00:00Z"
+	},
+	"id": 1017,
+	"industry": "Logistics Tech",
+	"lastScraped": {
+		"$date": "2026-06-18T05:49:55.546Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/flexport.com",
+	"marketShare": 42.48,
+	"metrics": {
+		"webTraffic": 59204,
+		"growthRate": 15.8,
+		"customerSatisfaction": 73.4
+	},
+	"name": "Flexport",
+	"ownerUserId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	},
+	"pricingTier": "pro",
+	"socialMedia": {
+		"twitter": 24877,
+		"linkedin": 61604,
+		"facebook": 32093
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-18T06:28:01.671Z"
+	},
+	"website": "https://flexport.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d3339f69ec34319e12a54"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-10-31T16:37:02.57Z"
+	},
+	"description": "Online learning, textbook rentals, and study help.",
+	"employees": 2000,
+	"founded": {
+		"$date": "2005-01-01T00:00:00Z"
+	},
+	"id": 1018,
+	"industry": "EdTech",
+	"lastScraped": {
+		"$date": "2026-06-19T07:32:20.037Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/chegg.com",
+	"marketShare": 2.53,
+	"metrics": {
+		"webTraffic": 8275,
+		"growthRate": 33,
+		"customerSatisfaction": 84.7
+	},
+	"name": "Chegg",
+	"ownerUserId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	},
+	"pricingTier": "free",
+	"socialMedia": {
+		"twitter": 7892,
+		"linkedin": 5059,
+		"facebook": 4567
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-16T11:34:39.356Z"
+	},
+	"website": "https://chegg.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d33395cdfd606cf4bcd3a"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-12-27T05:08:42.691Z"
+	},
+	"description": "Work management platform for teams.",
+	"employees": 1900,
+	"founded": {
+		"$date": "2008-01-01T00:00:00Z"
+	},
+	"id": 1019,
+	"industry": "SaaS",
+	"lastScraped": {
+		"$date": "2026-06-23T01:26:16.093Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/asana.com",
+	"marketShare": 2.2,
+	"metrics": {
+		"webTraffic": 49852,
+		"growthRate": 23.4,
+		"customerSatisfaction": 92.6
+	},
+	"name": "Asana",
+	"ownerUserId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	},
+	"pricingTier": "basic",
+	"socialMedia": {
+		"twitter": 16488,
+		"linkedin": 37684,
+		"facebook": 13712
+	},
+	"status": "archived",
+	"updatedAt": {
+		"$date": "2026-06-10T22:00:38.519Z"
+	},
+	"website": "https://asana.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d3339b8ce3cf154ef5725"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-01-13T22:03:29.675Z"
+	},
+	"description": "Professional medical network for U.S. clinicians.",
+	"employees": 900,
+	"founded": {
+		"$date": "2010-01-01T00:00:00Z"
+	},
+	"id": 1020,
+	"industry": "Healthtech",
+	"lastScraped": {
+		"$date": "2026-06-14T04:29:25.299Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/doximity.com",
+	"marketShare": 55.55,
+	"metrics": {
+		"webTraffic": 408057,
+		"growthRate": 19.3,
+		"customerSatisfaction": 90.6
+	},
+	"name": "Doximity",
+	"ownerUserId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	},
+	"pricingTier": "pro",
+	"socialMedia": {
+		"twitter": 388674,
+		"linkedin": 494692,
+		"facebook": 570767
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-21T04:17:34.365Z"
+	},
+	"website": "https://doximity.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d3339e1fb0386adabedb4"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-21T06:11:21.456Z"
+	},
+	"description": "Open-source platform and hub for machine-learning models.",
+	"employees": 300,
+	"founded": {
+		"$date": "2016-01-01T00:00:00Z"
+	},
+	"id": 1021,
+	"industry": "AI / ML",
+	"lastScraped": {
+		"$date": "2026-06-23T08:27:41.249Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/huggingface.co",
+	"marketShare": 6.9,
+	"metrics": {
+		"webTraffic": 66228,
+		"growthRate": 35.2,
+		"customerSatisfaction": 76.6
+	},
+	"name": "Hugging Face",
+	"ownerUserId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	},
+	"pricingTier": "pro",
+	"socialMedia": {
+		"twitter": 44707,
+		"linkedin": 65479,
+		"facebook": 73478
+	},
+	"status": "inactive",
+	"updatedAt": {
+		"$date": "2026-06-20T15:03:24.666Z"
+	},
+	"website": "https://huggingface.co"
+},
+{
+	"_id": {
+		"$oid": "6a3d3339d26ff4b593c1e2fe"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-11-08T15:10:04.216Z"
+	},
+	"description": "HR software for small and medium-sized businesses.",
+	"employees": 1500,
+	"founded": {
+		"$date": "2008-01-01T00:00:00Z"
+	},
+	"id": 1022,
+	"industry": "HR Tech",
+	"lastScraped": {
+		"$date": "2026-06-21T22:42:35.166Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/bamboohr.com",
+	"marketShare": 4.77,
+	"metrics": {
+		"webTraffic": 26281,
+		"growthRate": 35.8,
+		"customerSatisfaction": 77.5
+	},
+	"name": "BambooHR",
+	"ownerUserId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	},
+	"pricingTier": "enterprise",
+	"socialMedia": {
+		"twitter": 28565,
+		"linkedin": 28670,
+		"facebook": 25696
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-10T04:33:00.118Z"
+	},
+	"website": "https://bamboohr.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d333919f17e065aa4aff1"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-02-22T14:35:42.468Z"
+	},
+	"description": "Online marketplace for skills-based courses.",
+	"employees": 1700,
+	"founded": {
+		"$date": "2010-01-01T00:00:00Z"
+	},
+	"id": 1023,
+	"industry": "EdTech",
+	"lastScraped": {
+		"$date": "2026-06-20T09:14:58.043Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/udemy.com",
+	"marketShare": 11.59,
+	"metrics": {
+		"webTraffic": 37846,
+		"growthRate": 41.9,
+		"customerSatisfaction": 83.8
+	},
+	"name": "Udemy",
+	"ownerUserId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	},
+	"pricingTier": "pro",
+	"socialMedia": {
+		"twitter": 66193,
+		"linkedin": 50076,
+		"facebook": 63463
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-09T06:14:01.28Z"
+	},
+	"website": "https://udemy.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d33394024397cd3baab3e"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-01-22T17:43:57.758Z"
+	},
+	"description": "Nonprofit providing free online education.",
+	"employees": 300,
+	"founded": {
+		"$date": "2008-01-01T00:00:00Z"
+	},
+	"id": 1024,
+	"industry": "EdTech",
+	"lastScraped": {
+		"$date": "2026-06-21T06:25:45.185Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/khanacademy.org",
+	"marketShare": 0.55,
+	"metrics": {
+		"webTraffic": 1809,
+		"growthRate": 25.4,
+		"customerSatisfaction": 85.9
+	},
+	"name": "Khan Academy",
+	"ownerUserId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	},
+	"pricingTier": "basic",
+	"socialMedia": {
+		"twitter": 3324,
+		"linkedin": 3551,
+		"facebook": 6910
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-08T09:25:48.829Z"
+	},
+	"website": "https://khanacademy.org"
+},
+{
+	"_id": {
+		"$oid": "6a3d3339dede2e41cd29c78a"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-12-10T22:24:36.303Z"
+	},
+	"description": "Online retailer of furniture and home goods.",
+	"employees": 13000,
+	"founded": {
+		"$date": "2002-01-01T00:00:00Z"
+	},
+	"id": 1025,
+	"industry": "E-commerce",
+	"lastScraped": {
+		"$date": "2026-06-23T07:57:02.257Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/wayfair.com",
+	"marketShare": 5.8,
+	"metrics": {
+		"webTraffic": 21762,
+		"growthRate": 22.4,
+		"customerSatisfaction": 90.5
+	},
+	"name": "Wayfair",
+	"ownerUserId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	},
+	"pricingTier": "unknown",
+	"socialMedia": {
+		"twitter": 18681,
+		"linkedin": 6588,
+		"facebook": 14868
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-23T10:20:37.652Z"
+	},
+	"website": "https://wayfair.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d33393ec5e187ea007900"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-03-17T07:16:23.656Z"
+	},
+	"description": "Work operating system for project and workflow management.",
+	"employees": 2000,
+	"founded": {
+		"$date": "2012-01-01T00:00:00Z"
+	},
+	"id": 1026,
+	"industry": "SaaS",
+	"lastScraped": {
+		"$date": "2026-06-22T14:26:07.049Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/monday.com",
+	"marketShare": 0.09,
+	"metrics": {
+		"webTraffic": 2016,
+		"growthRate": 57.3,
+		"customerSatisfaction": 77.1
+	},
+	"name": "monday.com",
+	"ownerUserId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	},
+	"pricingTier": "pro",
+	"socialMedia": {
+		"twitter": 2399,
+		"linkedin": 3347,
+		"facebook": 2043
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-07T12:14:50.227Z"
+	},
+	"website": "https://monday.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d3339610d95f59e76a9e8"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-03-31T01:59:29.546Z"
+	},
+	"description": "Online program management for universities (incl. edX).",
+	"employees": 3500,
+	"founded": {
+		"$date": "2008-01-01T00:00:00Z"
+	},
+	"id": 1027,
+	"industry": "EdTech",
+	"lastScraped": {
+		"$date": "2026-06-13T15:30:45.836Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/2u.com",
+	"marketShare": 32.9,
+	"metrics": {
+		"webTraffic": 107399,
+		"growthRate": 9.3,
+		"customerSatisfaction": 75.6
+	},
+	"name": "2U",
+	"ownerUserId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	},
+	"pricingTier": "basic",
+	"socialMedia": {
+		"twitter": 203178,
+		"linkedin": 103492,
+		"facebook": 188953
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-21T09:22:47.58Z"
+	},
+	"website": "https://2u.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d333904983e2fc427e1a7"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-11-08T06:59:09.695Z"
+	},
+	"description": "Online payments infrastructure for internet businesses.",
+	"employees": 8000,
+	"founded": {
+		"$date": "2010-01-01T00:00:00Z"
+	},
+	"id": 1028,
+	"industry": "Fintech",
+	"lastScraped": {
+		"$date": "2026-06-23T16:49:10.722Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/stripe.com",
+	"marketShare": 5.21,
+	"metrics": {
+		"webTraffic": 44247,
+		"growthRate": 23.9,
+		"customerSatisfaction": 90.3
+	},
+	"name": "Stripe",
+	"ownerUserId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	},
+	"pricingTier": "pro",
+	"socialMedia": {
+		"twitter": 50276,
+		"linkedin": 83765,
+		"facebook": 78349
+	},
+	"status": "inactive",
+	"updatedAt": {
+		"$date": "2026-06-15T02:31:47.578Z"
+	},
+	"website": "https://stripe.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d3339da71d8cb5d661093"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-10-08T01:37:59.544Z"
+	},
+	"description": "Payroll, benefits, and HR platform for small businesses.",
+	"employees": 2500,
+	"founded": {
+		"$date": "2011-01-01T00:00:00Z"
+	},
+	"id": 1029,
+	"industry": "HR Tech",
+	"lastScraped": {
+		"$date": "2026-06-12T16:14:55.567Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/gusto.com",
+	"marketShare": 0.13,
+	"metrics": {
+		"webTraffic": 700,
+		"growthRate": 33.8,
+		"customerSatisfaction": 73.2
+	},
+	"name": "Gusto",
+	"ownerUserId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	},
+	"pricingTier": "free",
+	"socialMedia": {
+		"twitter": 799,
+		"linkedin": 1361,
+		"facebook": 1092
+	},
+	"status": "inactive",
+	"updatedAt": {
+		"$date": "2026-06-12T22:00:14.218Z"
+	},
+	"website": "https://gusto.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d33390dc016a3661a5203"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-03-31T13:04:56.827Z"
+	},
+	"description": "Unified HR, IT, and finance management platform.",
+	"employees": 3000,
+	"founded": {
+		"$date": "2016-01-01T00:00:00Z"
+	},
+	"id": 1030,
+	"industry": "HR Tech",
+	"lastScraped": {
+		"$date": "2026-06-13T16:22:14.372Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/rippling.com",
+	"marketShare": 48.26,
+	"metrics": {
+		"webTraffic": 266024,
+		"growthRate": 18.8,
+		"customerSatisfaction": 90.8
+	},
+	"name": "Rippling",
+	"ownerUserId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	},
+	"pricingTier": "enterprise",
+	"socialMedia": {
+		"twitter": 642388,
+		"linkedin": 826970,
+		"facebook": 571384
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-24T17:29:19.782Z"
+	},
+	"website": "https://rippling.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d33390c3410ae13d2e380"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-11-27T01:43:13.038Z"
+	},
+	"description": "Financial data network connecting apps to bank accounts.",
+	"employees": 1200,
+	"founded": {
+		"$date": "2013-01-01T00:00:00Z"
+	},
+	"id": 1031,
+	"industry": "Fintech",
+	"lastScraped": {
+		"$date": "2026-06-23T00:39:49.553Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/plaid.com",
+	"marketShare": 59.1,
+	"metrics": {
+		"webTraffic": 501775,
+		"growthRate": 15.2,
+		"customerSatisfaction": 76.2
+	},
+	"name": "Plaid",
+	"ownerUserId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	},
+	"pricingTier": "enterprise",
+	"socialMedia": {
+		"twitter": 1150970,
+		"linkedin": 898460,
+		"facebook": 699577
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-22T05:56:45.482Z"
+	},
+	"website": "https://plaid.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d3339f7328076cafa2d89"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-03-21T21:50:15.384Z"
+	},
+	"description": "Web performance and security: CDN, DNS, and edge compute.",
+	"employees": 3700,
+	"founded": {
+		"$date": "2009-01-01T00:00:00Z"
+	},
+	"id": 1032,
+	"industry": "Cloud Infrastructure",
+	"lastScraped": {
+		"$date": "2026-06-20T02:04:26.227Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/cloudflare.com",
+	"marketShare": 11.4,
+	"metrics": {
+		"webTraffic": 5059,
+		"growthRate": 57.9,
+		"customerSatisfaction": 74.8
+	},
+	"name": "Cloudflare",
+	"ownerUserId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	},
+	"pricingTier": "free",
+	"socialMedia": {
+		"twitter": 2043,
+		"linkedin": 3411,
+		"facebook": 1125
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-23T17:35:40.68Z"
+	},
+	"website": "https://cloudflare.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d33394109134d8e1b3143"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-11-11T18:30:35.616Z"
+	},
+	"description": "Video communications and collaboration platform.",
+	"employees": 7400,
+	"founded": {
+		"$date": "2011-01-01T00:00:00Z"
+	},
+	"id": 1033,
+	"industry": "SaaS",
+	"lastScraped": {
+		"$date": "2026-06-12T23:36:05.582Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/zoom.us",
+	"marketShare": 16.48,
+	"metrics": {
+		"webTraffic": 373112,
+		"growthRate": 19.1,
+		"customerSatisfaction": 73.7
+	},
+	"name": "Zoom",
+	"ownerUserId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	},
+	"pricingTier": "pro",
+	"socialMedia": {
+		"twitter": 250539,
+		"linkedin": 523929,
+		"facebook": 252225
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-23T10:50:09.386Z"
+	},
+	"website": "https://zoom.us"
+},
+{
+	"_id": {
+		"$oid": "6a3d333924ca0636cf7cee86"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-12-26T15:13:45.145Z"
+	},
+	"description": "Direct-to-consumer telehealth and wellness platform.",
+	"employees": 1000,
+	"founded": {
+		"$date": "2017-01-01T00:00:00Z"
+	},
+	"id": 1034,
+	"industry": "Healthtech",
+	"lastScraped": {
+		"$date": "2026-06-16T12:25:28.346Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/hims.com",
+	"marketShare": 0.82,
+	"metrics": {
+		"webTraffic": 6006,
+		"growthRate": 41.1,
+		"customerSatisfaction": 83.1
+	},
+	"name": "Hims & Hers Health",
+	"ownerUserId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	},
+	"pricingTier": "basic",
+	"socialMedia": {
+		"twitter": 4983,
+		"linkedin": 5477,
+		"facebook": 5528
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-09T15:24:37.672Z"
+	},
+	"website": "https://hims.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d33394e066513cf47971e"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-11-04T05:55:38.084Z"
+	},
+	"description": "Commercial real estate information, analytics, and marketplaces.",
+	"employees": 6000,
+	"founded": {
+		"$date": "1987-01-01T00:00:00Z"
+	},
+	"id": 1035,
+	"industry": "Real Estate Tech",
+	"lastScraped": {
+		"$date": "2026-06-23T21:17:29.602Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/costar.com",
+	"marketShare": 10.97,
+	"metrics": {
+		"webTraffic": 65763,
+		"growthRate": 16.3,
+		"customerSatisfaction": 78.6
+	},
+	"name": "CoStar Group",
+	"ownerUserId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	},
+	"pricingTier": "enterprise",
+	"socialMedia": {
+		"twitter": 67247,
+		"linkedin": 45508,
+		"facebook": 68605
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-07T21:40:32.312Z"
+	},
+	"website": "https://costar.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d3339e78c3bcf9f9916c9"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-11-12T19:51:13.02Z"
+	},
+	"description": "Enterprise AI and machine-learning automation platform.",
+	"employees": 1000,
+	"founded": {
+		"$date": "2012-01-01T00:00:00Z"
+	},
+	"id": 1036,
+	"industry": "AI / ML",
+	"lastScraped": {
+		"$date": "2026-06-25T06:06:10.341Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/datarobot.com",
+	"marketShare": 59.5,
+	"metrics": {
+		"webTraffic": 570895,
+		"growthRate": 9.6,
+		"customerSatisfaction": 83.2
+	},
+	"name": "DataRobot",
+	"ownerUserId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	},
+	"pricingTier": "enterprise",
+	"socialMedia": {
+		"twitter": 255301,
+		"linkedin": 307227,
+		"facebook": 315969
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-05T15:36:36.086Z"
+	},
+	"website": "https://datarobot.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d333999134b98128315a6"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-10T19:44:38.872Z"
+	},
+	"description": "Real-time supply chain visibility platform.",
+	"employees": 900,
+	"founded": {
+		"$date": "2014-01-01T00:00:00Z"
+	},
+	"id": 1037,
+	"industry": "Logistics Tech",
+	"lastScraped": {
+		"$date": "2026-06-12T18:29:27.063Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/project44.com",
+	"marketShare": 17.56,
+	"metrics": {
+		"webTraffic": 24475,
+		"growthRate": 19.3,
+		"customerSatisfaction": 77.2
+	},
+	"name": "project44",
+	"ownerUserId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	},
+	"pricingTier": "pro",
+	"socialMedia": {
+		"twitter": 49630,
+		"linkedin": 99262,
+		"facebook": 57334
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-21T08:26:42.638Z"
+	},
+	"website": "https://project44.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d3339085c3c0a29f2afd3"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-03-21T02:07:12.008Z"
+	},
+	"description": "Prescription price comparison and discounts platform.",
+	"employees": 900,
+	"founded": {
+		"$date": "2011-01-01T00:00:00Z"
+	},
+	"id": 1038,
+	"industry": "Healthtech",
+	"lastScraped": {
+		"$date": "2026-06-12T01:11:24.365Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/goodrx.com",
+	"marketShare": 0.64,
+	"metrics": {
+		"webTraffic": 4737,
+		"growthRate": 14.7,
+		"customerSatisfaction": 85.3
+	},
+	"name": "GoodRx",
+	"ownerUserId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	},
+	"pricingTier": "free",
+	"socialMedia": {
+		"twitter": 9629,
+		"linkedin": 11753,
+		"facebook": 5822
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-15T16:58:15.631Z"
+	},
+	"website": "https://goodrx.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d333992ab3e109f4e1584"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-10-19T06:35:04.732Z"
+	},
+	"description": "Technology-driven health insurance company.",
+	"employees": 3000,
+	"founded": {
+		"$date": "2012-01-01T00:00:00Z"
+	},
+	"id": 1039,
+	"industry": "Healthtech",
+	"lastScraped": {
+		"$date": "2026-06-16T09:20:23.246Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/hioscar.com",
+	"marketShare": 3.01,
+	"metrics": {
+		"webTraffic": 22110,
+		"growthRate": 36.3,
+		"customerSatisfaction": 81.2
+	},
+	"name": "Oscar Health",
+	"ownerUserId": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	},
+	"pricingTier": "pro",
+	"socialMedia": {
+		"twitter": 33116,
+		"linkedin": 40123,
+		"facebook": 30794
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-09T00:58:33.098Z"
+	},
+	"website": "https://hioscar.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d3339e503e63a73cf9343"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-11T13:17:18.433Z"
+	},
+	"description": "Tech-enabled residential real estate brokerage platform.",
+	"employees": 5000,
+	"founded": {
+		"$date": "2012-01-01T00:00:00Z"
+	},
+	"id": 1040,
+	"industry": "Real Estate Tech",
+	"lastScraped": {
+		"$date": "2026-06-19T02:32:23.967Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/compass.com",
+	"marketShare": 1.24,
+	"metrics": {
+		"webTraffic": 7461,
+		"growthRate": 19.5,
+		"customerSatisfaction": 89.3
+	},
+	"name": "Compass",
+	"ownerUserId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	},
+	"pricingTier": "unknown",
+	"socialMedia": {
+		"twitter": 9834,
+		"linkedin": 6669,
+		"facebook": 12442
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-18T19:38:15.451Z"
+	},
+	"website": "https://compass.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d3339ea43f27abc4fca30"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-01-04T00:51:05.586Z"
+	},
+	"description": "Consumer fintech offering fee-free mobile banking.",
+	"employees": 1300,
+	"founded": {
+		"$date": "2013-01-01T00:00:00Z"
+	},
+	"id": 1041,
+	"industry": "Fintech",
+	"lastScraped": {
+		"$date": "2026-06-12T12:23:05.253Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/chime.com",
+	"marketShare": 0.47,
+	"metrics": {
+		"webTraffic": 3986,
+		"growthRate": 68.5,
+		"customerSatisfaction": 87.8
+	},
+	"name": "Chime",
+	"ownerUserId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	},
+	"pricingTier": "unknown",
+	"socialMedia": {
+		"twitter": 3932,
+		"linkedin": 5632,
+		"facebook": 8514
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-21T00:57:12.598Z"
+	},
+	"website": "https://chime.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d3339b0fde56b7f6485e4"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-02-05T20:17:57.429Z"
+	},
+	"description": "Global payroll and compliance platform for remote teams.",
+	"employees": 4000,
+	"founded": {
+		"$date": "2019-01-01T00:00:00Z"
+	},
+	"id": 1042,
+	"industry": "HR Tech",
+	"lastScraped": {
+		"$date": "2026-06-15T22:04:16.192Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/deel.com",
+	"marketShare": 1.25,
+	"metrics": {
+		"webTraffic": 6886,
+		"growthRate": 13.1,
+		"customerSatisfaction": 77.3
+	},
+	"name": "Deel",
+	"ownerUserId": {
+		"$oid": "6a3d3339e233e7d123615675"
+	},
+	"pricingTier": "pro",
+	"socialMedia": {
+		"twitter": 6852,
+		"linkedin": 9420,
+		"facebook": 3650
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-14T11:42:48.839Z"
+	},
+	"website": "https://deel.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d3339f1520359db3541a1"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-11-02T12:50:55.319Z"
+	},
+	"description": "Connected workspace for notes, docs, and projects.",
+	"employees": 600,
+	"founded": {
+		"$date": "2013-01-01T00:00:00Z"
+	},
+	"id": 1043,
+	"industry": "SaaS",
+	"lastScraped": {
+		"$date": "2026-06-20T11:19:10.506Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/notion.so",
+	"marketShare": 20.03,
+	"metrics": {
+		"webTraffic": 453473,
+		"growthRate": 13.6,
+		"customerSatisfaction": 92.5
+	},
+	"name": "Notion",
+	"ownerUserId": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	},
+	"pricingTier": "pro",
+	"socialMedia": {
+		"twitter": 207953,
+		"linkedin": 455527,
+		"facebook": 176076
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-15T19:13:58.315Z"
+	},
+	"website": "https://notion.so"
+},
+{
+	"_id": {
+		"$oid": "6a3d3339ff129fa783fd6d85"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2025-12-16T02:39:53.384Z"
+	},
+	"description": "Education technology maker of the Canvas LMS.",
+	"employees": 1900,
+	"founded": {
+		"$date": "2008-01-01T00:00:00Z"
+	},
+	"id": 1044,
+	"industry": "EdTech",
+	"lastScraped": {
+		"$date": "2026-06-13T06:39:22.337Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/instructure.com",
+	"marketShare": 15.75,
+	"metrics": {
+		"webTraffic": 51411,
+		"growthRate": 19.7,
+		"customerSatisfaction": 76.5
+	},
+	"name": "Instructure",
+	"ownerUserId": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	},
+	"pricingTier": "pro",
+	"socialMedia": {
+		"twitter": 71079,
+		"linkedin": 84709,
+		"facebook": 158623
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-24T18:51:20.683Z"
+	},
+	"website": "https://instructure.com"
+},
+{
+	"_id": {
+		"$oid": "6a3d33393b0545c1d8778c58"
+	},
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-05T01:08:50.672Z"
+	},
+	"description": "Corporate cards and spend management for businesses.",
+	"employees": 1200,
+	"founded": {
+		"$date": "2017-01-01T00:00:00Z"
+	},
+	"id": 1045,
+	"industry": "Fintech",
+	"lastScraped": {
+		"$date": "2026-06-18T20:57:04.668Z"
+	},
+	"logoUrl": "https://logo.clearbit.com/brex.com",
+	"marketShare": 4.11,
+	"metrics": {
+		"webTraffic": 34933,
+		"growthRate": 10.9,
+		"customerSatisfaction": 90.9
+	},
+	"name": "Brex",
+	"ownerUserId": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	},
+	"pricingTier": "basic",
+	"socialMedia": {
+		"twitter": 45800,
+		"linkedin": 62021,
+		"facebook": 80591
+	},
+	"status": "active",
+	"updatedAt": {
+		"$date": "2026-06-09T02:11:53.817Z"
+	},
+	"website": "https://brex.com"
+}]
+

@@ -1,0 +1,1262 @@
+[
+  {
+    "_id": "6a3d3339f498175293d29263",
+    "id": 1001,
+    "ownerUserId": "6a3d33395dfd164a0f529a92",
+    "name": "Vertex Estate",
+    "website": "https://vertexestate.io",
+    "description": "Vertex Estate is an established Real Estate Tech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/vertexestate.io",
+    "status": "active",
+    "industry": "Real Estate Tech",
+    "pricingTier": "pro",
+    "employees": 3558,
+    "founded": "2009-06-25T00:00:00.000Z",
+    "marketShare": 47.21,
+    "metrics": {
+      "webTraffic": 282972,
+      "growthRate": 10.9,
+      "customerSatisfaction": 88.9
+    },
+    "socialMedia": {
+      "twitter": 442326,
+      "linkedin": 442908,
+      "facebook": 290379
+    },
+    "lastScraped": "2026-06-25T03:39:53.566Z",
+    "createdAt": "2026-02-24T05:45:58.425Z",
+    "updatedAt": "2026-06-13T09:56:43.407Z"
+  },
+  {
+    "_id": "6a3d33398f7deaaf1dc0bc47",
+    "id": 1002,
+    "ownerUserId": "6a3d3339e233e7d123615675",
+    "name": "Beacon Grid",
+    "website": "https://beacongrid.ai",
+    "description": "Beacon Grid is a fast-growing Cloud Infrastructure company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/beacongrid.ai",
+    "status": "active",
+    "industry": "Cloud Infrastructure",
+    "pricingTier": "pro",
+    "employees": 316,
+    "founded": "2016-12-08T00:00:00.000Z",
+    "marketShare": 58.38,
+    "metrics": {
+      "webTraffic": 25910,
+      "growthRate": 6.9,
+      "customerSatisfaction": 84.4
+    },
+    "socialMedia": {
+      "twitter": 15848,
+      "linkedin": 42304,
+      "facebook": 21537
+    },
+    "lastScraped": "2026-06-21T05:22:58.939Z",
+    "createdAt": "2025-11-19T20:35:31.673Z",
+    "updatedAt": "2026-06-21T09:55:08.650Z"
+  },
+  {
+    "_id": "6a3d333914b2cebd2b4042ce",
+    "id": 1003,
+    "ownerUserId": "6a3d3339e233e7d123615675",
+    "name": "Aster Bio",
+    "website": "https://asterbio.ai",
+    "description": "Aster Bio is a fast-growing Healthtech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/asterbio.ai",
+    "status": "inactive",
+    "industry": "Healthtech",
+    "pricingTier": "basic",
+    "employees": 307,
+    "founded": "2020-02-20T00:00:00.000Z",
+    "marketShare": 5.83,
+    "metrics": {
+      "webTraffic": 42790,
+      "growthRate": 23.1,
+      "customerSatisfaction": 75
+    },
+    "socialMedia": {
+      "twitter": 29361,
+      "linkedin": 41262,
+      "facebook": 66869
+    },
+    "lastScraped": "2026-06-13T14:40:51.316Z",
+    "createdAt": "2026-03-22T01:17:33.807Z",
+    "updatedAt": "2026-06-05T14:58:10.285Z"
+  },
+  {
+    "_id": "6a3d333963a4217f35835ef3",
+    "id": 1004,
+    "ownerUserId": "6a3d33395dfd164a0f529a92",
+    "name": "Lattice Commerce",
+    "website": "https://latticecommerce.io",
+    "description": "Lattice Commerce is a fast-growing E-commerce company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/latticecommerce.io",
+    "status": "active",
+    "industry": "E-commerce",
+    "pricingTier": "pro",
+    "employees": 505,
+    "founded": "2013-03-24T00:00:00.000Z",
+    "marketShare": 54.01,
+    "metrics": {
+      "webTraffic": 202535,
+      "growthRate": 9.7,
+      "customerSatisfaction": 89.2
+    },
+    "socialMedia": {
+      "twitter": 237239,
+      "linkedin": 74978,
+      "facebook": 286593
+    },
+    "lastScraped": "2026-06-16T22:26:51.271Z",
+    "createdAt": "2025-10-16T02:38:16.478Z",
+    "updatedAt": "2026-06-12T05:25:35.640Z"
+  },
+  {
+    "_id": "6a3d33395a3276b3def28685",
+    "id": 1005,
+    "ownerUserId": "6a3d3339076884e5134d3afc",
+    "name": "Tideline Guard",
+    "website": "https://tidelineguard.io",
+    "description": "Tideline Guard is an early-stage Cybersecurity company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/tidelineguard.io",
+    "status": "active",
+    "industry": "Cybersecurity",
+    "pricingTier": "basic",
+    "employees": 32,
+    "founded": "2018-09-18T00:00:00.000Z",
+    "marketShare": 63.89,
+    "metrics": {
+      "webTraffic": 2095,
+      "growthRate": 66.2,
+      "customerSatisfaction": 75.7
+    },
+    "socialMedia": {
+      "twitter": 2133,
+      "linkedin": 3068,
+      "facebook": 1002
+    },
+    "lastScraped": "2026-06-17T05:51:48.242Z",
+    "createdAt": "2025-10-17T14:42:30.467Z",
+    "updatedAt": "2026-06-25T07:38:42.484Z"
+  },
+  {
+    "_id": "6a3d3339f0541f304dc1f2f3",
+    "id": 1006,
+    "ownerUserId": "6a3d3339363dc54b8d771905",
+    "name": "Ironclad Hire",
+    "website": "https://ironcladhire.com",
+    "description": "Ironclad Hire is a fast-growing HR Tech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/ironcladhire.com",
+    "status": "active",
+    "industry": "HR Tech",
+    "pricingTier": "pro",
+    "employees": 412,
+    "founded": "2011-07-20T00:00:00.000Z",
+    "marketShare": 6.79,
+    "metrics": {
+      "webTraffic": 37432,
+      "growthRate": 40.2,
+      "customerSatisfaction": 87.6
+    },
+    "socialMedia": {
+      "twitter": 15899,
+      "linkedin": 32420,
+      "facebook": 14279
+    },
+    "lastScraped": "2026-06-17T00:49:59.778Z",
+    "createdAt": "2026-03-08T16:45:35.739Z",
+    "updatedAt": "2026-06-23T20:38:04.414Z"
+  },
+  {
+    "_id": "6a3d33390b1bc76f76635d33",
+    "id": 1007,
+    "ownerUserId": "6a3d3339e233e7d123615675",
+    "name": "Lattice HQ",
+    "website": "https://latticehq.ai",
+    "description": "Lattice HQ is an early-stage SaaS company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/latticehq.ai",
+    "status": "inactive",
+    "industry": "SaaS",
+    "pricingTier": "basic",
+    "employees": 47,
+    "founded": "2021-04-13T00:00:00.000Z",
+    "marketShare": 0.15,
+    "metrics": {
+      "webTraffic": 3383,
+      "growthRate": 77.6,
+      "customerSatisfaction": 75.2
+    },
+    "socialMedia": {
+      "twitter": 4445,
+      "linkedin": 6619,
+      "facebook": 4855
+    },
+    "lastScraped": "2026-06-24T17:24:58.018Z",
+    "createdAt": "2026-05-13T14:38:09.770Z",
+    "updatedAt": "2026-06-07T21:14:28.018Z"
+  },
+  {
+    "_id": "6a3d3339e24b3209cc6549f2",
+    "id": 1008,
+    "ownerUserId": "6a3d33395dfd164a0f529a92",
+    "name": "Brightwave Realty",
+    "website": "https://brightwaverealty.io",
+    "description": "Brightwave Realty is a fast-growing Real Estate Tech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/brightwaverealty.io",
+    "status": "active",
+    "industry": "Real Estate Tech",
+    "pricingTier": "enterprise",
+    "employees": 529,
+    "founded": "2015-02-21T00:00:00.000Z",
+    "marketShare": 10.01,
+    "metrics": {
+      "webTraffic": 59973,
+      "growthRate": 42.7,
+      "customerSatisfaction": 74.2
+    },
+    "socialMedia": {
+      "twitter": 58017,
+      "linkedin": 70944,
+      "facebook": 81184
+    },
+    "lastScraped": "2026-06-14T08:27:34.563Z",
+    "createdAt": "2025-11-07T01:12:57.808Z",
+    "updatedAt": "2026-06-10T16:28:09.213Z"
+  },
+  {
+    "_id": "6a3d333906bcee6c9fccfc89",
+    "id": 1009,
+    "ownerUserId": "6a3d3339076884e5134d3afc",
+    "name": "Tideline Learn",
+    "website": "https://tidelinelearn.com",
+    "description": "Tideline Learn is an early-stage EdTech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/tidelinelearn.com",
+    "status": "active",
+    "industry": "EdTech",
+    "pricingTier": "basic",
+    "employees": 55,
+    "founded": "2023-07-08T00:00:00.000Z",
+    "marketShare": 1.97,
+    "metrics": {
+      "webTraffic": 6432,
+      "growthRate": 69.2,
+      "customerSatisfaction": 77.4
+    },
+    "socialMedia": {
+      "twitter": 10516,
+      "linkedin": 11115,
+      "facebook": 21726
+    },
+    "lastScraped": "2026-06-15T13:36:14.228Z",
+    "createdAt": "2026-01-31T22:43:51.101Z",
+    "updatedAt": "2026-06-25T05:37:11.961Z"
+  },
+  {
+    "_id": "6a3d333944447a4a8f4b4922",
+    "id": 1010,
+    "ownerUserId": "6a3d33395dfd164a0f529a92",
+    "name": "Summit Neural",
+    "website": "https://summitneural.com",
+    "description": "Summit Neural is a fast-growing AI / ML company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/summitneural.com",
+    "status": "inactive",
+    "industry": "AI / ML",
+    "pricingTier": "pro",
+    "employees": 269,
+    "founded": "2012-03-11T00:00:00.000Z",
+    "marketShare": 2.93,
+    "metrics": {
+      "webTraffic": 28152,
+      "growthRate": 20.4,
+      "customerSatisfaction": 81.3
+    },
+    "socialMedia": {
+      "twitter": 37555,
+      "linkedin": 44894,
+      "facebook": 39084
+    },
+    "lastScraped": "2026-06-21T19:04:38.313Z",
+    "createdAt": "2026-01-13T07:51:48.978Z",
+    "updatedAt": "2026-06-07T09:47:54.732Z"
+  },
+  {
+    "_id": "6a3d333914b2b77ef7bb2828",
+    "id": 1011,
+    "ownerUserId": "6a3d33395dfd164a0f529a92",
+    "name": "Lattice Campus",
+    "website": "https://latticecampus.ai",
+    "description": "Lattice Campus is an early-stage EdTech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/latticecampus.ai",
+    "status": "inactive",
+    "industry": "EdTech",
+    "pricingTier": "free",
+    "employees": 14,
+    "founded": "2019-04-04T00:00:00.000Z",
+    "marketShare": 0.41,
+    "metrics": {
+      "webTraffic": 1348,
+      "growthRate": 24.3,
+      "customerSatisfaction": 84.9
+    },
+    "socialMedia": {
+      "twitter": 3256,
+      "linkedin": 2891,
+      "facebook": 5950
+    },
+    "lastScraped": "2026-06-14T00:35:39.424Z",
+    "createdAt": "2025-12-30T05:19:11.693Z",
+    "updatedAt": "2026-06-25T07:42:15.334Z"
+  },
+  {
+    "_id": "6a3d333984f75c43c41906be",
+    "id": 1012,
+    "ownerUserId": "6a3d3339167b16c09f1c3cd2",
+    "name": "Vantage Retail",
+    "website": "https://vantageretail.com",
+    "description": "Vantage Retail is an early-stage E-commerce company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/vantageretail.com",
+    "status": "archived",
+    "industry": "E-commerce",
+    "pricingTier": "basic",
+    "employees": 6,
+    "founded": "2021-11-19T00:00:00.000Z",
+    "marketShare": 0.55,
+    "metrics": {
+      "webTraffic": 2056,
+      "growthRate": 13.6,
+      "customerSatisfaction": 73.1
+    },
+    "socialMedia": {
+      "twitter": 2716,
+      "linkedin": 1848,
+      "facebook": 2180
+    },
+    "lastScraped": "2026-06-20T08:52:12.221Z",
+    "createdAt": "2025-11-25T15:32:28.099Z",
+    "updatedAt": "2026-06-20T12:32:41.704Z"
+  },
+  {
+    "_id": "6a3d3339d8c7133e33778ba3",
+    "id": 1013,
+    "ownerUserId": "6a3d3339ec55c98bdd30d589",
+    "name": "Summit Goods",
+    "website": "https://summitgoods.com",
+    "description": "Summit Goods is an early-stage E-commerce company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/summitgoods.com",
+    "status": "active",
+    "industry": "E-commerce",
+    "pricingTier": "basic",
+    "employees": 50,
+    "founded": "2024-09-11T00:00:00.000Z",
+    "marketShare": 4.32,
+    "metrics": {
+      "webTraffic": 16214,
+      "growthRate": 16.6,
+      "customerSatisfaction": 88.1
+    },
+    "socialMedia": {
+      "twitter": 21064,
+      "linkedin": 9364,
+      "facebook": 28850
+    },
+    "lastScraped": "2026-06-24T12:17:59.698Z",
+    "createdAt": "2025-09-14T18:13:05.261Z",
+    "updatedAt": "2026-06-07T11:58:27.779Z"
+  },
+  {
+    "_id": "6a3d33397bb195ef91272c28",
+    "id": 1014,
+    "ownerUserId": "6a3d33395dfd164a0f529a92",
+    "name": "Cardinal HQ",
+    "website": "https://cardinalhq.com",
+    "description": "Cardinal HQ is an early-stage SaaS company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/cardinalhq.com",
+    "status": "active",
+    "industry": "SaaS",
+    "pricingTier": "free",
+    "employees": 23,
+    "founded": "2023-02-12T00:00:00.000Z",
+    "marketShare": 0.09,
+    "metrics": {
+      "webTraffic": 2023,
+      "growthRate": 74.6,
+      "customerSatisfaction": 78.1
+    },
+    "socialMedia": {
+      "twitter": 1289,
+      "linkedin": 1618,
+      "facebook": 835
+    },
+    "lastScraped": "2026-06-18T10:22:28.262Z",
+    "createdAt": "2026-04-25T11:39:12.205Z",
+    "updatedAt": "2026-06-22T11:04:55.228Z"
+  },
+  {
+    "_id": "6a3d33391229ec15f2038620",
+    "id": 1015,
+    "ownerUserId": "6a3d3339e233e7d123615675",
+    "name": "Onyx HQ",
+    "website": "https://onyxhq.com",
+    "description": "Onyx HQ is an established SaaS company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/onyxhq.com",
+    "status": "archived",
+    "industry": "SaaS",
+    "pricingTier": "enterprise",
+    "employees": 4402,
+    "founded": "2006-03-02T00:00:00.000Z",
+    "marketShare": 24.3,
+    "metrics": {
+      "webTraffic": 550187,
+      "growthRate": 17.7,
+      "customerSatisfaction": 75.5
+    },
+    "socialMedia": {
+      "twitter": 149396,
+      "linkedin": 384940,
+      "facebook": 249717
+    },
+    "lastScraped": "2026-06-22T00:31:03.292Z",
+    "createdAt": "2026-01-16T17:13:21.141Z",
+    "updatedAt": "2026-06-18T14:59:23.168Z"
+  },
+  {
+    "_id": "6a3d33394e3a97dac785a2dd",
+    "id": 1016,
+    "ownerUserId": "6a3d3339e233e7d123615675",
+    "name": "Brightwave Cognition",
+    "website": "https://brightwavecognition.com",
+    "description": "Brightwave Cognition is a fast-growing AI / ML company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/brightwavecognition.com",
+    "status": "active",
+    "industry": "AI / ML",
+    "pricingTier": "pro",
+    "employees": 594,
+    "founded": "2011-12-16T00:00:00.000Z",
+    "marketShare": 8.56,
+    "metrics": {
+      "webTraffic": 82087,
+      "growthRate": 7.4,
+      "customerSatisfaction": 75.2
+    },
+    "socialMedia": {
+      "twitter": 57243,
+      "linkedin": 84999,
+      "facebook": 105071
+    },
+    "lastScraped": "2026-06-22T11:48:51.457Z",
+    "createdAt": "2026-02-18T15:02:18.289Z",
+    "updatedAt": "2026-06-12T16:49:05.852Z"
+  },
+  {
+    "_id": "6a3d33398498132cd775ccc6",
+    "id": 1017,
+    "ownerUserId": "6a3d33395dfd164a0f529a92",
+    "name": "Forge Logistics",
+    "website": "https://forgelogistics.io",
+    "description": "Forge Logistics is a fast-growing Logistics Tech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/forgelogistics.io",
+    "status": "active",
+    "industry": "Logistics Tech",
+    "pricingTier": "pro",
+    "employees": 593,
+    "founded": "2021-12-24T00:00:00.000Z",
+    "marketShare": 42.48,
+    "metrics": {
+      "webTraffic": 59204,
+      "growthRate": 15.8,
+      "customerSatisfaction": 73.4
+    },
+    "socialMedia": {
+      "twitter": 24877,
+      "linkedin": 61604,
+      "facebook": 32093
+    },
+    "lastScraped": "2026-06-18T05:49:55.546Z",
+    "createdAt": "2026-04-21T22:18:42.365Z",
+    "updatedAt": "2026-06-18T06:28:01.671Z"
+  },
+  {
+    "_id": "6a3d3339f69ec34319e12a54",
+    "id": 1018,
+    "ownerUserId": "6a3d33395dfd164a0f529a92",
+    "name": "Lumen Campus",
+    "website": "https://lumencampus.io",
+    "description": "Lumen Campus is an early-stage EdTech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/lumencampus.io",
+    "status": "active",
+    "industry": "EdTech",
+    "pricingTier": "free",
+    "employees": 52,
+    "founded": "2024-04-25T00:00:00.000Z",
+    "marketShare": 2.53,
+    "metrics": {
+      "webTraffic": 8275,
+      "growthRate": 33,
+      "customerSatisfaction": 84.7
+    },
+    "socialMedia": {
+      "twitter": 7892,
+      "linkedin": 5059,
+      "facebook": 4567
+    },
+    "lastScraped": "2026-06-19T07:32:20.037Z",
+    "createdAt": "2025-10-31T16:37:02.570Z",
+    "updatedAt": "2026-06-16T11:34:39.356Z"
+  },
+  {
+    "_id": "6a3d33395cdfd606cf4bcd3a",
+    "id": 1019,
+    "ownerUserId": "6a3d3339167b16c09f1c3cd2",
+    "name": "Greystone Labs",
+    "website": "https://greystonelabs.ai",
+    "description": "Greystone Labs is a fast-growing SaaS company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/greystonelabs.ai",
+    "status": "archived",
+    "industry": "SaaS",
+    "pricingTier": "basic",
+    "employees": 394,
+    "founded": "2015-05-27T00:00:00.000Z",
+    "marketShare": 2.2,
+    "metrics": {
+      "webTraffic": 49852,
+      "growthRate": 23.4,
+      "customerSatisfaction": 92.6
+    },
+    "socialMedia": {
+      "twitter": 16488,
+      "linkedin": 37684,
+      "facebook": 13712
+    },
+    "lastScraped": "2026-06-23T01:26:16.093Z",
+    "createdAt": "2025-12-27T05:08:42.691Z",
+    "updatedAt": "2026-06-10T22:00:38.519Z"
+  },
+  {
+    "_id": "6a3d3339b8ce3cf154ef5725",
+    "id": 1020,
+    "ownerUserId": "6a3d3339076884e5134d3afc",
+    "name": "Aster Medix",
+    "website": "https://astermedix.com",
+    "description": "Aster Medix is an established Healthtech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/astermedix.com",
+    "status": "active",
+    "industry": "Healthtech",
+    "pricingTier": "pro",
+    "employees": 5298,
+    "founded": "2007-02-01T00:00:00.000Z",
+    "marketShare": 55.55,
+    "metrics": {
+      "webTraffic": 408057,
+      "growthRate": 19.3,
+      "customerSatisfaction": 90.6
+    },
+    "socialMedia": {
+      "twitter": 388674,
+      "linkedin": 494692,
+      "facebook": 570767
+    },
+    "lastScraped": "2026-06-14T04:29:25.299Z",
+    "createdAt": "2026-01-13T22:03:29.675Z",
+    "updatedAt": "2026-06-21T04:17:34.365Z"
+  },
+  {
+    "_id": "6a3d3339e1fb0386adabedb4",
+    "id": 1021,
+    "ownerUserId": "6a3d3339363dc54b8d771905",
+    "name": "Vantage AI",
+    "website": "https://vantageai.io",
+    "description": "Vantage AI is a fast-growing AI / ML company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/vantageai.io",
+    "status": "inactive",
+    "industry": "AI / ML",
+    "pricingTier": "pro",
+    "employees": 486,
+    "founded": "2021-02-15T00:00:00.000Z",
+    "marketShare": 6.9,
+    "metrics": {
+      "webTraffic": 66228,
+      "growthRate": 35.2,
+      "customerSatisfaction": 76.6
+    },
+    "socialMedia": {
+      "twitter": 44707,
+      "linkedin": 65479,
+      "facebook": 73478
+    },
+    "lastScraped": "2026-06-23T08:27:41.249Z",
+    "createdAt": "2026-05-21T06:11:21.456Z",
+    "updatedAt": "2026-06-20T15:03:24.666Z"
+  },
+  {
+    "_id": "6a3d3339d26ff4b593c1e2fe",
+    "id": 1022,
+    "ownerUserId": "6a3d3339e233e7d123615675",
+    "name": "Forge Workforce",
+    "website": "https://forgeworkforce.com",
+    "description": "Forge Workforce is a fast-growing HR Tech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/forgeworkforce.com",
+    "status": "active",
+    "industry": "HR Tech",
+    "pricingTier": "enterprise",
+    "employees": 442,
+    "founded": "2014-11-13T00:00:00.000Z",
+    "marketShare": 4.77,
+    "metrics": {
+      "webTraffic": 26281,
+      "growthRate": 35.8,
+      "customerSatisfaction": 77.5
+    },
+    "socialMedia": {
+      "twitter": 28565,
+      "linkedin": 28670,
+      "facebook": 25696
+    },
+    "lastScraped": "2026-06-21T22:42:35.166Z",
+    "createdAt": "2025-11-08T15:10:04.216Z",
+    "updatedAt": "2026-06-10T04:33:00.118Z"
+  },
+  {
+    "_id": "6a3d333919f17e065aa4aff1",
+    "id": 1023,
+    "ownerUserId": "6a3d3339363dc54b8d771905",
+    "name": "Halcyon Campus",
+    "website": "https://halcyoncampus.co",
+    "description": "Halcyon Campus is a fast-growing EdTech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/halcyoncampus.co",
+    "status": "active",
+    "industry": "EdTech",
+    "pricingTier": "pro",
+    "employees": 347,
+    "founded": "2012-12-15T00:00:00.000Z",
+    "marketShare": 11.59,
+    "metrics": {
+      "webTraffic": 37846,
+      "growthRate": 41.9,
+      "customerSatisfaction": 83.8
+    },
+    "socialMedia": {
+      "twitter": 66193,
+      "linkedin": 50076,
+      "facebook": 63463
+    },
+    "lastScraped": "2026-06-20T09:14:58.043Z",
+    "createdAt": "2026-02-22T14:35:42.468Z",
+    "updatedAt": "2026-06-09T06:14:01.280Z"
+  },
+  {
+    "_id": "6a3d33394024397cd3baab3e",
+    "id": 1024,
+    "ownerUserId": "6a3d3339e233e7d123615675",
+    "name": "Beacon Ed",
+    "website": "https://beaconed.io",
+    "description": "Beacon Ed is an early-stage EdTech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/beaconed.io",
+    "status": "active",
+    "industry": "EdTech",
+    "pricingTier": "basic",
+    "employees": 18,
+    "founded": "2024-02-14T00:00:00.000Z",
+    "marketShare": 0.55,
+    "metrics": {
+      "webTraffic": 1809,
+      "growthRate": 25.4,
+      "customerSatisfaction": 85.9
+    },
+    "socialMedia": {
+      "twitter": 3324,
+      "linkedin": 3551,
+      "facebook": 6910
+    },
+    "lastScraped": "2026-06-21T06:25:45.185Z",
+    "createdAt": "2026-01-22T17:43:57.758Z",
+    "updatedAt": "2026-06-08T09:25:48.829Z"
+  },
+  {
+    "_id": "6a3d3339dede2e41cd29c78a",
+    "id": 1025,
+    "ownerUserId": "6a3d3339e233e7d123615675",
+    "name": "Slate Commerce",
+    "website": "https://slatecommerce.com",
+    "description": "Slate Commerce is an early-stage E-commerce company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/slatecommerce.com",
+    "status": "active",
+    "industry": "E-commerce",
+    "pricingTier": "unknown",
+    "employees": 50,
+    "founded": "2024-03-07T00:00:00.000Z",
+    "marketShare": 5.8,
+    "metrics": {
+      "webTraffic": 21762,
+      "growthRate": 22.4,
+      "customerSatisfaction": 90.5
+    },
+    "socialMedia": {
+      "twitter": 18681,
+      "linkedin": 6588,
+      "facebook": 14868
+    },
+    "lastScraped": "2026-06-23T07:57:02.257Z",
+    "createdAt": "2025-12-10T22:24:36.303Z",
+    "updatedAt": "2026-06-23T10:20:37.652Z"
+  },
+  {
+    "_id": "6a3d33393ec5e187ea007900",
+    "id": 1026,
+    "ownerUserId": "6a3d3339167b16c09f1c3cd2",
+    "name": "Brightwave Cloud",
+    "website": "https://brightwavecloud.com",
+    "description": "Brightwave Cloud is an early-stage SaaS company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/brightwavecloud.com",
+    "status": "active",
+    "industry": "SaaS",
+    "pricingTier": "pro",
+    "employees": 31,
+    "founded": "2018-03-14T00:00:00.000Z",
+    "marketShare": 0.09,
+    "metrics": {
+      "webTraffic": 2016,
+      "growthRate": 57.3,
+      "customerSatisfaction": 77.1
+    },
+    "socialMedia": {
+      "twitter": 2399,
+      "linkedin": 3347,
+      "facebook": 2043
+    },
+    "lastScraped": "2026-06-22T14:26:07.049Z",
+    "createdAt": "2026-03-17T07:16:23.656Z",
+    "updatedAt": "2026-06-07T12:14:50.227Z"
+  },
+  {
+    "_id": "6a3d3339610d95f59e76a9e8",
+    "id": 1027,
+    "ownerUserId": "6a3d33395dfd164a0f529a92",
+    "name": "Kestrel Campus",
+    "website": "https://kestrelcampus.io",
+    "description": "Kestrel Campus is a fast-growing EdTech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/kestrelcampus.io",
+    "status": "active",
+    "industry": "EdTech",
+    "pricingTier": "basic",
+    "employees": 519,
+    "founded": "2017-09-01T00:00:00.000Z",
+    "marketShare": 32.9,
+    "metrics": {
+      "webTraffic": 107399,
+      "growthRate": 9.3,
+      "customerSatisfaction": 75.6
+    },
+    "socialMedia": {
+      "twitter": 203178,
+      "linkedin": 103492,
+      "facebook": 188953
+    },
+    "lastScraped": "2026-06-13T15:30:45.836Z",
+    "createdAt": "2026-03-31T01:59:29.546Z",
+    "updatedAt": "2026-06-21T09:22:47.580Z"
+  },
+  {
+    "_id": "6a3d333904983e2fc427e1a7",
+    "id": 1028,
+    "ownerUserId": "6a3d3339167b16c09f1c3cd2",
+    "name": "Halcyon Financial",
+    "website": "https://halcyonfinancial.io",
+    "description": "Halcyon Financial is a fast-growing Fintech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/halcyonfinancial.io",
+    "status": "inactive",
+    "industry": "Fintech",
+    "pricingTier": "pro",
+    "employees": 463,
+    "founded": "2012-04-25T00:00:00.000Z",
+    "marketShare": 5.21,
+    "metrics": {
+      "webTraffic": 44247,
+      "growthRate": 23.9,
+      "customerSatisfaction": 90.3
+    },
+    "socialMedia": {
+      "twitter": 50276,
+      "linkedin": 83765,
+      "facebook": 78349
+    },
+    "lastScraped": "2026-06-23T16:49:10.722Z",
+    "createdAt": "2025-11-08T06:59:09.695Z",
+    "updatedAt": "2026-06-15T02:31:47.578Z"
+  },
+  {
+    "_id": "6a3d3339da71d8cb5d661093",
+    "id": 1029,
+    "ownerUserId": "6a3d33395dfd164a0f529a92",
+    "name": "Ironclad HR",
+    "website": "https://ironcladhr.co",
+    "description": "Ironclad HR is an early-stage HR Tech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/ironcladhr.co",
+    "status": "inactive",
+    "industry": "HR Tech",
+    "pricingTier": "free",
+    "employees": 9,
+    "founded": "2022-10-17T00:00:00.000Z",
+    "marketShare": 0.13,
+    "metrics": {
+      "webTraffic": 700,
+      "growthRate": 33.8,
+      "customerSatisfaction": 73.2
+    },
+    "socialMedia": {
+      "twitter": 799,
+      "linkedin": 1361,
+      "facebook": 1092
+    },
+    "lastScraped": "2026-06-12T16:14:55.567Z",
+    "createdAt": "2025-10-08T01:37:59.544Z",
+    "updatedAt": "2026-06-12T22:00:14.218Z"
+  },
+  {
+    "_id": "6a3d33390dc016a3661a5203",
+    "id": 1030,
+    "ownerUserId": "6a3d33395dfd164a0f529a92",
+    "name": "Aurora People",
+    "website": "https://aurorapeople.io",
+    "description": "Aurora People is an established HR Tech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/aurorapeople.io",
+    "status": "active",
+    "industry": "HR Tech",
+    "pricingTier": "enterprise",
+    "employees": 4639,
+    "founded": "2013-11-14T00:00:00.000Z",
+    "marketShare": 48.26,
+    "metrics": {
+      "webTraffic": 266024,
+      "growthRate": 18.8,
+      "customerSatisfaction": 90.8
+    },
+    "socialMedia": {
+      "twitter": 642388,
+      "linkedin": 826970,
+      "facebook": 571384
+    },
+    "lastScraped": "2026-06-13T16:22:14.372Z",
+    "createdAt": "2026-03-31T13:04:56.827Z",
+    "updatedAt": "2026-06-24T17:29:19.782Z"
+  },
+  {
+    "_id": "6a3d33390c3410ae13d2e380",
+    "id": 1031,
+    "ownerUserId": "6a3d3339167b16c09f1c3cd2",
+    "name": "Helix Money",
+    "website": "https://helixmoney.com",
+    "description": "Helix Money is an established Fintech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/helixmoney.com",
+    "status": "active",
+    "industry": "Fintech",
+    "pricingTier": "enterprise",
+    "employees": 4731,
+    "founded": "2013-04-14T00:00:00.000Z",
+    "marketShare": 59.1,
+    "metrics": {
+      "webTraffic": 501775,
+      "growthRate": 15.2,
+      "customerSatisfaction": 76.2
+    },
+    "socialMedia": {
+      "twitter": 1150970,
+      "linkedin": 898460,
+      "facebook": 699577
+    },
+    "lastScraped": "2026-06-23T00:39:49.553Z",
+    "createdAt": "2025-11-27T01:43:13.038Z",
+    "updatedAt": "2026-06-22T05:56:45.482Z"
+  },
+  {
+    "_id": "6a3d3339f7328076cafa2d89",
+    "id": 1032,
+    "ownerUserId": "6a3d3339e233e7d123615675",
+    "name": "Cardinal Compute",
+    "website": "https://cardinalcompute.com",
+    "description": "Cardinal Compute is an early-stage Cloud Infrastructure company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/cardinalcompute.com",
+    "status": "active",
+    "industry": "Cloud Infrastructure",
+    "pricingTier": "free",
+    "employees": 61,
+    "founded": "2024-06-04T00:00:00.000Z",
+    "marketShare": 11.4,
+    "metrics": {
+      "webTraffic": 5059,
+      "growthRate": 57.9,
+      "customerSatisfaction": 74.8
+    },
+    "socialMedia": {
+      "twitter": 2043,
+      "linkedin": 3411,
+      "facebook": 1125
+    },
+    "lastScraped": "2026-06-20T02:04:26.227Z",
+    "createdAt": "2026-03-21T21:50:15.384Z",
+    "updatedAt": "2026-06-23T17:35:40.680Z"
+  },
+  {
+    "_id": "6a3d33394109134d8e1b3143",
+    "id": 1033,
+    "ownerUserId": "6a3d3339167b16c09f1c3cd2",
+    "name": "Driftwood HQ",
+    "website": "https://driftwoodhq.co",
+    "description": "Driftwood HQ is an established SaaS company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/driftwoodhq.co",
+    "status": "active",
+    "industry": "SaaS",
+    "pricingTier": "pro",
+    "employees": 4175,
+    "founded": "2005-10-25T00:00:00.000Z",
+    "marketShare": 16.48,
+    "metrics": {
+      "webTraffic": 373112,
+      "growthRate": 19.1,
+      "customerSatisfaction": 73.7
+    },
+    "socialMedia": {
+      "twitter": 250539,
+      "linkedin": 523929,
+      "facebook": 252225
+    },
+    "lastScraped": "2026-06-12T23:36:05.582Z",
+    "createdAt": "2025-11-11T18:30:35.616Z",
+    "updatedAt": "2026-06-23T10:50:09.386Z"
+  },
+  {
+    "_id": "6a3d333924ca0636cf7cee86",
+    "id": 1034,
+    "ownerUserId": "6a3d3339167b16c09f1c3cd2",
+    "name": "Vantage Wellness",
+    "website": "https://vantagewellness.ai",
+    "description": "Vantage Wellness is an early-stage Healthtech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/vantagewellness.ai",
+    "status": "active",
+    "industry": "Healthtech",
+    "pricingTier": "basic",
+    "employees": 43,
+    "founded": "2020-05-08T00:00:00.000Z",
+    "marketShare": 0.82,
+    "metrics": {
+      "webTraffic": 6006,
+      "growthRate": 41.1,
+      "customerSatisfaction": 83.1
+    },
+    "socialMedia": {
+      "twitter": 4983,
+      "linkedin": 5477,
+      "facebook": 5528
+    },
+    "lastScraped": "2026-06-16T12:25:28.346Z",
+    "createdAt": "2025-12-26T15:13:45.145Z",
+    "updatedAt": "2026-06-09T15:24:37.672Z"
+  },
+  {
+    "_id": "6a3d33394e066513cf47971e",
+    "id": 1035,
+    "ownerUserId": "6a3d33395dfd164a0f529a92",
+    "name": "Summit Properties",
+    "website": "https://summitproperties.com",
+    "description": "Summit Properties is a fast-growing Real Estate Tech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/summitproperties.com",
+    "status": "active",
+    "industry": "Real Estate Tech",
+    "pricingTier": "enterprise",
+    "employees": 470,
+    "founded": "2019-08-08T00:00:00.000Z",
+    "marketShare": 10.97,
+    "metrics": {
+      "webTraffic": 65763,
+      "growthRate": 16.3,
+      "customerSatisfaction": 78.6
+    },
+    "socialMedia": {
+      "twitter": 67247,
+      "linkedin": 45508,
+      "facebook": 68605
+    },
+    "lastScraped": "2026-06-23T21:17:29.602Z",
+    "createdAt": "2025-11-04T05:55:38.084Z",
+    "updatedAt": "2026-06-07T21:40:32.312Z"
+  },
+  {
+    "_id": "6a3d3339e78c3bcf9f9916c9",
+    "id": 1036,
+    "ownerUserId": "6a3d3339076884e5134d3afc",
+    "name": "Slate Cognition",
+    "website": "https://slatecognition.ai",
+    "description": "Slate Cognition is an established AI / ML company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/slatecognition.ai",
+    "status": "active",
+    "industry": "AI / ML",
+    "pricingTier": "enterprise",
+    "employees": 3856,
+    "founded": "2002-02-12T00:00:00.000Z",
+    "marketShare": 59.5,
+    "metrics": {
+      "webTraffic": 570895,
+      "growthRate": 9.6,
+      "customerSatisfaction": 83.2
+    },
+    "socialMedia": {
+      "twitter": 255301,
+      "linkedin": 307227,
+      "facebook": 315969
+    },
+    "lastScraped": "2026-06-25T06:06:10.341Z",
+    "createdAt": "2025-11-12T19:51:13.020Z",
+    "updatedAt": "2026-06-05T15:36:36.086Z"
+  },
+  {
+    "_id": "6a3d333999134b98128315a6",
+    "id": 1037,
+    "ownerUserId": "6a3d33395dfd164a0f529a92",
+    "name": "Helix Logistics",
+    "website": "https://helixlogistics.ai",
+    "description": "Helix Logistics is a fast-growing Logistics Tech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/helixlogistics.ai",
+    "status": "active",
+    "industry": "Logistics Tech",
+    "pricingTier": "pro",
+    "employees": 544,
+    "founded": "2013-07-19T00:00:00.000Z",
+    "marketShare": 17.56,
+    "metrics": {
+      "webTraffic": 24475,
+      "growthRate": 19.3,
+      "customerSatisfaction": 77.2
+    },
+    "socialMedia": {
+      "twitter": 49630,
+      "linkedin": 99262,
+      "facebook": 57334
+    },
+    "lastScraped": "2026-06-12T18:29:27.063Z",
+    "createdAt": "2026-05-10T19:44:38.872Z",
+    "updatedAt": "2026-06-21T08:26:42.638Z"
+  },
+  {
+    "_id": "6a3d3339085c3c0a29f2afd3",
+    "id": 1038,
+    "ownerUserId": "6a3d3339363dc54b8d771905",
+    "name": "Lumen Care",
+    "website": "https://lumencare.co",
+    "description": "Lumen Care is a fast-growing Healthtech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/lumencare.co",
+    "status": "active",
+    "industry": "Healthtech",
+    "pricingTier": "free",
+    "employees": 64,
+    "founded": "2019-06-10T00:00:00.000Z",
+    "marketShare": 0.64,
+    "metrics": {
+      "webTraffic": 4737,
+      "growthRate": 14.7,
+      "customerSatisfaction": 85.3
+    },
+    "socialMedia": {
+      "twitter": 9629,
+      "linkedin": 11753,
+      "facebook": 5822
+    },
+    "lastScraped": "2026-06-12T01:11:24.365Z",
+    "createdAt": "2026-03-21T02:07:12.008Z",
+    "updatedAt": "2026-06-15T16:58:15.631Z"
+  },
+  {
+    "_id": "6a3d333992ab3e109f4e1584",
+    "id": 1039,
+    "ownerUserId": "6a3d3339363dc54b8d771905",
+    "name": "Greystone Bio",
+    "website": "https://greystonebio.co",
+    "description": "Greystone Bio is a fast-growing Healthtech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/greystonebio.co",
+    "status": "active",
+    "industry": "Healthtech",
+    "pricingTier": "pro",
+    "employees": 287,
+    "founded": "2017-05-05T00:00:00.000Z",
+    "marketShare": 3.01,
+    "metrics": {
+      "webTraffic": 22110,
+      "growthRate": 36.3,
+      "customerSatisfaction": 81.2
+    },
+    "socialMedia": {
+      "twitter": 33116,
+      "linkedin": 40123,
+      "facebook": 30794
+    },
+    "lastScraped": "2026-06-16T09:20:23.246Z",
+    "createdAt": "2025-10-19T06:35:04.732Z",
+    "updatedAt": "2026-06-09T00:58:33.098Z"
+  },
+  {
+    "_id": "6a3d3339e503e63a73cf9343",
+    "id": 1040,
+    "ownerUserId": "6a3d3339076884e5134d3afc",
+    "name": "Helix Estate",
+    "website": "https://helixestate.com",
+    "description": "Helix Estate is an early-stage Real Estate Tech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/helixestate.com",
+    "status": "active",
+    "industry": "Real Estate Tech",
+    "pricingTier": "unknown",
+    "employees": 61,
+    "founded": "2018-01-12T00:00:00.000Z",
+    "marketShare": 1.24,
+    "metrics": {
+      "webTraffic": 7461,
+      "growthRate": 19.5,
+      "customerSatisfaction": 89.3
+    },
+    "socialMedia": {
+      "twitter": 9834,
+      "linkedin": 6669,
+      "facebook": 12442
+    },
+    "lastScraped": "2026-06-19T02:32:23.967Z",
+    "createdAt": "2026-05-11T13:17:18.433Z",
+    "updatedAt": "2026-06-18T19:38:15.451Z"
+  },
+  {
+    "_id": "6a3d3339ea43f27abc4fca30",
+    "id": 1041,
+    "ownerUserId": "6a3d3339076884e5134d3afc",
+    "name": "Aurora Capital",
+    "website": "https://auroracapital.co",
+    "description": "Aurora Capital is an early-stage Fintech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/auroracapital.co",
+    "status": "active",
+    "industry": "Fintech",
+    "pricingTier": "unknown",
+    "employees": 39,
+    "founded": "2024-08-04T00:00:00.000Z",
+    "marketShare": 0.47,
+    "metrics": {
+      "webTraffic": 3986,
+      "growthRate": 68.5,
+      "customerSatisfaction": 87.8
+    },
+    "socialMedia": {
+      "twitter": 3932,
+      "linkedin": 5632,
+      "facebook": 8514
+    },
+    "lastScraped": "2026-06-12T12:23:05.253Z",
+    "createdAt": "2026-01-04T00:51:05.586Z",
+    "updatedAt": "2026-06-21T00:57:12.598Z"
+  },
+  {
+    "_id": "6a3d3339b0fde56b7f6485e4",
+    "id": 1042,
+    "ownerUserId": "6a3d3339e233e7d123615675",
+    "name": "Pulse Workforce",
+    "website": "https://pulseworkforce.co",
+    "description": "Pulse Workforce is a fast-growing HR Tech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/pulseworkforce.co",
+    "status": "active",
+    "industry": "HR Tech",
+    "pricingTier": "pro",
+    "employees": 129,
+    "founded": "2012-09-04T00:00:00.000Z",
+    "marketShare": 1.25,
+    "metrics": {
+      "webTraffic": 6886,
+      "growthRate": 13.1,
+      "customerSatisfaction": 77.3
+    },
+    "socialMedia": {
+      "twitter": 6852,
+      "linkedin": 9420,
+      "facebook": 3650
+    },
+    "lastScraped": "2026-06-15T22:04:16.192Z",
+    "createdAt": "2026-02-05T20:17:57.429Z",
+    "updatedAt": "2026-06-14T11:42:48.839Z"
+  },
+  {
+    "_id": "6a3d3339f1520359db3541a1",
+    "id": 1043,
+    "ownerUserId": "6a3d3339167b16c09f1c3cd2",
+    "name": "Nimbus Works",
+    "website": "https://nimbusworks.com",
+    "description": "Nimbus Works is an established SaaS company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/nimbusworks.com",
+    "status": "active",
+    "industry": "SaaS",
+    "pricingTier": "pro",
+    "employees": 5114,
+    "founded": "2008-06-27T00:00:00.000Z",
+    "marketShare": 20.03,
+    "metrics": {
+      "webTraffic": 453473,
+      "growthRate": 13.6,
+      "customerSatisfaction": 92.5
+    },
+    "socialMedia": {
+      "twitter": 207953,
+      "linkedin": 455527,
+      "facebook": 176076
+    },
+    "lastScraped": "2026-06-20T11:19:10.506Z",
+    "createdAt": "2025-11-02T12:50:55.319Z",
+    "updatedAt": "2026-06-15T19:13:58.315Z"
+  },
+  {
+    "_id": "6a3d3339ff129fa783fd6d85",
+    "id": 1044,
+    "ownerUserId": "6a3d33395dfd164a0f529a92",
+    "name": "Aurora Scholar",
+    "website": "https://aurorascholar.io",
+    "description": "Aurora Scholar is a fast-growing EdTech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/aurorascholar.io",
+    "status": "active",
+    "industry": "EdTech",
+    "pricingTier": "pro",
+    "employees": 533,
+    "founded": "2012-05-13T00:00:00.000Z",
+    "marketShare": 15.75,
+    "metrics": {
+      "webTraffic": 51411,
+      "growthRate": 19.7,
+      "customerSatisfaction": 76.5
+    },
+    "socialMedia": {
+      "twitter": 71079,
+      "linkedin": 84709,
+      "facebook": 158623
+    },
+    "lastScraped": "2026-06-13T06:39:22.337Z",
+    "createdAt": "2025-12-16T02:39:53.384Z",
+    "updatedAt": "2026-06-24T18:51:20.683Z"
+  },
+  {
+    "_id": "6a3d33393b0545c1d8778c58",
+    "id": 1045,
+    "ownerUserId": "6a3d3339076884e5134d3afc",
+    "name": "Quantum Financial",
+    "website": "https://quantumfinancial.co",
+    "description": "Quantum Financial is a fast-growing Fintech company competing on product depth and go-to-market reach.",
+    "logoUrl": "https://logo.clearbit.com/quantumfinancial.co",
+    "status": "active",
+    "industry": "Fintech",
+    "pricingTier": "basic",
+    "employees": 279,
+    "founded": "2014-07-21T00:00:00.000Z",
+    "marketShare": 4.11,
+    "metrics": {
+      "webTraffic": 34933,
+      "growthRate": 10.9,
+      "customerSatisfaction": 90.9
+    },
+    "socialMedia": {
+      "twitter": 45800,
+      "linkedin": 62021,
+      "facebook": 80591
+    },
+    "lastScraped": "2026-06-18T20:57:04.668Z",
+    "createdAt": "2026-05-05T01:08:50.672Z",
+    "updatedAt": "2026-06-09T02:11:53.817Z"
+  }
+]

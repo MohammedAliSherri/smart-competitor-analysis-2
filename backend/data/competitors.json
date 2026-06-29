@@ -1,0 +1,306 @@
+[
+  {
+    "id": 1,
+    "name": "TechCorp Inc",
+    "website": "techcorp.com",
+    "status": "active",
+    "industry": "Technology",
+    "marketShare": 25.5,
+    "metrics": {
+      "webTraffic": 761201,
+      "growthRate": 5.675671745327389,
+      "customerSatisfaction": 81,
+      "socialMedia": {
+        "twitter": 4185,
+        "linkedin": 878,
+        "facebook": 11472
+      }
+    },
+    "socialMedia": {
+      "twitter": 145000,
+      "linkedin": 89000,
+      "facebook": 320000
+    },
+    "lastScraped": "2026-05-11T13:23:55.452Z"
+  },
+  {
+    "id": 2,
+    "name": "InnovateLabs",
+    "website": "innovatelabs.io",
+    "status": "active",
+    "industry": "Technology",
+    "marketShare": 18.2,
+    "metrics": {
+      "webTraffic": 1376258,
+      "growthRate": -1.4784008429249074,
+      "customerSatisfaction": 86,
+      "socialMedia": {
+        "twitter": 9112,
+        "linkedin": 4026,
+        "facebook": 2882
+      }
+    },
+    "socialMedia": {
+      "twitter": 98000,
+      "linkedin": 125000,
+      "facebook": 210000
+    },
+    "lastScraped": "2026-05-11T13:23:57.585Z"
+  },
+  {
+    "id": 3,
+    "name": "FutureSystems",
+    "website": "futuresystems.com",
+    "status": "inactive",
+    "industry": "Technology",
+    "marketShare": 15.8,
+    "metrics": {
+      "webTraffic": 658734,
+      "growthRate": -3.8820143264507,
+      "customerSatisfaction": 91,
+      "socialMedia": {
+        "twitter": 1219,
+        "linkedin": 2724,
+        "facebook": 4825
+      }
+    },
+    "socialMedia": {
+      "twitter": 67000,
+      "linkedin": 45000,
+      "facebook": 180000
+    },
+    "lastScraped": "2026-05-11T13:23:58.622Z"
+  },
+  {
+    "id": 4,
+    "name": "DataViz Pro",
+    "website": "datavizpro.net",
+    "status": "active",
+    "industry": "Analytics",
+    "marketShare": 12.5,
+    "metrics": {
+      "webTraffic": 1431090,
+      "growthRate": 13.197338903429248,
+      "customerSatisfaction": 96,
+      "socialMedia": {
+        "twitter": 10201,
+        "linkedin": 2618,
+        "facebook": 21413
+      }
+    },
+    "socialMedia": {
+      "twitter": 112000,
+      "linkedin": 156000,
+      "facebook": 95000
+    },
+    "lastScraped": "2026-05-11T13:23:59.005Z"
+  },
+  {
+    "id": 5,
+    "name": "CloudSync",
+    "website": "cloudsync.com",
+    "status": "active",
+    "industry": "Cloud Services",
+    "marketShare": 10.4,
+    "metrics": {
+      "webTraffic": 590165,
+      "growthRate": 2.9092825421277757,
+      "customerSatisfaction": 83,
+      "socialMedia": {
+        "twitter": 7905,
+        "linkedin": 3161,
+        "facebook": 9932
+      }
+    },
+    "socialMedia": {
+      "twitter": 78000,
+      "linkedin": 203000,
+      "facebook": 142000
+    },
+    "lastScraped": "2026-05-11T13:24:00.532Z"
+  },
+  {
+    "id": 6,
+    "name": "gigi",
+    "website": "https://gigi.com",
+    "status": "active",
+    "industry": "Technology",
+    "marketShare": 0,
+    "metrics": {
+      "webTraffic": 823347,
+      "growthRate": 7.581535785265224,
+      "customerSatisfaction": 85,
+      "socialMedia": {
+        "twitter": 3276,
+        "linkedin": 1752,
+        "facebook": 5131
+      }
+    },
+    "socialMedia": {},
+    "lastScraped": "2026-05-11T13:24:03.286Z"
+  },
+  {
+    "id": 7,
+    "name": "selin",
+    "website": "https://selin.com",
+    "status": "active",
+    "industry": "Technology",
+    "marketShare": 0,
+    "metrics": {
+      "webTraffic": 1087654,
+      "growthRate": -1.013573283437763,
+      "customerSatisfaction": 82,
+      "socialMedia": {
+        "twitter": 8289,
+        "linkedin": 4613,
+        "facebook": 11242
+      }
+    },
+    "socialMedia": {},
+    "lastScraped": "2026-05-11T13:24:05.593Z"
+  },
+  {
+    "id": 8,
+    "name": "vbc",
+    "website": "https:/vbc@gmail.com",
+    "status": "active",
+    "industry": "Analytics",
+    "marketShare": 13.189595915845489,
+    "metrics": {
+      "webTraffic": 635089,
+      "growthRate": 12.99218105692293,
+      "customerSatisfaction": 99,
+      "socialMedia": {
+        "twitter": 1197,
+        "linkedin": 4266,
+        "facebook": 16744
+      }
+    },
+    "socialMedia": {
+      "twitter": 45410,
+      "linkedin": 81910,
+      "facebook": 195292
+    },
+    "lastScraped": "2026-05-11T13:24:07.893Z"
+  },
+  {
+    "id": 9,
+    "name": "ttt",
+    "website": "https://ttt.com",
+    "status": "active",
+    "industry": "Software Development",
+    "marketShare": 14.331480390310896,
+    "metrics": {
+      "webTraffic": 844582,
+      "growthRate": -0.7466010471163598,
+      "customerSatisfaction": 84,
+      "socialMedia": {
+        "twitter": 4958,
+        "linkedin": 1363,
+        "facebook": 12375
+      }
+    },
+    "socialMedia": {
+      "twitter": 58186,
+      "linkedin": 28774,
+      "facebook": 337810
+    },
+    "lastScraped": "2026-05-11T13:24:10.194Z"
+  },
+  {
+    "id": 10,
+    "name": "michael jackson",
+    "website": "https://michael-jackson.fandom.com/wiki/Companies",
+    "status": "active",
+    "industry": "E-commerce",
+    "marketShare": 22.015248814623117,
+    "metrics": {
+      "webTraffic": 724937,
+      "growthRate": 14.812129146886065,
+      "customerSatisfaction": 84,
+      "socialMedia": {
+        "twitter": 7526,
+        "linkedin": 1387,
+        "facebook": 2812
+      }
+    },
+    "socialMedia": {
+      "twitter": 180042,
+      "linkedin": 40818,
+      "facebook": 116104
+    },
+    "lastScraped": "2026-05-11T13:24:12.501Z"
+  },
+  {
+    "id": 11,
+    "name": "bmw",
+    "website": "https://bmw.com",
+    "status": "active",
+    "industry": "Technology",
+    "marketShare": 5.363307862316011,
+    "metrics": {
+      "webTraffic": 2304223,
+      "growthRate": -1.5645737773678956,
+      "customerSatisfaction": 3.672030575330719
+    },
+    "socialMedia": {
+      "twitter": 52233,
+      "linkedin": 97018,
+      "facebook": 262207
+    }
+  },
+  {
+    "id": 12,
+    "name": "pepsi",
+    "website": "https:/pepsi.com",
+    "status": "active",
+    "industry": "Digital Marketing",
+    "marketShare": 11.507111134689602,
+    "metrics": {
+      "webTraffic": 2471182,
+      "growthRate": 18.762522222450244,
+      "customerSatisfaction": 4.844085606809296
+    },
+    "socialMedia": {
+      "twitter": 78688,
+      "linkedin": 83441,
+      "facebook": 251615
+    }
+  },
+  {
+    "id": 13,
+    "name": "amazon",
+    "website": "amazon.com",
+    "status": "active",
+    "industry": "Technology",
+    "marketShare": 10.425110947885535,
+    "metrics": {
+      "webTraffic": 1219507,
+      "growthRate": 2.38290942900226,
+      "customerSatisfaction": 5.436022252130183
+    },
+    "socialMedia": {
+      "twitter": 89539,
+      "linkedin": 16425,
+      "facebook": 31215
+    }
+  },
+  {
+    "id": 14,
+    "name": "Ortec",
+    "website": "https://ortec.com",
+    "status": "active",
+    "industry": "Technology",
+    "marketShare": 20.425465259336274,
+    "metrics": {
+      "webTraffic": 1731270,
+      "growthRate": 4.245365931038634,
+      "customerSatisfaction": 4.6757014592128385
+    },
+    "socialMedia": {
+      "twitter": 84675,
+      "linkedin": 113797,
+      "facebook": 282815
+    }
+  }
+]

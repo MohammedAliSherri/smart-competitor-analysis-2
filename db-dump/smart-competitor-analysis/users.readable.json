@@ -1,0 +1,187 @@
+[{
+	"_id": {
+		"$oid": "6a3d3339076884e5134d3afc"
+	},
+	"__v": 0,
+	"company": {
+		"name": "Slate AI",
+		"website": "https://slateai.com",
+		"industry": "AI / ML",
+		"employees": 327,
+		"setupComplete": false
+	},
+	"createdAt": {
+		"$date": "2025-05-26T18:31:01.052Z"
+	},
+	"email": "liam.reyes@slateai.com",
+	"lastLogin": {
+		"$date": "2026-06-17T13:46:01.974Z"
+	},
+	"name": "Liam Reyes",
+	"passwordHash": "$2b$10$PLACEHOLDERhashDoNotUseReplaceOnImport0000000000000",
+	"role": "admin",
+	"settings": {
+		"emailAlerts": true,
+		"weeklyDigest": true,
+		"theme": "light"
+	},
+	"updatedAt": {
+		"$date": "2026-06-05T23:38:46.972Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d33395dfd164a0f529a92"
+	},
+	"__v": 0,
+	"company": {
+		"name": "Cobalt Loop",
+		"website": "https://cobaltloop.com",
+		"industry": "Marketing Tech",
+		"employees": 331,
+		"setupComplete": true
+	},
+	"createdAt": {
+		"$date": "2026-01-17T16:11:59.47Z"
+	},
+	"email": "mei.haddad@cobaltloop.com",
+	"lastLogin": {
+		"$date": "2026-06-24T02:06:25.793Z"
+	},
+	"name": "Mei Haddad",
+	"passwordHash": "$2b$10$PLACEHOLDERhashDoNotUseReplaceOnImport0000000000000",
+	"role": "user",
+	"settings": {
+		"emailAlerts": true,
+		"weeklyDigest": false,
+		"theme": "light"
+	},
+	"updatedAt": {
+		"$date": "2026-05-27T04:39:29.742Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339e233e7d123615675"
+	},
+	"__v": 0,
+	"company": {
+		"name": "Ironclad Market",
+		"website": "https://ironcladmarket.io",
+		"industry": "E-commerce",
+		"employees": 249,
+		"setupComplete": true
+	},
+	"createdAt": {
+		"$date": "2025-10-14T03:38:30.226Z"
+	},
+	"email": "mei.cohen@ironcladmarket.io",
+	"lastLogin": {
+		"$date": "2026-06-24T16:56:43.633Z"
+	},
+	"name": "Mei Cohen",
+	"passwordHash": "$2b$10$PLACEHOLDERhashDoNotUseReplaceOnImport0000000000000",
+	"role": "user",
+	"settings": {
+		"emailAlerts": true,
+		"weeklyDigest": false,
+		"theme": "system"
+	},
+	"updatedAt": {
+		"$date": "2026-06-18T01:14:12.166Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339363dc54b8d771905"
+	},
+	"__v": 0,
+	"company": {
+		"name": "Slate Infra",
+		"website": "https://slateinfra.ai",
+		"industry": "Cloud Infrastructure",
+		"employees": 14,
+		"setupComplete": true
+	},
+	"createdAt": {
+		"$date": "2026-01-05T12:37:55.747Z"
+	},
+	"email": "liam.silva@slateinfra.ai",
+	"lastLogin": {
+		"$date": "2026-06-21T06:17:36.809Z"
+	},
+	"name": "Liam Silva",
+	"passwordHash": "$2b$10$PLACEHOLDERhashDoNotUseReplaceOnImport0000000000000",
+	"role": "user",
+	"settings": {
+		"emailAlerts": false,
+		"weeklyDigest": false,
+		"theme": "system"
+	},
+	"updatedAt": {
+		"$date": "2026-06-08T14:24:39.712Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339167b16c09f1c3cd2"
+	},
+	"__v": 0,
+	"company": {
+		"name": "Lumen Infra",
+		"website": "https://lumeninfra.com",
+		"industry": "Cloud Infrastructure",
+		"employees": 395,
+		"setupComplete": true
+	},
+	"createdAt": {
+		"$date": "2025-09-10T07:46:15.83Z"
+	},
+	"email": "clara.nguyen@lumeninfra.com",
+	"lastLogin": {
+		"$date": "2026-06-21T22:13:41.582Z"
+	},
+	"name": "Clara Nguyen",
+	"passwordHash": "$2b$10$PLACEHOLDERhashDoNotUseReplaceOnImport0000000000000",
+	"role": "user",
+	"settings": {
+		"emailAlerts": false,
+		"weeklyDigest": true,
+		"theme": "system"
+	},
+	"updatedAt": {
+		"$date": "2026-06-19T05:10:19.896Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a3d3339ec55c98bdd30d589"
+	},
+	"__v": 0,
+	"company": {
+		"name": "Halcyon Ed",
+		"website": "https://halcyoned.io",
+		"industry": "EdTech",
+		"employees": 188,
+		"setupComplete": true
+	},
+	"createdAt": {
+		"$date": "2025-12-28T12:55:47.595Z"
+	},
+	"email": "aisha.nguyen@halcyoned.io",
+	"lastLogin": {
+		"$date": "2026-06-23T18:24:39.794Z"
+	},
+	"name": "Aisha Nguyen",
+	"passwordHash": "$2b$10$PLACEHOLDERhashDoNotUseReplaceOnImport0000000000000",
+	"role": "user",
+	"settings": {
+		"emailAlerts": false,
+		"weeklyDigest": false,
+		"theme": "light"
+	},
+	"updatedAt": {
+		"$date": "2026-05-30T14:48:09.798Z"
+	}
+}]
+

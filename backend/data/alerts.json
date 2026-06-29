@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "competitor": "TechCorp Inc",
+    "type": "price_change",
+    "severity": "high",
+    "message": "Price reduction of 15% detected on premium plans",
+    "timestamp": "2025-12-12T00:19:35.268Z"
+  },
+  {
+    "id": 2,
+    "competitor": "InnovateLabs",
+    "type": "product_launch",
+    "severity": "high",
+    "message": "New AI-powered analytics feature launched",
+    "timestamp": "2025-12-12T00:06:35.269Z"
+  },
+  {
+    "id": 3,
+    "competitor": "DataViz Pro",
+    "type": "social_spike",
+    "severity": "medium",
+    "message": "Twitter followers increased by 5,200 in 24 hours",
+    "timestamp": "2025-12-11T23:36:35.269Z"
+  }
+]
