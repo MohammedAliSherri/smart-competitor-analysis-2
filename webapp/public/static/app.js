@@ -3,10 +3,16 @@
 // API Configuration
 const API_BASE_URL = 'http://localhost:5000/api';
 
+// The seven fixed industries used across all dropdowns and filters
+const FIXED_INDUSTRIES = ['Technology', 'EdTech', 'Real Estate Tech', 'HealthTech', 'Logistics Tech', 'E-Commerce', 'FinTech'];
+
 // Global state
 let competitors = [];
 let alerts = [];
 let dashboardStats = {};
+let selectedYear = '2024';
+let analyticsCharts = {};
+let dashboardCharts = {};
 
 // -------- Authentication Functions --------
 function setupAuth() {
@@ -151,6 +157,8 @@ async function handleCompanySetup(event) {
         savedAt: new Date().toISOString()
     };
 
+    const setupYear = document.getElementById('companyYear')?.value || '2024';
+
     try {
         // Persist the real data the user entered to MongoDB via the same Competitor
         // model used everywhere else, so it immediately shows up in Total Competitors,
@@ -161,6 +169,7 @@ async function handleCompanySetup(event) {
             description: profile.description,
             industry: profile.industry,
             status: 'active',
+            year: setupYear,
             marketShare: profile.marketShare,
             metrics: profile.metrics,
             socialMedia: profile.socialMedia
@@ -174,11 +183,8 @@ async function handleCompanySetup(event) {
             okEl.textContent = 'Company profile saved! Taking you to your dashboard...';
         }
 
-        // Refresh everything that displays competitor data before navigating away.
-        loadDashboard();
-        loadCompetitors();
-        loadAnalytics();
-        loadComparison();
+        // Switch to the year the user entered data for, then navigate to dashboard.
+        setYear(setupYear);
 
         setTimeout(() => navigateToSection('dashboard'), 800);
     } catch (err) {
@@ -368,12 +374,12 @@ function navigateToSection(sectionId) {
             loadDashboard();
         } else if (sectionId === 'competitors') {
             loadCompetitors();
-        } else if (sectionId === 'alerts') {
-            loadAlerts();
         } else if (sectionId === 'analytics') {
             loadAnalytics();
         } else if (sectionId === 'comparison') {
             loadComparison();
+        } else if (sectionId === 'alerts') {
+            loadAlerts();
         }
     } else {
         console.error('✗ Section element not found:', sectionId);
@@ -400,10 +406,8 @@ document.addEventListener('DOMContentLoaded', () => {
     // Setup search and filters
     setupFilters();
 
-    // Pre-warm the industry dropdown/datalist so Add Competitor and Company Setup
-    // have real suggestions even before the user visits the Competitors page.
-    refreshIndustryOptions(competitors);
-    axios.get(API_BASE_URL + '/competitors').then(r => refreshIndustryOptions(r.data.competitors || [])).catch(() => {});
+    // Populate all industry dropdowns with the fixed 7 industries on load.
+    refreshIndustryOptions();
 
     // Add global test functions
     window.testSignup = () => {
@@ -437,7 +441,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (token) {
                     loadDashboard();
                     loadCompetitors();
-                    loadAlerts();
                 }
             } else if (sectionId === 'profile' && token) {
                 loadProfileData();
@@ -449,7 +452,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 navigateToSection('dashboard');
                 loadDashboard();
                 loadCompetitors();
-                loadAlerts();
             } else {
                 console.log('No hash, defaulting to signup');
                 navigateToSection('signup');
@@ -516,10 +518,10 @@ async function loadDashboard() {
         // Try to load AI-enhanced stats first, fallback to regular stats
         let response;
         try {
-            response = await axios.get(API_BASE_URL + '/ai/dashboard-stats');
+            response = await axios.get(API_BASE_URL + '/ai/dashboard-stats', { params: { year: selectedYear } });
         } catch (aiError) {
             console.log('AI stats unavailable, using regular stats');
-            response = await axios.get(API_BASE_URL + '/dashboard/stats');
+            response = await axios.get(API_BASE_URL + '/dashboard/stats', { params: { year: selectedYear } });
         }
         
         dashboardStats = response.data;
@@ -527,8 +529,10 @@ async function loadDashboard() {
         // Update stats cards
         document.getElementById('statTotal').textContent = dashboardStats.totalCompetitors;
         document.getElementById('statActive').textContent = dashboardStats.activeMonitoring;
-        document.getElementById('statAlerts').textContent = dashboardStats.totalAlerts;
+        document.getElementById('statAlerts').textContent = dashboardStats.totalAlerts ?? 0;
         document.getElementById('statMarket').textContent = dashboardStats.avgMarketShare + '%';
+
+        updateAlertBadge(dashboardStats.unreadAlerts || 0);
 
         // Display AI prediction if available
         if (dashboardStats.aiPrediction && dashboardStats.aiEnhanced) {
@@ -585,11 +589,13 @@ function displayAiPrediction(prediction) {
 // Load market share chart
 async function loadMarketShareChart() {
     try {
-        const response = await axios.get(API_BASE_URL + '/competitors');
+        const response = await axios.get(API_BASE_URL + '/competitors', { params: { year: selectedYear } });
         const data = response.data.competitors;
-        
+
         const ctx = document.getElementById('marketShareChart');
-        new Chart(ctx, {
+        if (!ctx) return;
+        dashboardCharts.marketShare?.destroy();
+        dashboardCharts.marketShare = new Chart(ctx, {
             type: 'doughnut',
             data: {
                 labels: data.map(c => c.name),
@@ -634,14 +640,16 @@ async function loadMarketShareChart() {
     }
 }
 
-// Load trends chart
+// Load trends chart — shows real market share progression 2022→2023→2024 for top 5 competitors
 async function loadTrendsChart() {
     try {
         const response = await axios.get(API_BASE_URL + '/analytics/trends');
         const data = response.data;
-        
+
         const ctx = document.getElementById('trendsChart');
-        new Chart(ctx, {
+        if (!ctx) return;
+        dashboardCharts.trends?.destroy();
+        dashboardCharts.trends = new Chart(ctx, {
             type: 'line',
             data: {
                 labels: data.labels,
@@ -650,26 +658,18 @@ async function loadTrendsChart() {
             options: {
                 responsive: true,
                 maintainAspectRatio: true,
-                interaction: {
-                    mode: 'index',
-                    intersect: false
-                },
+                interaction: { mode: 'index', intersect: false },
                 plugins: {
-                    legend: {
-                        position: 'bottom',
-                        labels: {
-                            padding: 15,
-                            usePointStyle: true
+                    legend: { position: 'bottom', labels: { padding: 15, usePointStyle: true } },
+                    tooltip: {
+                        callbacks: {
+                            label: ctx => ctx.dataset.label + ': ' + ctx.parsed.y.toFixed(1) + '%'
                         }
                     }
                 },
                 scales: {
                     y: {
-                        beginAtZero: true,
-                        title: {
-                            display: true,
-                            text: 'Performance Score'
-                        }
+                        title: { display: true, text: 'Market Share (%)' }
                     }
                 }
             }
@@ -679,21 +679,42 @@ async function loadTrendsChart() {
     }
 }
 
-// Load recent alerts for dashboard
+// -------- Alerts Functions --------
+
+// Updates the unread-count badge on the "Alerts" nav link.
+function updateAlertBadge(unreadCount) {
+    const badge = document.getElementById('navAlertBadge');
+    if (!badge) return;
+    if (unreadCount > 0) {
+        badge.textContent = unreadCount > 99 ? '99+' : unreadCount;
+        badge.classList.remove('hidden');
+    } else {
+        badge.classList.add('hidden');
+    }
+}
+
+// Load a short "Recent Alerts" preview for the Dashboard.
 async function loadRecentAlerts() {
     try {
         const response = await axios.get(API_BASE_URL + '/alerts');
-        const recentAlerts = response.data.alerts.slice(0, 3);
-        
+        const recentAlerts = (response.data.alerts || []).slice(0, 5);
+
         const container = document.getElementById('recentAlertsList');
+        if (!container) return;
+
+        if (recentAlerts.length === 0) {
+            container.innerHTML = '<p class="text-center text-gray-500 py-8">No alerts yet. Try "Generate Demo Alert" on the Alerts page.</p>';
+            return;
+        }
+
         container.innerHTML = recentAlerts.map(alert => `
-            <div class="p-3 bg-${getSeverityColor(alert.severity)}-50 border-l-4 border-${getSeverityColor(alert.severity)}-500 rounded">
+            <div class="p-3 bg-${getSeverityColor(alert.severity)}-50 border-l-4 border-${getSeverityColor(alert.severity)}-500 rounded ${alert.isRead ? 'opacity-60' : ''}">
                 <div class="flex items-center justify-between">
                     <div>
-                        <p class="font-semibold text-gray-800">${alert.competitor}</p>
+                        <p class="font-semibold text-gray-800">${alert.competitor || alert.competitorName || 'Unknown'}</p>
                         <p class="text-sm text-gray-600">${alert.message}</p>
                     </div>
-                    <span class="text-xs text-gray-500">${formatTime(alert.timestamp)}</span>
+                    <span class="text-xs text-gray-500 whitespace-nowrap ml-2">${formatTime(alert.timestamp)}</span>
                 </div>
             </div>
         `).join('');
@@ -702,73 +723,159 @@ async function loadRecentAlerts() {
     }
 }
 
+// Load the full, filterable Alert Center list.
+async function loadAlerts() {
+    try {
+        const severity = document.getElementById('alertSeverityFilter')?.value || '';
+        const type = document.getElementById('alertTypeFilter')?.value || '';
+        const isRead = document.getElementById('alertReadFilter')?.value || '';
+
+        const params = {};
+        if (severity) params.severity = severity;
+        if (type) params.type = type;
+        if (isRead !== '') params.isRead = isRead;
+
+        const response = await axios.get(API_BASE_URL + '/alerts', { params });
+        alerts = response.data.alerts || [];
+
+        updateAlertBadge(response.data.unread || 0);
+        renderAlerts(alerts);
+    } catch (error) {
+        console.error('Error loading alerts:', error);
+        showError('Failed to load alerts');
+    }
+}
+
+function getAlertIcon(type) {
+    const icons = {
+        price_change: 'fa-dollar-sign',
+        product_launch: 'fa-rocket',
+        social_spike: 'fa-chart-line',
+        market_shift: 'fa-chart-pie',
+        news_mention: 'fa-newspaper',
+        other: 'fa-bell'
+    };
+    return icons[type] || 'fa-bell';
+}
+
+// Render the Alert Center list.
+function renderAlerts(data) {
+    const container = document.getElementById('alertsList');
+    if (!container) return;
+
+    if (data.length === 0) {
+        container.innerHTML = '<p class="text-center text-gray-500 py-8">No alerts match these filters.</p>';
+        return;
+    }
+
+    container.innerHTML = data.map(alert => {
+        const id = alert._id || alert.id;
+        return `
+        <div class="alert-card alert-${alert.severity} ${alert.isRead ? 'opacity-60' : ''}">
+            <div class="alert-icon ${alert.severity}">
+                <i class="fas ${getAlertIcon(alert.type)}"></i>
+            </div>
+            <div class="alert-content">
+                <p class="alert-competitor">${alert.competitor || alert.competitorName || 'Unknown'} ${!alert.isRead ? '<span class="ml-2 text-xs font-semibold text-blue-600">NEW</span>' : ''}</p>
+                <p class="alert-message">${alert.message}</p>
+                <p class="alert-time">${formatTime(alert.timestamp)}</p>
+            </div>
+            <div class="flex flex-col items-end gap-2">
+                ${!alert.isRead ? `<button onclick="markAlertRead('${id}')" class="text-blue-600 hover:text-blue-800 text-sm" title="Mark as read"><i class="fas fa-check"></i></button>` : ''}
+                <button onclick="dismissAlert('${id}')" class="text-gray-400 hover:text-red-600" title="Dismiss">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+    `;
+    }).join('');
+}
+
+async function markAlertRead(id) {
+    try {
+        await axios.patch(`${API_BASE_URL}/alerts/${id}/read`, { isRead: true });
+        loadAlerts();
+        loadDashboard();
+    } catch (error) {
+        console.error('Error marking alert as read:', error);
+    }
+}
+
+async function dismissAlert(id) {
+    try {
+        await axios.delete(`${API_BASE_URL}/alerts/${id}`);
+        loadAlerts();
+        loadDashboard();
+    } catch (error) {
+        console.error('Error dismissing alert:', error);
+    }
+}
+
+async function markAllAlertsRead() {
+    try {
+        await axios.patch(`${API_BASE_URL}/alerts/read-all`);
+        loadAlerts();
+        loadDashboard();
+    } catch (error) {
+        console.error('Error marking all alerts as read:', error);
+    }
+}
+
+// Generates a realistic alert for a real tracked competitor — this is how the
+// alerting feature is demonstrated live, since there's no real web scraper running.
+async function generateDemoAlert() {
+    const errorEl = document.getElementById('alertGenerateError');
+    if (errorEl) errorEl.classList.add('hidden');
+    try {
+        await axios.post(`${API_BASE_URL}/alerts/demo`);
+        loadAlerts();
+        loadDashboard();
+    } catch (error) {
+        console.error('Error generating demo alert:', error);
+        if (errorEl) {
+            errorEl.textContent = error.response?.data?.error || 'Failed to generate demo alert';
+            errorEl.classList.remove('hidden');
+        }
+    }
+}
+
 // Load competitors list
 async function loadCompetitors() {
     try {
-        const response = await axios.get(API_BASE_URL + '/competitors');
+        const response = await axios.get(API_BASE_URL + '/competitors', { params: { year: selectedYear } });
         competitors = response.data.competitors;
 
         renderCompetitors(competitors);
-        refreshIndustryOptions(competitors);
+        refreshIndustryOptions();
     } catch (error) {
         console.error('Error loading competitors:', error);
         showError('Failed to load competitors');
     }
 }
 
-// Keep the Industry filter dropdown and the Add-Competitor/Company-Setup industry
-// pickers in sync with the industries that actually exist in the data, instead of a
-// hardcoded list that never matched real values (which is why the filter looked broken).
-function refreshIndustryOptions(list) {
-    const industries = [...new Set((list || []).map(c => c.industry).filter(Boolean))].sort();
-
+// Populate all industry dropdowns with the fixed 7 industries.
+// The industryFilter (Competitors page) also gets an "All Industries" first option.
+function refreshIndustryOptions() {
     const industryFilter = document.getElementById('industryFilter');
     if (industryFilter) {
         const current = industryFilter.value;
         industryFilter.innerHTML = '<option value="">All Industries</option>' +
-            industries.map(i => `<option value="${i}">${i}</option>`).join('');
-        industryFilter.value = industries.includes(current) ? current : '';
+            FIXED_INDUSTRIES.map(i => `<option value="${i}">${i}</option>`).join('');
+        industryFilter.value = FIXED_INDUSTRIES.includes(current) ? current : '';
     }
 
-    // Pickers for adding new entries: real industries first, "Other" always last so
-    // the user can still type a brand-new one if theirs isn't in the list yet.
-    [
-        { id: 'competitorIndustry', placeholder: 'Select Industry' },
-        { id: 'companyIndustry', placeholder: 'Select an industry' }
-    ].forEach(({ id, placeholder }) => {
+    // The add-competitor and company-setup pickers are hardcoded in HTML with the 7
+    // options, so no rebuild needed here — just ensure current value is valid.
+    ['competitorIndustry', 'companyIndustry'].forEach(id => {
         const select = document.getElementById(id);
         if (!select) return;
-        const current = select.value;
-        select.innerHTML = `<option value="">${placeholder}</option>` +
-            industries.map(i => `<option value="${i}">${i}</option>`).join('') +
-            '<option value="__other__">Other (type your own)</option>';
-        select.value = (current && (industries.includes(current) || current === '__other__')) ? current : '';
-        toggleCustomIndustryInput(id);
+        if (select.value && !FIXED_INDUSTRIES.includes(select.value)) select.value = '';
     });
 }
 
-// Shows/hides the free-text "Other" input next to an industry <select>, and keeps
-// it in sync whenever the dropdown's options are refreshed.
-function toggleCustomIndustryInput(baseId) {
-    const select = document.getElementById(baseId);
-    const otherInput = document.getElementById(baseId + 'Other');
-    if (!select || !otherInput) return;
-    if (select.value === '__other__') {
-        otherInput.classList.remove('hidden');
-    } else {
-        otherInput.classList.add('hidden');
-        otherInput.value = '';
-    }
-}
-
-// Resolves the actual industry string from an industry <select> + its "Other" text input.
+// Resolves the industry value from an industry <select> — one of the 7 fixed industries.
 function getIndustryValue(baseId) {
-    const select = document.getElementById(baseId);
-    if (!select) return '';
-    if (select.value === '__other__') {
-        return document.getElementById(baseId + 'Other')?.value?.trim() || '';
-    }
-    return select.value;
+    return document.getElementById(baseId)?.value || '';
 }
 
 // Render competitors list
@@ -800,7 +907,7 @@ function renderCompetitors(data) {
                 </div>
                 <div class="metric-item">
                     <p class="metric-label">Web Traffic</p>
-                    <p class="metric-value">${formatNumber(comp.metrics?.webTraffic || 0)}</p>
+                    <p class="metric-value">${formatWebTraffic(comp.metrics?.webTraffic || 0)}</p>
                 </div>
                 <div class="metric-item">
                     <p class="metric-label">Growth Rate</p>
@@ -808,7 +915,7 @@ function renderCompetitors(data) {
                 </div>
                 <div class="metric-item">
                     <p class="metric-label">Satisfaction</p>
-                    <p class="metric-value">${(comp.metrics?.customerSatisfaction || 0).toFixed(1)}/5</p>
+                    <p class="metric-value">${(comp.metrics?.customerSatisfaction || 0).toFixed(1)}/100</p>
                 </div>
             </div>
             
@@ -827,183 +934,90 @@ function renderCompetitors(data) {
 }
 
 // Load alerts
-async function loadAlerts() {
-    try {
-        const response = await axios.get(API_BASE_URL + '/alerts');
-        alerts = response.data.alerts;
-        
-        renderAlerts(alerts);
-    } catch (error) {
-        console.error('Error loading alerts:', error);
-    }
-}
-
-// Render alerts
-function renderAlerts(data) {
-    const container = document.getElementById('alertsList');
-    
-    if (data.length === 0) {
-        container.innerHTML = '<p class="text-center text-gray-500 py-8">No alerts available</p>';
-        return;
-    }
-    
-    container.innerHTML = data.map(alert => `
-        <div class="alert-card alert-${alert.severity}">
-            <div class="alert-icon ${alert.severity}">
-                <i class="fas ${getAlertIcon(alert.type)}"></i>
-            </div>
-            <div class="alert-content">
-                <p class="alert-competitor">${alert.competitor}</p>
-                <p class="alert-message">${alert.message}</p>
-                <p class="alert-time">${formatTime(alert.timestamp)}</p>
-            </div>
-            <button class="text-gray-400 hover:text-gray-600">
-                <i class="fas fa-times"></i>
-            </button>
-        </div>
-    `).join('');
-}
 
 // Load analytics
 async function loadAnalytics() {
     try {
-        const response = await axios.get(API_BASE_URL + '/competitors');
+        const response = await axios.get(API_BASE_URL + '/competitors', { params: { year: selectedYear } });
         const data = response.data.competitors;
-        
+
+        // Destroy existing charts before recreating (prevents "Canvas already in use" errors)
+        Object.values(analyticsCharts).forEach(ch => { try { ch.destroy(); } catch (e) {} });
+        analyticsCharts = {};
+
         // Growth Rate Chart
         const growthCtx = document.getElementById('growthChart');
-        new Chart(growthCtx, {
-            type: 'bar',
-            data: {
-                labels: data.map(c => c.name),
-                datasets: [{
-                    label: 'Growth Rate (%)',
-                    data: data.map(c => c.metrics.growthRate),
-                    backgroundColor: '#10b981',
-                    borderRadius: 6
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: true,
-                plugins: {
-                    legend: {
-                        display: false
-                    }
+        if (growthCtx) {
+            analyticsCharts.growth = new Chart(growthCtx, {
+                type: 'bar',
+                data: {
+                    labels: data.map(c => c.name),
+                    datasets: [{ label: 'Growth Rate (%)', data: data.map(c => c.metrics?.growthRate ?? 0), backgroundColor: data.map(c => (c.metrics?.growthRate ?? 0) >= 0 ? '#10b981' : '#ef4444'), borderRadius: 6 }]
                 },
-                scales: {
-                    y: {
-                        beginAtZero: true,
-                        title: {
-                            display: true,
-                            text: 'Growth Rate (%)'
-                        }
-                    }
+                options: {
+                    responsive: true, maintainAspectRatio: true,
+                    plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => ctx.parsed.y.toFixed(1) + '%' } } },
+                    scales: { y: { title: { display: true, text: 'YoY Revenue Growth Rate (%)' } } }
                 }
-            }
-        });
-        
-        // Satisfaction Chart
+            });
+        }
+
+        // Satisfaction Chart — horizontal bar for readability with 18 companies
         const satisfactionCtx = document.getElementById('satisfactionChart');
-        new Chart(satisfactionCtx, {
-            type: 'radar',
-            data: {
-                labels: data.map(c => c.name),
-                datasets: [{
-                    label: 'Customer Satisfaction',
-                    data: data.map(c => c.metrics.customerSatisfaction),
-                    backgroundColor: 'rgba(59, 130, 246, 0.2)',
-                    borderColor: '#3b82f6',
-                    pointBackgroundColor: '#3b82f6',
-                    pointBorderColor: '#fff',
-                    pointHoverBackgroundColor: '#fff',
-                    pointHoverBorderColor: '#3b82f6'
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: true,
-                scales: {
-                    r: {
-                        beginAtZero: true,
-                        max: 5
-                    }
+        if (satisfactionCtx) {
+            analyticsCharts.satisfaction = new Chart(satisfactionCtx, {
+                type: 'bar',
+                data: {
+                    labels: data.map(c => c.name),
+                    datasets: [{ label: 'Customer Satisfaction (/100)', data: data.map(c => c.metrics?.customerSatisfaction ?? 0), backgroundColor: '#3b82f6', borderRadius: 4 }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true, maintainAspectRatio: true,
+                    plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => ctx.parsed.x.toFixed(0) + '/100' } } },
+                    scales: { x: { min: 0, max: 100, title: { display: true, text: 'Score (/100)' } } }
                 }
-            }
-        });
-        
+            });
+        }
+
         // Traffic Chart
         const trafficCtx = document.getElementById('trafficChart');
-        new Chart(trafficCtx, {
-            type: 'bar',
-            data: {
-                labels: data.map(c => c.name),
-                datasets: [{
-                    label: 'Web Traffic',
-                    data: data.map(c => c.metrics.webTraffic),
-                    backgroundColor: '#f59e0b',
-                    borderRadius: 6
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: true,
-                plugins: {
-                    legend: {
-                        display: false
-                    }
+        if (trafficCtx) {
+            analyticsCharts.traffic = new Chart(trafficCtx, {
+                type: 'bar',
+                data: {
+                    labels: data.map(c => c.name),
+                    datasets: [{ label: 'Web Traffic', data: data.map(c => c.metrics?.webTraffic ?? 0), backgroundColor: '#f59e0b', borderRadius: 6 }]
                 },
-                scales: {
-                    y: {
-                        beginAtZero: true,
-                        title: {
-                            display: true,
-                            text: 'Monthly Visitors'
-                        }
-                    }
+                options: {
+                    responsive: true, maintainAspectRatio: true,
+                    plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => formatWebTraffic(ctx.parsed.y) } } },
+                    scales: { y: { beginAtZero: true, title: { display: true, text: 'Monthly Visitors (M/mo)' } } }
                 }
-            }
-        });
-        
+            });
+        }
+
         // Social Media Chart
         const socialCtx = document.getElementById('socialChart');
-        new Chart(socialCtx, {
-            type: 'bar',
-            data: {
-                labels: data.map(c => c.name),
-                datasets: [
-                    {
-                        label: 'Twitter',
-                        data: data.map(c => c.socialMedia.twitter),
-                        backgroundColor: '#1da1f2'
-                    },
-                    {
-                        label: 'LinkedIn',
-                        data: data.map(c => c.socialMedia.linkedin),
-                        backgroundColor: '#0077b5'
-                    },
-                    {
-                        label: 'Facebook',
-                        data: data.map(c => c.socialMedia.facebook),
-                        backgroundColor: '#4267B2'
-                    }
-                ]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: true,
-                scales: {
-                    y: {
-                        beginAtZero: true,
-                        title: {
-                            display: true,
-                            text: 'Followers'
-                        }
-                    }
+        if (socialCtx) {
+            analyticsCharts.social = new Chart(socialCtx, {
+                type: 'bar',
+                data: {
+                    labels: data.map(c => c.name),
+                    datasets: [
+                        { label: 'Platform 1', data: data.map(c => c.socialMedia?.twitter ?? 0), backgroundColor: '#1da1f2' },
+                        { label: 'Platform 2', data: data.map(c => c.socialMedia?.linkedin ?? 0), backgroundColor: '#0077b5' },
+                        { label: 'Platform 3', data: data.map(c => c.socialMedia?.facebook ?? 0), backgroundColor: '#4267B2' }
+                    ]
+                },
+                options: {
+                    responsive: true, maintainAspectRatio: true,
+                    plugins: { tooltip: { callbacks: { label: ctx => ctx.dataset.label + ': ' + formatNumber(ctx.parsed.y) } } },
+                    scales: { y: { beginAtZero: true, title: { display: true, text: 'Followers' } } }
                 }
-            }
-        });
-        
+            });
+        }
+
     } catch (error) {
         console.error('Error loading analytics:', error);
     }
@@ -1016,9 +1030,9 @@ let comparisonCharts = {};
 
 const COMPARISON_METRICS = {
     marketShare:          { label: 'Market Share',         get: c => c.marketShare,                     fmt: v => v.toFixed(1) + '%',          color: '#3b82f6' },
-    webTraffic:           { label: 'Web Traffic',          get: c => c.metrics?.webTraffic,             fmt: v => Math.round(v).toLocaleString(), color: '#f59e0b' },
+    webTraffic:           { label: 'Web Traffic',          get: c => c.metrics?.webTraffic,             fmt: v => formatWebTraffic(v),           color: '#f59e0b' },
     growthRate:           { label: 'Growth Rate',          get: c => c.metrics?.growthRate,             fmt: v => v.toFixed(1) + '%',          color: '#10b981' },
-    customerSatisfaction: { label: 'Customer Satisfaction', get: c => c.metrics?.customerSatisfaction,   fmt: v => v.toFixed(0),                color: '#8b5cf6' }
+    customerSatisfaction: { label: 'Customer Satisfaction', get: c => c.metrics?.customerSatisfaction,   fmt: v => v.toFixed(0) + '/100',       color: '#8b5cf6' }
 };
 
 const INDUSTRY_PALETTE = ['#3b82f6', '#10b981', '#f59e0b', '#8b5cf6', '#ef4444', '#06b6d4', '#ec4899', '#84cc16', '#6366f1', '#f97316'];
@@ -1028,7 +1042,7 @@ function avg(arr) { return arr.length ? arr.reduce((a, b) => a + b, 0) / arr.len
 
 async function loadComparison() {
     try {
-        const response = await axios.get(API_BASE_URL + '/competitors');
+        const response = await axios.get(API_BASE_URL + '/competitors', { params: { year: selectedYear } });
         const all = (response.data.competitors || []).filter(c => c && c.metrics);
 
         // Populate the industry dropdown (preserving the current selection).
@@ -1140,9 +1154,9 @@ async function loadComparison() {
                     <td class="py-3 pr-4 font-medium text-gray-800">${c.name}</td>
                     <td class="py-3 pr-4 text-gray-600">${c.industry || '—'}</td>
                     <td class="py-3 pr-4 text-right">${num(c.marketShare).toFixed(1)}%</td>
-                    <td class="py-3 pr-4 text-right">${num(c.metrics?.webTraffic).toLocaleString()}</td>
+                    <td class="py-3 pr-4 text-right">${formatWebTraffic(num(c.metrics?.webTraffic))}</td>
                     <td class="py-3 pr-4 text-right ${num(c.metrics?.growthRate) < 0 ? 'text-red-500' : 'text-green-600'}">${num(c.metrics?.growthRate).toFixed(1)}%</td>
-                    <td class="py-3 pr-4 text-right">${num(c.metrics?.customerSatisfaction).toFixed(0)}</td>
+                    <td class="py-3 pr-4 text-right">${num(c.metrics?.customerSatisfaction).toFixed(0)}/100</td>
                 </tr>`).join('') : '<tr><td colspan="6" class="py-6 text-center text-gray-400">No companies to compare.</td></tr>';
         }
     } catch (error) {
@@ -1183,6 +1197,7 @@ async function applyFilters() {
         if (status) params.append('status', status);
         
         // Fetch filtered data from backend
+        params.append('year', selectedYear);
         const response = await axios.get(API_BASE_URL + '/competitors?' + params.toString());
         const filtered = response.data.competitors;
         
@@ -1253,14 +1268,30 @@ function getSeverityColor(severity) {
     return colors[severity] || 'gray';
 }
 
-function getAlertIcon(type) {
-    const icons = {
-        price_change: 'fa-dollar-sign',
-        product_launch: 'fa-rocket',
-        social_spike: 'fa-chart-line',
-        market_change: 'fa-chart-pie'
-    };
-    return icons[type] || 'fa-bell';
+
+// Format web traffic stored in M/mo into human-readable string
+function formatWebTraffic(val) {
+    if (!val && val !== 0) return '0';
+    if (val >= 1000) return (val / 1000).toFixed(1) + 'B/mo';
+    if (val >= 1) return parseFloat(val.toFixed(1)) + 'M/mo';
+    return (val * 1000).toFixed(0) + 'K/mo';
+}
+
+// Set the active data year globally and reload all data-bearing sections
+function setYear(year) {
+    if (!['2022', '2023', '2024'].includes(year)) return;
+    selectedYear = year;
+
+    // Keep both year selectors in sync
+    const cys = document.getElementById('comparisonYearSelect');
+    const ays = document.getElementById('analyticsYearSelect');
+    if (cys && cys.value !== year) cys.value = year;
+    if (ays && ays.value !== year) ays.value = year;
+
+    loadDashboard();
+    loadCompetitors();
+    loadAnalytics();
+    loadComparison();
 }
 
 function debounce(func, wait) {
@@ -1339,7 +1370,7 @@ async function loadAnalysisResults() {
                     </div>
                     <div>
                         <p class="text-sm text-gray-600">Web Traffic</p>
-                        <p class="text-lg font-semibold">${(item.metrics.webTraffic / 1000000).toFixed(1)}M</p>
+                        <p class="text-lg font-semibold">${formatWebTraffic(item.metrics.webTraffic)}</p>
                     </div>
                 </div>
                 <div class="grid grid-cols-3 gap-2 text-sm">
@@ -1355,7 +1386,7 @@ async function loadAnalysisResults() {
                     </div>
                     <div>
                         <p class="text-gray-600">Social</p>
-                        <p class="font-semibold">${(item.metrics.socialFollowers / 1000).toFixed(0)}K</p>
+                        <p class="font-semibold">${formatNumber(item.metrics.socialFollowers || 0)}</p>
                     </div>
                 </div>
                 ${item.lastScraped ? `<p class="text-xs text-gray-500 mt-2">Last updated: ${new Date(item.lastScraped).toLocaleDateString()}</p>` : ''}
@@ -1411,7 +1442,7 @@ async function handleAiInsights() {
                             <i class="fas fa-robot text-3xl text-blue-600 mr-3"></i>
                             <div>
                                 <h3 class="text-lg font-bold text-gray-800 mb-0">AI-Generated Insights</h3>
-                                <p class="text-sm text-gray-600 mb-0">Analyzed ${data.dataSnapshot?.competitorCount || 0} competitors and ${data.dataSnapshot?.alertCount || 0} recent alerts</p>
+                                <p class="text-sm text-gray-600 mb-0">Analyzed ${data.dataSnapshot?.competitorCount || 0} competitors</p>
                             </div>
                         </div>
                         <span class="text-xs bg-green-100 text-green-800 px-3 py-1 rounded-full">Latest</span>
@@ -1510,19 +1541,23 @@ function showError(message) {
 
 function showAddCompetitorModal() {
     document.getElementById('addCompetitorModal').classList.remove('hidden');
+    // Default the year picker to whatever year is currently being viewed.
+    const yearEl = document.getElementById('competitorYear');
+    if (yearEl) yearEl.value = selectedYear;
 }
 
 function closeAddCompetitorModal() {
     document.getElementById('addCompetitorModal').classList.add('hidden');
     // Clear form
-    ['competitorName', 'competitorWebsite', 'competitorIndustry', 'competitorIndustryOther',
+    ['competitorName', 'competitorWebsite', 'competitorIndustry',
      'competitorMarketShare', 'competitorGrowthRate', 'competitorWebTraffic', 'competitorSatisfaction',
      'competitorTwitter', 'competitorLinkedIn', 'competitorFacebook'].forEach(id => {
         const el = document.getElementById(id);
         if (el) el.value = '';
     });
-    toggleCustomIndustryInput('competitorIndustry');
     document.getElementById('competitorStatus').value = 'active';
+    const yearEl = document.getElementById('competitorYear');
+    if (yearEl) yearEl.value = selectedYear;
     document.getElementById('addCompetitorError').classList.add('hidden');
 }
 
@@ -1566,6 +1601,8 @@ async function addCompetitor() {
         return;
     }
 
+    const dataYear = document.getElementById('competitorYear')?.value || '2024';
+
     try {
         // Only the data the user actually entered is sent — no fake/random metrics
         // are generated anywhere; every metric below is required, never defaulted.
@@ -1574,6 +1611,7 @@ async function addCompetitor() {
             website,
             industry,
             status,
+            year: dataYear,
             marketShare: numVal('competitorMarketShare'),
             metrics: {
                 growthRate: numVal('competitorGrowthRate'),
@@ -1588,12 +1626,8 @@ async function addCompetitor() {
         });
         console.log('Competitor added:', response.data);
         closeAddCompetitorModal();
-        // Reload competitors, analytics, comparison and dashboard so the new
-        // competitor immediately shows up everywhere (count, charts, comparison).
-        loadCompetitors();
-        loadAnalytics();
-        loadComparison();
-        loadDashboard();
+        // Switch to the year the user entered data for, then reload everything.
+        setYear(dataYear);
     } catch (error) {
         console.error('Error adding competitor:', error);
         errorEl.textContent = error.response?.data?.error || 'Failed to add competitor';
@@ -1602,7 +1636,7 @@ async function addCompetitor() {
 }
 
 // -------- Profile Page Functions --------
-function loadProfileData() {
+async function loadProfileData() {
     const user = JSON.parse(localStorage.getItem('user') || 'null');
     if (!user) {
         navigateToSection('login');
@@ -1617,13 +1651,19 @@ function loadProfileData() {
 
     // Load profile statistics
     const competitorCount = competitors.length || 0;
-    const alertCount = alerts.length || 0;
     const memberDate = new Date(user.createdAt || Date.now()).toLocaleDateString();
-    
+
     document.getElementById('profileCompetitorCount').textContent = competitorCount;
-    document.getElementById('profileAlertCount').textContent = alertCount;
     document.getElementById('profileMemberSince').textContent = memberDate;
     document.getElementById('profileDashboardViews').textContent = '42'; // Placeholder
+
+    try {
+        const response = await axios.get(API_BASE_URL + '/alerts');
+        document.getElementById('profileAlertCount').textContent = response.data.total || 0;
+    } catch (error) {
+        console.error('Error loading alert count for profile:', error);
+        document.getElementById('profileAlertCount').textContent = alerts.length || 0;
+    }
 }
 
 // -------- Cookies & Privacy Functions --------
@@ -1815,16 +1855,16 @@ function generateAndDownloadPDF(reportData, user) {
                     <div class="stat-value">${reportData.totalAlerts}</div>
                 </div>
             </div>
-            
+
             <h2>🔔 Recent Alerts</h2>
-            ${reportData.alerts.length > 0 ? reportData.alerts.map(alert => `
+            ${reportData.alerts.length > 0 ? reportData.alerts.slice(0, 10).map(alert => `
                 <div class="alert">
-                    <div class="alert-title">${alert.competitor || 'Unknown'} - ${alert.type || 'Update'}</div>
+                    <div class="alert-title">${alert.competitor || alert.competitorName || 'Unknown'} - ${alert.type || 'Update'}</div>
                     <div class="alert-text">${alert.message || alert.description || 'Alert details'}</div>
                     <div class="date">${alert.timestamp ? new Date(alert.timestamp).toLocaleString() : new Date().toLocaleString()}</div>
                 </div>
             `).join('') : '<p style="color: #6b7280;">No alerts available</p>'}
-            
+
             <h2>🏢 Tracked Competitors</h2>
             ${reportData.competitors.length > 0 ? reportData.competitors.slice(0, 10).map(competitor => `
                 <div class="competitor">

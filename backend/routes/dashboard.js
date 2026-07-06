@@ -10,20 +10,30 @@ router.get('/stats', async (req, res) => {
     try {
         let competitors = [];
         let alerts = [];
+        const year = req.query.year || '';
 
         try {
             competitors = await Competitor.find().lean();
             alerts = await Alert.find().lean();
+            if (alerts.length === 0) alerts = await get('alerts');
         } catch (err) {
             competitors = await get('competitors');
             alerts = await get('alerts');
         }
 
+        const getShare = (c) => {
+            if (year && ['2022', '2023', '2024'].includes(year) && c.yearData?.[year]?.marketShare != null) {
+                return c.yearData[year].marketShare;
+            }
+            return c.marketShare || 0;
+        };
+
         const stats = {
             totalCompetitors: competitors.length,
             activeMonitoring: competitors.filter(c => c.status === 'active').length,
             totalAlerts: alerts.length,
-            avgMarketShare: (competitors.reduce((sum, c) => sum + (c.marketShare || 0), 0) / Math.max(1, competitors.length)).toFixed(1)
+            unreadAlerts: alerts.filter(a => !a.isRead).length,
+            avgMarketShare: (competitors.reduce((sum, c) => sum + getShare(c), 0) / Math.max(1, competitors.length)).toFixed(1)
         };
 
         res.json(stats);
@@ -54,8 +64,8 @@ router.get('/analysis', async (req, res) => {
         const analysis = competitors.map(competitor => {
             const { metrics, marketShare, name } = competitor;
 
-            // Calculate analysis metrics
-            const trafficScore = (metrics.webTraffic || 0) / 1000000; // Normalize to millions
+            // Calculate analysis metrics — webTraffic stored in M/mo; normalize to 0-1 range (~max 3800 for Microsoft)
+            const trafficScore = Math.min(1, (metrics.webTraffic || 0) / 3800);
             const growthScore = Math.max(0, (metrics.growthRate || 0) + 10) / 20; // Normalize growth rate
             const satisfactionScore = (metrics.customerSatisfaction || 0) / 100;
             const socialScore = ((metrics.socialMedia?.twitter || 0) + (metrics.socialMedia?.linkedin || 0) + (metrics.socialMedia?.facebook || 0)) / 10000;

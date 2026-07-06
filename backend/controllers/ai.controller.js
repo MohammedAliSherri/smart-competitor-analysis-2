@@ -14,29 +14,20 @@ function getClient() {
   });
 }
 
-// Helper function to fetch data from MongoDB or JSON store
+// Helper function to fetch competitors from MongoDB or JSON store
 async function fetchData() {
   let competitors = [];
-  let alerts = [];
 
   try {
     competitors = await Competitor.find().lean();
-    alerts = await Alert.find().lean();
-    
-    // If MongoDB is empty, fallback to JSON store
     if (competitors.length === 0) {
       competitors = await get('competitors');
     }
-    if (alerts.length === 0) {
-      alerts = await get('alerts');
-    }
   } catch (err) {
-    // If MongoDB fails, use JSON store
     competitors = await get('competitors');
-    alerts = await get('alerts');
   }
 
-  return { competitors, alerts };
+  return { competitors };
 }
 
 export async function getAiInsights(req, res) {
@@ -51,34 +42,15 @@ export async function getAiInsights(req, res) {
       });
     }
 
-    const { windowDays = 14 } = req.body || {};
+    const { competitors } = await fetchData();
 
-    // Get real data from MongoDB or fallback to JSON store
-    const { competitors, alerts } = await fetchData();
-
-    // Calculate basic stats
     const stats = {
       totalCompetitors: competitors.length,
       activeMonitoring: competitors.filter(c => c.status === 'active').length,
-      totalAlerts: alerts.length,
       avgMarketShare: (competitors.reduce((sum, c) => sum + (c.marketShare || 0), 0) / Math.max(1, competitors.length)).toFixed(1)
     };
 
-    // Recent alerts (within windowDays) are flagged separately, but the full
-    // alert history is always sent so the AI analyzes ALL the data, not just
-    // a recent slice of it.
-    const windowDate = new Date();
-    windowDate.setDate(windowDate.getDate() - windowDays);
-    const recentAlertIds = new Set(
-      alerts
-        .filter(alert => new Date(alert.timestamp || alert.createdAt) >= windowDate)
-        .map(a => String(a._id || a.id))
-    );
-
-    // Prepare data for AI — every competitor with full metrics/socialMedia, and the
-    // complete alert history (flagged as recent/older), not a trimmed subset.
     const payload = {
-      windowDays,
       stats,
       competitors: competitors.map(c => ({
         name: c.name,
@@ -89,22 +61,12 @@ export async function getAiInsights(req, res) {
         employees: c.employees,
         metrics: c.metrics,
         socialMedia: c.socialMedia
-      })),
-      totalAlertCount: alerts.length,
-      alerts: alerts.map(a => ({
-        type: a.type,
-        severity: a.severity,
-        competitor: a.competitor || a.competitorName,
-        message: a.message,
-        timestamp: a.timestamp || a.createdAt,
-        recent: recentAlertIds.has(String(a._id || a.id))
       }))
     };
 
     const prompt = `
 You are a competitor analysis assistant for small businesses.
-Analyze ALL of the following competitor and alert data (every competitor and every
-alert listed below, not just a sample) and provide strategic insights.
+Analyze ALL of the following competitor data (every competitor listed below, not just a sample) and provide strategic insights.
 
 DATA:
 ${JSON.stringify(payload, null, 2)}
@@ -130,7 +92,7 @@ Format your response clearly with headers and bullet points for easy reading.
     });
 
     const text = resp.choices?.[0]?.message?.content ?? "";
-    res.json({ text, dataSnapshot: { stats, competitorCount: competitors.length, alertCount: alerts.length } });
+    res.json({ text, dataSnapshot: { stats, competitorCount: competitors.length } });
   } catch (e) {
     console.error("AI Insights Error:", e);
     res.status(500).json({ 
@@ -155,38 +117,21 @@ export async function getAiCompetitorAnalysis(req, res) {
       });
     }
 
-    const { competitors, alerts } = await fetchData();
+    const { competitors } = await fetchData();
 
     if (competitors.length === 0) {
       return res.json({ analyses: [], total: 0 });
     }
 
-    const competitorAlertCounts = (competitor) => {
-      const matching = alerts.filter(a =>
-        a.competitor === competitor.name ||
-        a.competitorName === competitor.name ||
-        String(a.competitorId) === String(competitor._id || competitor.id)
-      );
-      return {
-        total: matching.length,
-        highSeverity: matching.filter(a => a.severity === 'high' || a.severity === 'critical').length
-      };
-    };
-
-    const input = competitors.map((c, idx) => {
-      const alertStats = competitorAlertCounts(c);
-      return {
-        index: idx,
-        name: c.name,
-        industry: c.industry,
-        marketShare: c.marketShare,
-        webTraffic: c.metrics?.webTraffic ?? 0,
-        growthRate: c.metrics?.growthRate ?? 0,
-        customerSatisfaction: c.metrics?.customerSatisfaction ?? 0,
-        totalAlerts: alertStats.total,
-        highSeverityAlerts: alertStats.highSeverity
-      };
-    });
+    const input = competitors.map((c, idx) => ({
+      index: idx,
+      name: c.name,
+      industry: c.industry,
+      marketShare: c.marketShare,
+      webTraffic: c.metrics?.webTraffic ?? 0,
+      growthRate: c.metrics?.growthRate ?? 0,
+      customerSatisfaction: c.metrics?.customerSatisfaction ?? 0
+    }));
 
     const prompt = `Analyze EVERY competitor in the JSON array below — there are ${input.length} competitors total and every single one must appear in your response, none may be skipped or summarized away.
 
@@ -226,12 +171,11 @@ The "analyses" array must contain exactly ${input.length} entries, one per compe
 
     const analyses = competitors.map((competitor, idx) => {
       const result = byIndex.get(idx);
-      const alertStats = competitorAlertCounts(competitor);
       return {
         competitorId: competitor._id || competitor.id,
         competitorName: competitor.name,
         analysis: result?.analysis || "Analysis unavailable",
-        riskLevel: result?.riskLevel || (alertStats.highSeverity > 0 ? 'high' : 'medium')
+        riskLevel: result?.riskLevel || 'medium'
       };
     });
 
@@ -245,41 +189,50 @@ The "analyses" array must contain exactly ${input.length} entries, one per compe
   }
 }
 
+async function fetchAlertCounts() {
+  let alerts = [];
+  try {
+    alerts = await Alert.find().lean();
+    if (alerts.length === 0) alerts = await get('alerts');
+  } catch (err) {
+    alerts = await get('alerts');
+  }
+  return { totalAlerts: alerts.length, unreadAlerts: alerts.filter(a => !a.isRead).length };
+}
+
 // Get AI-enhanced dashboard stats with predictions
 export async function getAiDashboardStats(req, res) {
   try {
     const client = getClient();
+    const alertCounts = await fetchAlertCounts();
+
     if (!client) {
       // Return basic stats without AI enhancement
-      const { competitors, alerts } = await fetchData();
+      const { competitors } = await fetchData();
       const stats = {
         totalCompetitors: competitors.length,
         activeMonitoring: competitors.filter(c => c.status === 'active').length,
-        totalAlerts: alerts.length,
+        ...alertCounts,
         avgMarketShare: (competitors.reduce((sum, c) => sum + (c.marketShare || 0), 0) / Math.max(1, competitors.length)).toFixed(1),
         aiEnhanced: false
       };
       return res.json(stats);
     }
 
-    const { competitors, alerts } = await fetchData();
+    const { competitors } = await fetchData();
 
-    // Calculate basic stats
     const stats = {
       totalCompetitors: competitors.length,
       activeMonitoring: competitors.filter(c => c.status === 'active').length,
-      totalAlerts: alerts.length,
+      ...alertCounts,
       avgMarketShare: (competitors.reduce((sum, c) => sum + (c.marketShare || 0), 0) / Math.max(1, competitors.length)).toFixed(1)
     };
 
-    // Get AI prediction for next period
     const prompt = `Based on this competitive data, provide a one-sentence prediction:
 
 Total Competitors: ${stats.totalCompetitors}
 Active Monitoring: ${stats.activeMonitoring}
-Total Alerts: ${stats.totalAlerts}
 Avg Market Share: ${stats.avgMarketShare}%
-Recent High Alerts: ${alerts.filter(a => a.severity === 'high' || a.severity === 'critical').length}
 
 Predict the most likely market development in the next 30 days.`;
 

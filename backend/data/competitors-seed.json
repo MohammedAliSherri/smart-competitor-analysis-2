@@ -1,0 +1,308 @@
+[
+  {
+    "id": 1,
+    "name": "Microsoft",
+    "website": "microsoft.com",
+    "description": "Global technology corporation offering software (Microsoft 365), cloud services (Azure), and enterprise solutions.",
+    "status": "active",
+    "industry": "Technology",
+    "employees": 228000,
+    "marketShare": 5.5,
+    "metrics": { "webTraffic": 3800, "growthRate": 15.7, "customerSatisfaction": 92 },
+    "socialMedia": { "linkedin": 22000000, "twitter": 13200000, "facebook": 17300000 },
+    "yearData": {
+      "2022": { "marketShare": 5.5, "revenue": 198.3, "metrics": { "webTraffic": 3200, "growthRate": 6.9, "customerSatisfaction": 92 }, "socialMedia": { "linkedin": 18800000, "twitter": 9700000, "facebook": 14600000 } },
+      "2023": { "marketShare": 5.9, "revenue": 211.9, "metrics": { "webTraffic": 3500, "growthRate": 6.9, "customerSatisfaction": 92 }, "socialMedia": { "linkedin": 20500000, "twitter": 11500000, "facebook": 16000000 } },
+      "2024": { "marketShare": 5.5, "revenue": 245.1, "metrics": { "webTraffic": 3800, "growthRate": 15.7, "customerSatisfaction": 92 }, "socialMedia": { "linkedin": 22000000, "twitter": 13200000, "facebook": 17300000 } }
+    }
+  },
+  {
+    "id": 2,
+    "name": "Salesforce",
+    "website": "salesforce.com",
+    "description": "Leading CRM platform providing sales, service, marketing, and analytics cloud solutions.",
+    "status": "active",
+    "industry": "Technology",
+    "employees": 72682,
+    "marketShare": 20.7,
+    "metrics": { "webTraffic": 81, "growthRate": 11.0, "customerSatisfaction": 88 },
+    "socialMedia": { "linkedin": 9000000, "twitter": 750000, "facebook": 1300000 },
+    "yearData": {
+      "2022": { "marketShare": 22.9, "revenue": 26.5, "metrics": { "webTraffic": 20, "growthRate": 18.4, "customerSatisfaction": 88 }, "socialMedia": { "linkedin": 7100000, "twitter": 554000, "facebook": 1000000 } },
+      "2023": { "marketShare": 21.7, "revenue": 31.4, "metrics": { "webTraffic": 28, "growthRate": 18.4, "customerSatisfaction": 88 }, "socialMedia": { "linkedin": 8100000, "twitter": 660000, "facebook": 1150000 } },
+      "2024": { "marketShare": 20.7, "revenue": 34.9, "metrics": { "webTraffic": 81, "growthRate": 11.0, "customerSatisfaction": 88 }, "socialMedia": { "linkedin": 9000000, "twitter": 750000, "facebook": 1300000 } }
+    }
+  },
+  {
+    "id": 3,
+    "name": "HubSpot",
+    "website": "hubspot.com",
+    "description": "Inbound marketing, sales, and CRM platform serving SMBs and mid-market companies.",
+    "status": "active",
+    "industry": "Technology",
+    "employees": 8246,
+    "marketShare": 5.0,
+    "metrics": { "webTraffic": 162, "growthRate": 21.2, "customerSatisfaction": 88 },
+    "socialMedia": { "linkedin": 2500000, "twitter": 430000, "facebook": 1000000 },
+    "yearData": {
+      "2022": { "marketShare": 4.0, "revenue": 1.73, "metrics": { "webTraffic": 110, "growthRate": 25.5, "customerSatisfaction": 88 }, "socialMedia": { "linkedin": 1750000, "twitter": 310000, "facebook": 800000 } },
+      "2023": { "marketShare": 5.0, "revenue": 2.17, "metrics": { "webTraffic": 135, "growthRate": 25.5, "customerSatisfaction": 88 }, "socialMedia": { "linkedin": 2100000, "twitter": 375000, "facebook": 900000 } },
+      "2024": { "marketShare": 5.0, "revenue": 2.63, "metrics": { "webTraffic": 162, "growthRate": 21.2, "customerSatisfaction": 88 }, "socialMedia": { "linkedin": 2500000, "twitter": 430000, "facebook": 1000000 } }
+    }
+  },
+  {
+    "id": 4,
+    "name": "Amazon",
+    "website": "amazon.com",
+    "description": "Global e-commerce and cloud computing leader with 40%+ US online retail market share.",
+    "status": "active",
+    "industry": "E-Commerce",
+    "employees": 1556000,
+    "marketShare": 40.4,
+    "metrics": { "webTraffic": 2200, "growthRate": 11.0, "customerSatisfaction": 42 },
+    "socialMedia": { "facebook": 30200000, "linkedin": 5000000, "twitter": 3800000 },
+    "yearData": {
+      "2022": { "marketShare": 37.8, "revenue": 513.9, "metrics": { "webTraffic": 2000, "growthRate": 11.8, "customerSatisfaction": 42 }, "socialMedia": { "facebook": 27300000, "linkedin": 3800000, "twitter": 3000000 } },
+      "2023": { "marketShare": 39.6, "revenue": 574.8, "metrics": { "webTraffic": 2200, "growthRate": 11.8, "customerSatisfaction": 42 }, "socialMedia": { "facebook": 28900000, "linkedin": 4400000, "twitter": 3400000 } },
+      "2024": { "marketShare": 40.4, "revenue": 638.0, "metrics": { "webTraffic": 2200, "growthRate": 11.0, "customerSatisfaction": 42 }, "socialMedia": { "facebook": 30200000, "linkedin": 5000000, "twitter": 3800000 } }
+    }
+  },
+  {
+    "id": 5,
+    "name": "Shopify",
+    "website": "shopify.com",
+    "description": "Leading e-commerce platform enabling businesses to build and manage online stores globally.",
+    "status": "active",
+    "industry": "E-Commerce",
+    "employees": 8100,
+    "marketShare": 10.3,
+    "metrics": { "webTraffic": 150, "growthRate": 25.1, "customerSatisfaction": 30 },
+    "socialMedia": { "linkedin": 2300000, "twitter": 1000000, "facebook": 900000 },
+    "yearData": {
+      "2022": { "marketShare": 10.0, "revenue": 5.6, "metrics": { "webTraffic": 90, "growthRate": 26.1, "customerSatisfaction": 30 }, "socialMedia": { "linkedin": 1820000, "twitter": 734000, "facebook": 650000 } },
+      "2023": { "marketShare": 10.3, "revenue": 7.1, "metrics": { "webTraffic": 120, "growthRate": 26.1, "customerSatisfaction": 30 }, "socialMedia": { "linkedin": 2050000, "twitter": 872000, "facebook": 775000 } },
+      "2024": { "marketShare": 10.3, "revenue": 8.88, "metrics": { "webTraffic": 150, "growthRate": 25.1, "customerSatisfaction": 30 }, "socialMedia": { "linkedin": 2300000, "twitter": 1000000, "facebook": 900000 } }
+    }
+  },
+  {
+    "id": 6,
+    "name": "Etsy",
+    "website": "etsy.com",
+    "description": "Global marketplace for handmade, vintage, and creative goods with 90M+ buyer reviews.",
+    "status": "active",
+    "industry": "E-Commerce",
+    "employees": 2200,
+    "marketShare": 1.7,
+    "metrics": { "webTraffic": 430, "growthRate": 2.2, "customerSatisfaction": 36 },
+    "socialMedia": { "facebook": 8000000, "linkedin": 5000000, "twitter": 2500000 },
+    "yearData": {
+      "2022": { "marketShare": 1.7, "revenue": 2.57, "metrics": { "webTraffic": 470, "growthRate": 7.2, "customerSatisfaction": 36 }, "socialMedia": { "facebook": 6200000, "linkedin": 3900000, "twitter": 2100000 } },
+      "2023": { "marketShare": 1.7, "revenue": 2.75, "metrics": { "webTraffic": 450, "growthRate": 7.2, "customerSatisfaction": 36 }, "socialMedia": { "facebook": 7100000, "linkedin": 4500000, "twitter": 2300000 } },
+      "2024": { "marketShare": 1.7, "revenue": 2.81, "metrics": { "webTraffic": 430, "growthRate": 2.2, "customerSatisfaction": 36 }, "socialMedia": { "facebook": 8000000, "linkedin": 5000000, "twitter": 2500000 } }
+    }
+  },
+  {
+    "id": 7,
+    "name": "UnitedHealth Group",
+    "website": "unitedhealthgroup.com",
+    "description": "Largest US health insurance and managed care company with ~16% commercial market share.",
+    "status": "active",
+    "industry": "HealthTech",
+    "employees": 400000,
+    "marketShare": 16.0,
+    "metrics": { "webTraffic": 35, "growthRate": 7.7, "customerSatisfaction": 58 },
+    "socialMedia": { "linkedin": 800000, "twitter": 200000, "facebook": 300000 },
+    "yearData": {
+      "2022": { "marketShare": 14.0, "revenue": 324.2, "metrics": { "webTraffic": 30, "growthRate": 14.6, "customerSatisfaction": 58 }, "socialMedia": { "linkedin": 580000, "twitter": 156000, "facebook": 255000 } },
+      "2023": { "marketShare": 14.5, "revenue": 371.6, "metrics": { "webTraffic": 32, "growthRate": 14.6, "customerSatisfaction": 58 }, "socialMedia": { "linkedin": 690000, "twitter": 178000, "facebook": 278000 } },
+      "2024": { "marketShare": 16.0, "revenue": 400.3, "metrics": { "webTraffic": 35, "growthRate": 7.7, "customerSatisfaction": 58 }, "socialMedia": { "linkedin": 800000, "twitter": 200000, "facebook": 300000 } }
+    }
+  },
+  {
+    "id": 8,
+    "name": "Teladoc Health",
+    "website": "teladoc.com",
+    "description": "Leading virtual care platform providing telehealth services across 450+ medical subspecialties.",
+    "status": "active",
+    "industry": "HealthTech",
+    "employees": 4000,
+    "marketShare": 16.5,
+    "metrics": { "webTraffic": 4, "growthRate": -1.3, "customerSatisfaction": 74 },
+    "socialMedia": { "linkedin": 300000, "twitter": 90000, "facebook": 150000 },
+    "yearData": {
+      "2022": { "marketShare": 15.0, "revenue": 2.41, "metrics": { "webTraffic": 3, "growthRate": 8.0, "customerSatisfaction": 74 }, "socialMedia": { "linkedin": 201000, "twitter": 63000, "facebook": 107000 } },
+      "2023": { "marketShare": 16.5, "revenue": 2.60, "metrics": { "webTraffic": 4, "growthRate": 8.0, "customerSatisfaction": 74 }, "socialMedia": { "linkedin": 251000, "twitter": 77000, "facebook": 128000 } },
+      "2024": { "marketShare": 16.5, "revenue": 2.57, "metrics": { "webTraffic": 4, "growthRate": -1.3, "customerSatisfaction": 74 }, "socialMedia": { "linkedin": 300000, "twitter": 90000, "facebook": 150000 } }
+    }
+  },
+  {
+    "id": 9,
+    "name": "Coursera",
+    "website": "coursera.org",
+    "description": "Online learning platform partnering with 300+ universities offering degrees and professional certificates.",
+    "status": "active",
+    "industry": "EdTech",
+    "employees": 3300,
+    "marketShare": 4.0,
+    "metrics": { "webTraffic": 50, "growthRate": 9.3, "customerSatisfaction": 90 },
+    "socialMedia": { "linkedin": 8000000, "twitter": 1200000, "facebook": 1100000 },
+    "yearData": {
+      "2022": { "marketShare": 2.8, "revenue": 0.52, "metrics": { "webTraffic": 60, "growthRate": 21.4, "customerSatisfaction": 90 }, "socialMedia": { "linkedin": 5900000, "twitter": 890000, "facebook": 860000 } },
+      "2023": { "marketShare": 3.5, "revenue": 0.64, "metrics": { "webTraffic": 55, "growthRate": 21.4, "customerSatisfaction": 90 }, "socialMedia": { "linkedin": 6900000, "twitter": 1030000, "facebook": 980000 } },
+      "2024": { "marketShare": 4.0, "revenue": 0.69, "metrics": { "webTraffic": 50, "growthRate": 9.3, "customerSatisfaction": 90 }, "socialMedia": { "linkedin": 8000000, "twitter": 1200000, "facebook": 1100000 } }
+    }
+  },
+  {
+    "id": 10,
+    "name": "Duolingo",
+    "website": "duolingo.com",
+    "description": "World's most downloaded language learning app with 16M+ TikTok followers and viral marketing strategy.",
+    "status": "active",
+    "industry": "EdTech",
+    "employees": 700,
+    "marketShare": 9.0,
+    "metrics": { "webTraffic": 100, "growthRate": 40.8, "customerSatisfaction": 94 },
+    "socialMedia": { "twitter": 16000000, "facebook": 9000000, "linkedin": 4500000 },
+    "yearData": {
+      "2022": { "marketShare": 5.0, "revenue": 0.37, "metrics": { "webTraffic": 55, "growthRate": 43.7, "customerSatisfaction": 94 }, "socialMedia": { "twitter": 5000000, "facebook": 1700000, "linkedin": 800000 } },
+      "2023": { "marketShare": 7.0, "revenue": 0.53, "metrics": { "webTraffic": 75, "growthRate": 43.7, "customerSatisfaction": 94 }, "socialMedia": { "twitter": 8000000, "facebook": 3100000, "linkedin": 1500000 } },
+      "2024": { "marketShare": 9.0, "revenue": 0.75, "metrics": { "webTraffic": 100, "growthRate": 40.8, "customerSatisfaction": 94 }, "socialMedia": { "twitter": 16000000, "facebook": 9000000, "linkedin": 4500000 } }
+    }
+  },
+  {
+    "id": 11,
+    "name": "Udemy",
+    "website": "udemy.com",
+    "description": "Online learning marketplace with 210,000+ courses across technology, business, and creative skills.",
+    "status": "active",
+    "industry": "EdTech",
+    "employees": 1500,
+    "marketShare": 4.24,
+    "metrics": { "webTraffic": 65, "growthRate": 8.0, "customerSatisfaction": 90 },
+    "socialMedia": { "linkedin": 5000000, "facebook": 2400000, "twitter": 800000 },
+    "yearData": {
+      "2022": { "marketShare": 4.24, "revenue": 0.63, "metrics": { "webTraffic": 55, "growthRate": 21.9, "customerSatisfaction": 90 }, "socialMedia": { "linkedin": 3900000, "facebook": 1900000, "twitter": 612000 } },
+      "2023": { "marketShare": 4.24, "revenue": 0.73, "metrics": { "webTraffic": 60, "growthRate": 21.9, "customerSatisfaction": 90 }, "socialMedia": { "linkedin": 4500000, "facebook": 2150000, "twitter": 706000 } },
+      "2024": { "marketShare": 4.24, "revenue": 0.79, "metrics": { "webTraffic": 65, "growthRate": 8.0, "customerSatisfaction": 90 }, "socialMedia": { "linkedin": 5000000, "facebook": 2400000, "twitter": 800000 } }
+    }
+  },
+  {
+    "id": 12,
+    "name": "PayPal",
+    "website": "paypal.com",
+    "description": "Global digital payments leader with 43% of online payment processing market and 750M+ monthly visitors.",
+    "status": "active",
+    "industry": "FinTech",
+    "employees": 27200,
+    "marketShare": 43.0,
+    "metrics": { "webTraffic": 750, "growthRate": 6.7, "customerSatisfaction": 88 },
+    "socialMedia": { "facebook": 8600000, "twitter": 5300000, "linkedin": 2800000 },
+    "yearData": {
+      "2022": { "marketShare": 44.0, "revenue": 27.5, "metrics": { "webTraffic": 650, "growthRate": 8.4, "customerSatisfaction": 88 }, "socialMedia": { "facebook": 7000000, "twitter": 4000000, "linkedin": 2000000 } },
+      "2023": { "marketShare": 43.0, "revenue": 29.8, "metrics": { "webTraffic": 700, "growthRate": 8.4, "customerSatisfaction": 88 }, "socialMedia": { "facebook": 7800000, "twitter": 4700000, "linkedin": 2400000 } },
+      "2024": { "marketShare": 43.0, "revenue": 31.8, "metrics": { "webTraffic": 750, "growthRate": 6.7, "customerSatisfaction": 88 }, "socialMedia": { "facebook": 8600000, "twitter": 5300000, "linkedin": 2800000 } }
+    }
+  },
+  {
+    "id": 13,
+    "name": "Klarna",
+    "website": "klarna.com",
+    "description": "Swedish BNPL fintech with 35% global buy-now-pay-later market share and 488K+ Trustpilot reviews.",
+    "status": "active",
+    "industry": "FinTech",
+    "employees": 5000,
+    "marketShare": 35.0,
+    "metrics": { "webTraffic": 50, "growthRate": 22.8, "customerSatisfaction": 88 },
+    "socialMedia": { "facebook": 2800000, "linkedin": 1500000, "twitter": 700000 },
+    "yearData": {
+      "2022": { "marketShare": 33.0, "revenue": 1.87, "metrics": { "webTraffic": 30, "growthRate": 24.0, "customerSatisfaction": 88 }, "socialMedia": { "facebook": 1700000, "linkedin": 430000, "twitter": 405000 } },
+      "2023": { "marketShare": 34.0, "revenue": 2.28, "metrics": { "webTraffic": 40, "growthRate": 24.0, "customerSatisfaction": 88 }, "socialMedia": { "facebook": 2200000, "linkedin": 900000, "twitter": 552000 } },
+      "2024": { "marketShare": 35.0, "revenue": 2.80, "metrics": { "webTraffic": 50, "growthRate": 22.8, "customerSatisfaction": 88 }, "socialMedia": { "facebook": 2800000, "linkedin": 1500000, "twitter": 700000 } }
+    }
+  },
+  {
+    "id": 14,
+    "name": "XPO, Inc.",
+    "website": "xpo.com",
+    "description": "Major US LTL freight carrier with ~5-6% market share and $8B+ annual revenue.",
+    "status": "active",
+    "industry": "Logistics Tech",
+    "employees": 40000,
+    "marketShare": 5.5,
+    "metrics": { "webTraffic": 3, "growthRate": 4.27, "customerSatisfaction": 78 },
+    "socialMedia": { "linkedin": 600000, "twitter": 55000, "facebook": 75000 },
+    "yearData": {
+      "2022": { "marketShare": 5.0, "revenue": 7.69, "metrics": { "webTraffic": 2, "growthRate": 0.65, "customerSatisfaction": 78 }, "socialMedia": { "linkedin": 445000, "twitter": 39000, "facebook": 61000 } },
+      "2023": { "marketShare": 5.0, "revenue": 7.74, "metrics": { "webTraffic": 2.5, "growthRate": 0.65, "customerSatisfaction": 78 }, "socialMedia": { "linkedin": 522000, "twitter": 47000, "facebook": 68000 } },
+      "2024": { "marketShare": 5.5, "revenue": 8.07, "metrics": { "webTraffic": 3, "growthRate": 4.27, "customerSatisfaction": 78 }, "socialMedia": { "linkedin": 600000, "twitter": 55000, "facebook": 75000 } }
+    }
+  },
+  {
+    "id": 15,
+    "name": "C.H. Robinson",
+    "website": "chrobinson.com",
+    "description": "Largest US third-party logistics freight broker with $17.7B revenue and 400K+ LinkedIn followers.",
+    "status": "active",
+    "industry": "Logistics Tech",
+    "employees": 16000,
+    "marketShare": 6.0,
+    "metrics": { "webTraffic": 4.5, "growthRate": 0.7, "customerSatisfaction": 82 },
+    "socialMedia": { "linkedin": 400000, "twitter": 45000, "facebook": 50000 },
+    "yearData": {
+      "2022": { "marketShare": 7.0, "revenue": 24.7, "metrics": { "webTraffic": 4, "growthRate": -28.7, "customerSatisfaction": 82 }, "socialMedia": { "linkedin": 303000, "twitter": 32000, "facebook": 42000 } },
+      "2023": { "marketShare": 6.0, "revenue": 17.6, "metrics": { "webTraffic": 4.5, "growthRate": -28.7, "customerSatisfaction": 82 }, "socialMedia": { "linkedin": 351000, "twitter": 38000, "facebook": 46000 } },
+      "2024": { "marketShare": 6.0, "revenue": 17.7, "metrics": { "webTraffic": 4.5, "growthRate": 0.7, "customerSatisfaction": 82 }, "socialMedia": { "linkedin": 400000, "twitter": 45000, "facebook": 50000 } }
+    }
+  },
+  {
+    "id": 16,
+    "name": "Zillow Group",
+    "website": "zillow.com",
+    "description": "#1 US online residential real estate marketplace by monthly visitors with 25% market share.",
+    "status": "active",
+    "industry": "Real Estate Tech",
+    "employees": 8000,
+    "marketShare": 25.0,
+    "metrics": { "webTraffic": 210, "growthRate": 14.9, "customerSatisfaction": 48 },
+    "socialMedia": { "facebook": 3400000, "linkedin": 1100000, "twitter": 620000 },
+    "yearData": {
+      "2022": { "marketShare": 20.0, "revenue": 1.96, "metrics": { "webTraffic": 150, "growthRate": -0.5, "customerSatisfaction": 48 }, "socialMedia": { "facebook": 2600000, "linkedin": 680000, "twitter": 445000 } },
+      "2023": { "marketShare": 22.0, "revenue": 1.95, "metrics": { "webTraffic": 180, "growthRate": -0.5, "customerSatisfaction": 48 }, "socialMedia": { "facebook": 3000000, "linkedin": 890000, "twitter": 533000 } },
+      "2024": { "marketShare": 25.0, "revenue": 2.24, "metrics": { "webTraffic": 210, "growthRate": 14.9, "customerSatisfaction": 48 }, "socialMedia": { "facebook": 3400000, "linkedin": 1100000, "twitter": 620000 } }
+    }
+  },
+  {
+    "id": 17,
+    "name": "CoStar Group",
+    "website": "costar.com",
+    "description": "Dominant US commercial real estate data and analytics platform with 50%+ market share.",
+    "status": "active",
+    "industry": "Real Estate Tech",
+    "employees": 6000,
+    "marketShare": 50.0,
+    "metrics": { "webTraffic": 134, "growthRate": 11.4, "customerSatisfaction": 86 },
+    "socialMedia": { "linkedin": 900000, "twitter": 120000, "facebook": 200000 },
+    "yearData": {
+      "2022": { "marketShare": 50.0, "revenue": 2.18, "metrics": { "webTraffic": 90, "growthRate": 13.0, "customerSatisfaction": 86 }, "socialMedia": { "linkedin": 645000, "twitter": 88000, "facebook": 162000 } },
+      "2023": { "marketShare": 50.0, "revenue": 2.46, "metrics": { "webTraffic": 110, "growthRate": 13.0, "customerSatisfaction": 86 }, "socialMedia": { "linkedin": 772000, "twitter": 104000, "facebook": 181000 } },
+      "2024": { "marketShare": 50.0, "revenue": 2.74, "metrics": { "webTraffic": 134, "growthRate": 11.4, "customerSatisfaction": 86 }, "socialMedia": { "linkedin": 900000, "twitter": 120000, "facebook": 200000 } }
+    }
+  },
+  {
+    "id": 18,
+    "name": "Opendoor",
+    "website": "opendoor.com",
+    "description": "Digital home-buying platform (iBuyer) with declining market share amid post-2022 housing market contraction.",
+    "status": "active",
+    "industry": "Real Estate Tech",
+    "employees": 3000,
+    "marketShare": 0.4,
+    "metrics": { "webTraffic": 7, "growthRate": -25.8, "customerSatisfaction": 76 },
+    "socialMedia": { "facebook": 200000, "linkedin": 130000, "twitter": 60000 },
+    "yearData": {
+      "2022": { "marketShare": 1.0, "revenue": 15.57, "metrics": { "webTraffic": 9, "growthRate": -55.4, "customerSatisfaction": 76 }, "socialMedia": { "facebook": 148000, "linkedin": 93000, "twitter": 40000 } },
+      "2023": { "marketShare": 0.5, "revenue": 6.95, "metrics": { "webTraffic": 8, "growthRate": -55.4, "customerSatisfaction": 76 }, "socialMedia": { "facebook": 174000, "linkedin": 111000, "twitter": 50000 } },
+      "2024": { "marketShare": 0.4, "revenue": 5.15, "metrics": { "webTraffic": 7, "growthRate": -25.8, "customerSatisfaction": 76 }, "socialMedia": { "facebook": 200000, "linkedin": 130000, "twitter": 60000 } }
+    }
+  }
+]

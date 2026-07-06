@@ -68,6 +68,7 @@ app.post('/api/competitors', async (c) => {
   }
 })
 
+
 app.get('/api/alerts', async (c) => {
   try {
     const data = await fetchFromBackend('/alerts')
@@ -82,7 +83,7 @@ app.get('/api/dashboard/stats', async (c) => {
     const data = await fetchFromBackend('/dashboard/stats')
     return c.json(data)
   } catch (error) {
-    return c.json({ 
+    return c.json({
       error: 'Failed to fetch stats',
       totalCompetitors: 0,
       activeMonitoring: 0,
@@ -145,7 +146,6 @@ app.get('/api/ai/dashboard-stats', async (c) => {
       error: 'Failed to fetch AI-enhanced stats',
       totalCompetitors: 0,
       activeMonitoring: 0,
-      totalAlerts: 0,
       avgMarketShare: 0,
       aiEnhanced: false
     }, 500)
@@ -212,8 +212,9 @@ app.get('/', (c) => {
                         <a href="#comparison" class="nav-link">
                             <i class="fas fa-layer-group mr-2"></i>Compare
                         </a>
-                        <a href="#alerts" class="nav-link">
+                        <a href="#alerts" class="nav-link relative">
                             <i class="fas fa-bell mr-2"></i>Alerts
+                            <span id="navAlertBadge" class="hidden absolute -top-1 -right-2 bg-red-500 text-white text-xs rounded-full px-1.5 py-0.5 leading-none">0</span>
                         </a>
                         <a href="#login" class="nav-link auth-link">
                             <i class="fas fa-sign-in-alt mr-2"></i>Login
@@ -238,7 +239,7 @@ app.get('/', (c) => {
                         <span class="inline-flex items-center px-4 py-2 rounded-full bg-blue-100 text-blue-700 text-sm font-semibold mb-4">
                             <i class="fas fa-star mr-2"></i>Trusted by 1000+ Businesses</span>
                         <h2 class="text-5xl font-bold text-gray-900 mb-6">Turn competitor data into strategic advantage.</h2>
-                        <p class="text-gray-700 leading-9 text-lg mb-8">Rivanta gives you real-time visibility into your competitive landscape with AI-powered insights, automated alerts, and comprehensive market analysis that drives smarter business decisions.</p>
+                        <p class="text-gray-700 leading-9 text-lg mb-8">Rivanta gives you real-time visibility into your competitive landscape with AI-powered insights and comprehensive market analysis that drives smarter business decisions.</p>
                         <div class="flex flex-col sm:flex-row gap-4">
                             <a href="#company-setup" onclick="navigateToSection('company-setup'); return false;" class="btn-primary inline-flex items-center justify-center">Start Monitoring</a>
                             <button type="button" onclick="showAboutModal()" class="btn-secondary inline-flex items-center justify-center">See how it works</button>
@@ -251,8 +252,8 @@ app.get('/', (c) => {
 
                         <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4">
                             <div class="home-feature-card">
-                                <strong><i class="fas fa-bell text-blue-600 mr-2"></i>Real-Time Alerts</strong>
-                                <p class="mt-2 text-sm text-gray-600">Get instant notifications on competitor moves, pricing changes, and market shifts.</p>
+                                <strong><i class="fas fa-layer-group text-blue-600 mr-2"></i>Industry Comparison</strong>
+                                <p class="mt-2 text-sm text-gray-600">Compare competitors side-by-side within and across industries.</p>
                             </div>
                             <div class="home-feature-card">
                                 <strong><i class="fas fa-brain text-purple-600 mr-2"></i>AI Insights</strong>
@@ -301,7 +302,7 @@ app.get('/', (c) => {
                             <div class="flex items-center mb-3">
                                 <span class="text-yellow-400">★★★★★</span>
                             </div>
-                            <p class="text-gray-700 leading-7">"We cut our market research time in half. The AI analysis and automated alerts save our team hours every single week."</p>
+                            <p class="text-gray-700 leading-7">"We cut our market research time in half. The AI analysis saves our team hours every single week."</p>
                             <div class="testimonial-author">
                                 <strong>James Peterson</strong>
                                 <span>CEO, Growth Analytics Inc.</span>
@@ -331,7 +332,7 @@ app.get('/', (c) => {
                             <div class="flex items-center mb-3">
                                 <span class="text-yellow-400">★★★★★</span>
                             </div>
-                            <p class="text-gray-700 leading-7">"The real-time alerts kept us ahead of a major competitor launch. Invaluable for staying competitive."</p>
+                            <p class="text-gray-700 leading-7">"The industry comparison view kept us ahead of a major competitor launch. Invaluable for staying competitive."</p>
                             <div class="testimonial-author">
                                 <strong>Amanda Foster</strong>
                                 <span>Product Lead, SaaS Innovations</span>
@@ -399,7 +400,7 @@ app.get('/', (c) => {
                             <p class="stat-value" id="statAlerts">-</p>
                         </div>
                     </div>
-                    
+
                     <div class="stat-card">
                         <div class="stat-icon bg-purple-100 text-purple-600">
                             <i class="fas fa-chart-pie"></i>
@@ -417,9 +418,12 @@ app.get('/', (c) => {
                         <h3 class="chart-title">Market Share Distribution</h3>
                         <canvas id="marketShareChart"></canvas>
                     </div>
-                    
+
                     <div class="chart-card">
-                        <h3 class="chart-title">Recent Alerts</h3>
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="chart-title mb-0">Recent Alerts</h3>
+                            <a href="#alerts" onclick="navigateToSection('alerts'); return false;" class="text-sm text-blue-600 hover:underline">View all</a>
+                        </div>
                         <div id="recentAlertsList" class="space-y-3"></div>
                     </div>
                 </div>
@@ -493,17 +497,6 @@ app.get('/', (c) => {
                             </select>
                         </div>
                         <div>
-                            <label class="block text-sm font-medium text-gray-700 mb-2">Market Size</label>
-                            <select class="form-input" id="marketSizeFilter">
-                                <option value="">All Sizes</option>
-                                <option value="enterprise">Enterprise (>$1B)</option>
-                                <option value="large">Large ($100M-$1B)</option>
-                                <option value="medium">Medium ($10M-$100M)</option>
-                                <option value="small">Small (<$10M)</option>
-                                <option value="startup">Startup</option>
-                            </select>
-                        </div>
-                        <div>
                             <label class="block text-sm font-medium text-gray-700 mb-2">Status</label>
                             <select class="form-input" id="statusFilter">
                                 <option value="">All Status</option>
@@ -535,15 +528,26 @@ app.get('/', (c) => {
                             <label class="block text-sm font-medium text-gray-700 mb-1">Website</label>
                             <input id="competitorWebsite" type="url" class="form-input mb-3" placeholder="https://example.com" required>
                             <label class="block text-sm font-medium text-gray-700 mb-1">Industry</label>
-                            <select id="competitorIndustry" class="form-input mb-2" onchange="toggleCustomIndustryInput('competitorIndustry')">
+                            <select id="competitorIndustry" class="form-input mb-3">
                                 <option value="">Select Industry</option>
-                                <option value="__other__">Other (type your own)</option>
+                                <option value="Technology">Technology</option>
+                                <option value="EdTech">EdTech</option>
+                                <option value="Real Estate Tech">Real Estate Tech</option>
+                                <option value="HealthTech">HealthTech</option>
+                                <option value="Logistics Tech">Logistics Tech</option>
+                                <option value="E-Commerce">E-Commerce</option>
+                                <option value="FinTech">FinTech</option>
                             </select>
-                            <input id="competitorIndustryOther" type="text" class="form-input mb-3 hidden" placeholder="Enter industry name">
                             <label class="block text-sm font-medium text-gray-700 mb-1">Status</label>
-                            <select id="competitorStatus" class="form-input mb-4">
+                            <select id="competitorStatus" class="form-input mb-3">
                                 <option value="active">Active</option>
                                 <option value="inactive">Inactive</option>
+                            </select>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Data Year</label>
+                            <select id="competitorYear" class="form-input mb-4">
+                                <option value="2024" selected>2024</option>
+                                <option value="2023">2023</option>
+                                <option value="2022">2022</option>
                             </select>
 
                             <div class="border-t pt-4 mt-2">
@@ -562,8 +566,8 @@ app.get('/', (c) => {
                                         <input id="competitorWebTraffic" type="number" class="form-input" required>
                                     </div>
                                     <div>
-                                        <label class="block text-xs font-medium text-gray-600 mb-1">Customer Satisfaction (0-5) *</label>
-                                        <input id="competitorSatisfaction" type="number" step="0.1" min="0" max="5" class="form-input" required>
+                                        <label class="block text-xs font-medium text-gray-600 mb-1">Customer Satisfaction (0-100) *</label>
+                                        <input id="competitorSatisfaction" type="number" step="0.1" min="0" max="100" class="form-input" required>
                                     </div>
                                 </div>
                                 <p class="text-sm font-semibold text-gray-700 mb-3">Social Followers (optional — leave blank for 0)</p>
@@ -594,9 +598,19 @@ app.get('/', (c) => {
 
             <!-- Analytics Section -->
             <section id="analytics" class="page-section">
-                <div class="mb-8">
-                    <h2 class="text-3xl font-bold text-gray-800 mb-2">Analytics & Insights</h2>
-                    <p class="text-gray-600">Deep dive into competitive intelligence</p>
+                <div class="mb-8 flex flex-wrap items-end justify-between gap-4">
+                    <div>
+                        <h2 class="text-3xl font-bold text-gray-800 mb-2">Analytics & Insights</h2>
+                        <p class="text-gray-600">Deep dive into competitive intelligence</p>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-600 mb-1">Data Year</label>
+                        <select id="analyticsYearSelect" class="form-input" onchange="setYear(this.value)">
+                            <option value="2024" selected>2024</option>
+                            <option value="2023">2023</option>
+                            <option value="2022">2022</option>
+                        </select>
+                    </div>
                 </div>
 
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
@@ -645,6 +659,14 @@ app.get('/', (c) => {
                                 <option value="customerSatisfaction">Customer Satisfaction</option>
                             </select>
                         </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-600 mb-1">Year</label>
+                            <select id="comparisonYearSelect" class="form-input" onchange="setYear(this.value)">
+                                <option value="2024" selected>2024</option>
+                                <option value="2023">2023</option>
+                                <option value="2022">2022</option>
+                            </select>
+                        </div>
                     </div>
                 </div>
 
@@ -683,31 +705,55 @@ app.get('/', (c) => {
 
             <!-- Alerts Section -->
             <section id="alerts" class="page-section">
-                <div class="mb-8">
-                    <h2 class="text-3xl font-bold text-gray-800 mb-2">Alert Center</h2>
-                    <p class="text-gray-600">Stay updated with competitor activities</p>
-                </div>
-
-                <div class="bg-white rounded-lg shadow-md p-6 mb-6">
-                    <div class="flex items-center justify-between mb-4">
-                        <h3 class="text-lg font-semibold text-gray-800">Alert Settings</h3>
-                        <button class="btn-primary">
-                            <i class="fas fa-cog mr-2"></i>Configure
+                <div class="mb-8 flex flex-wrap items-end justify-between gap-4">
+                    <div>
+                        <h2 class="text-3xl font-bold text-gray-800 mb-2">Alert Center</h2>
+                        <p class="text-gray-600">Stay updated with competitor activities</p>
+                    </div>
+                    <div class="flex flex-wrap gap-3">
+                        <button onclick="generateDemoAlert()" class="btn-primary">
+                            <i class="fas fa-bolt mr-2"></i>Generate Demo Alert
+                        </button>
+                        <button onclick="markAllAlertsRead()" class="btn-secondary">
+                            <i class="fas fa-check-double mr-2"></i>Mark All Read
                         </button>
                     </div>
+                </div>
+
+                <div id="alertGenerateError" class="text-red-500 text-sm mb-4 hidden"></div>
+
+                <!-- Filters -->
+                <div class="bg-white rounded-lg shadow-md p-6 mb-6">
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                        <label class="flex items-center space-x-2">
-                            <input type="checkbox" checked class="form-checkbox">
-                            <span class="text-gray-700">Price Changes</span>
-                        </label>
-                        <label class="flex items-center space-x-2">
-                            <input type="checkbox" checked class="form-checkbox">
-                            <span class="text-gray-700">Product Launches</span>
-                        </label>
-                        <label class="flex items-center space-x-2">
-                            <input type="checkbox" checked class="form-checkbox">
-                            <span class="text-gray-700">Social Media Spikes</span>
-                        </label>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Severity</label>
+                            <select class="form-input" id="alertSeverityFilter" onchange="loadAlerts()">
+                                <option value="">All Severities</option>
+                                <option value="high">High</option>
+                                <option value="medium">Medium</option>
+                                <option value="low">Low</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Type</label>
+                            <select class="form-input" id="alertTypeFilter" onchange="loadAlerts()">
+                                <option value="">All Types</option>
+                                <option value="price_change">Price Change</option>
+                                <option value="product_launch">Product Launch</option>
+                                <option value="social_spike">Social Spike</option>
+                                <option value="market_shift">Market Shift</option>
+                                <option value="news_mention">News Mention</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Status</label>
+                            <select class="form-input" id="alertReadFilter" onchange="loadAlerts()">
+                                <option value="">All</option>
+                                <option value="false">Unread</option>
+                                <option value="true">Read</option>
+                            </select>
+                        </div>
                     </div>
                 </div>
 
@@ -903,11 +949,16 @@ app.get('/', (c) => {
                             <!-- Industry -->
                             <div class="mb-6">
                                 <label class="block text-sm font-medium text-gray-700 mb-2">Industry *</label>
-                                <select id="companyIndustry" class="form-input w-full" required onchange="toggleCustomIndustryInput('companyIndustry')">
+                                <select id="companyIndustry" class="form-input w-full" required>
                                     <option value="">Select an industry</option>
-                                    <option value="__other__">Other (type your own)</option>
+                                    <option value="Technology">Technology</option>
+                                    <option value="EdTech">EdTech</option>
+                                    <option value="Real Estate Tech">Real Estate Tech</option>
+                                    <option value="HealthTech">HealthTech</option>
+                                    <option value="Logistics Tech">Logistics Tech</option>
+                                    <option value="E-Commerce">E-Commerce</option>
+                                    <option value="FinTech">FinTech</option>
                                 </select>
-                                <input id="companyIndustryOther" type="text" class="form-input w-full mt-2 hidden" placeholder="Enter your industry">
                             </div>
 
                             <!-- Website -->
@@ -926,6 +977,16 @@ app.get('/', (c) => {
                             <div class="border-t pt-6 mt-6">
                                 <h3 class="text-lg font-semibold text-gray-900 mb-4">Business Metrics</h3>
                                 <p class="text-sm text-gray-600 mb-4">Help us understand your company better (optional)</p>
+
+                                <div class="mb-4">
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Data Year</label>
+                                    <select id="companyYear" class="form-input w-full">
+                                        <option value="2024" selected>2024</option>
+                                        <option value="2023">2023</option>
+                                        <option value="2022">2022</option>
+                                    </select>
+                                    <p class="text-xs text-gray-500 mt-1">Select the year this data belongs to</p>
+                                </div>
 
                                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                                     <!-- Revenue -->
@@ -960,8 +1021,8 @@ app.get('/', (c) => {
 
                                     <!-- Customer Satisfaction -->
                                     <div>
-                                        <label class="block text-sm font-medium text-gray-700 mb-2">Customer Satisfaction (0-5)</label>
-                                        <input id="companySatisfaction" type="number" step="0.1" min="0" max="5" class="form-input w-full" placeholder="e.g., 4.5">
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Customer Satisfaction (0-100)</label>
+                                        <input id="companySatisfaction" type="number" step="0.1" min="0" max="100" class="form-input w-full" placeholder="e.g., 85">
                                     </div>
                                 </div>
                             </div>

@@ -26,7 +26,8 @@ const CompetitorSchema = new mongoose.Schema({
     linkedin: Number,
     facebook: Number
   },
-  lastScraped: Date
+  lastScraped: Date,
+  yearData: { type: mongoose.Schema.Types.Mixed, default: {} }
 }, { timestamps: true });
 
 export default mongoose.models.Competitor || mongoose.model('Competitor', CompetitorSchema);
